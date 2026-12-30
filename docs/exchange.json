@@ -27048,20 +27048,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:jian-dong-liang-dblpbjxccai",
-   "name": "Jian Dong Liang",
-   "aliases": [
-    "Jian Liang"
-   ],
-   "dblp": [
-    "19/2208"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:jian-hou-dblpcdxffdhyb",
    "name": "Jian Hou",
    "aliases": [],
@@ -29811,18 +29797,6 @@
    "aliases": [],
    "dblp": [
     "20/5233-10"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:liang-zhang-dblpfaxghfj",
-   "name": "Liang Zhang",
-   "aliases": [],
-   "dblp": [
-    "50/6759"
    ],
    "orcid": "",
    "affiliations": [],
@@ -36002,6 +35976,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:simon-haykin-dblpihxdaea",
+   "name": "Simon Haykin",
+   "aliases": [],
+   "dblp": [
+    "87/3040"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:simon-x-yang-dblpbcxjei",
    "name": "Simon X. Yang",
    "aliases": [],
@@ -40941,18 +40927,6 @@
    "aliases": [],
    "dblp": [
     "297/1969"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:zemin-liu-dblpdgxgbjc",
-   "name": "Zemin Liu",
-   "aliases": [],
-   "dblp": [
-    "36/6192"
    ],
    "orcid": "",
    "affiliations": [],
@@ -77214,12 +77188,10 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:guang-li-dblpbexdhge",
+   "id": "name:guang-li",
    "name": "Guang Li",
    "aliases": [],
-   "dblp": [
-    "14/3764"
-   ],
+   "dblp": [],
    "orcid": "",
    "affiliations": [],
    "confidence": "high",
@@ -88053,7 +88025,7 @@
   },
   {
    "id": "name:j-s-goldstone",
-   "name": "J.S. Goldstone†",
+   "name": "J.S. Goldstone",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -91322,6 +91294,16 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:jian-dong-liang",
+   "name": "Jian Dong Liang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:jian-gao-dblpacxfgdyde",
    "name": "Jian Gao",
    "aliases": [],
@@ -91363,6 +91345,18 @@
    "aliases": [],
    "dblp": [
     "33/5448-80"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jian-liang-dblpbjxccai",
+   "name": "Jian Liang",
+   "aliases": [],
+   "dblp": [
+    "19/2208"
    ],
    "orcid": "",
    "affiliations": [],
@@ -107406,6 +107400,28 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:liang-zhang",
+   "name": "Liang Zhang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:liang-zhang-dblpfaxghfj",
+   "name": "Liang Zhang",
+   "aliases": [],
+   "dblp": [
+    "50/6759"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:liang-zhu-dblpifxca",
    "name": "Liang Zhu",
    "aliases": [],
@@ -119924,12 +119940,10 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:ming-zhang-dblphdxbiee",
+   "id": "name:ming-zhang",
    "name": "Ming Zhang",
    "aliases": [],
-   "dblp": [
-    "73/1844"
-   ],
+   "dblp": [],
    "orcid": "",
    "affiliations": [],
    "confidence": "high",
@@ -144659,28 +144673,6 @@
    "aliases": [],
    "dblp": [
     "248/5908"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:simon-hay-kin",
-   "name": "Simon Hay kin",
-   "aliases": [],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:simon-haykin-dblpihxdaea",
-   "name": "Simon Haykin",
-   "aliases": [],
-   "dblp": [
-    "87/3040"
    ],
    "orcid": "",
    "affiliations": [],
@@ -174072,6 +174064,28 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:zemin-liu",
+   "name": "Zemin Liu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zemin-liu-dblpdgxgbjc",
+   "name": "Zemin Liu",
+   "aliases": [],
+   "dblp": [
+    "36/6192"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:zeng-li-dblpbgbxjfcg",
    "name": "Zeng Li",
    "aliases": [],
@@ -179934,7 +179948,7 @@
    "edition": 1,
    "year": 1991,
    "kind": "paper",
-   "title": "The Quantitative Description of Pln Network's Behavior",
+   "title": "The Quantitative Description of PLN Network's Behavior",
    "session": "",
    "people": [
     {
@@ -180258,7 +180272,7 @@
    "edition": 1,
    "year": 1991,
    "kind": "paper",
-   "title": "A Cut-Point Recognition Algorithm Using Pln Node",
+   "title": "A Cut-Point Recognition Algorithm Using PLN Node",
    "session": "",
    "people": [
     {
@@ -180402,7 +180416,7 @@
    "edition": 1,
    "year": 1991,
    "kind": "paper",
-   "title": "Results Obtained with the Autogenerative Nodal Memory (Anm) Model Neural Network",
+   "title": "Results Obtained with the Autogenerative Nodal Memory (ANM) Model Neural Network",
    "session": "",
    "people": [
     {
@@ -180584,7 +180598,7 @@
    "edition": 1,
    "year": 1991,
    "kind": "paper",
-   "title": "LEARNING AND GENERALIZATION IN ADAPTIVE LOGIC NETWORKS *1This research has been partially supported by the Natural Sciences and Engineering Research Council of Canada (NSERC) under operating grant OGP-5714",
+   "title": "Learning and Generalization in Adaptive Logic Networks",
    "session": "",
    "people": [
     {
@@ -180596,7 +180610,7 @@
      "as_printed": "Andrew Dwelly"
     },
     {
-     "id": "name:jian-dong-liang-dblpbjxccai",
+     "id": "name:jian-dong-liang",
      "as_printed": "Jian Dong Liang"
     },
     {
@@ -180708,7 +180722,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:ming-zhang-dblphdxbiee",
+     "id": "name:ming-zhang",
      "as_printed": "Ming Zhang"
     },
     {
@@ -180726,7 +180740,7 @@
    "edition": 1,
    "year": 1991,
    "kind": "paper",
-   "title": "Image Recognition in Hypercolumnar Scale Space by Sparsely Coded Associative Memory †",
+   "title": "Image Recognition in Hypercolumnar Scale Space by Sparsely Coded Associative Memory",
    "session": "",
    "people": [
     {
@@ -181106,7 +181120,7 @@
    "edition": 1,
    "year": 1991,
    "kind": "paper",
-   "title": "USE OF CMAC NEURAL NETWORKS IN REINFORCEMENT SELF-LEARNING CONTROL11The work was supported by the National Science Foundation under the grant MIP-8808995",
+   "title": "Use of CMAC Neural Networks in Reinforcement Self-Learning Control",
    "session": "",
    "people": [
     {
@@ -181232,7 +181246,7 @@
    "edition": 1,
    "year": 1991,
    "kind": "paper",
-   "title": "HENAMnet HOMOGENEOUS ENCODING FOR APPROXIMATION OF MAPPINGS*)*)Supported by Ministery for Research and Technology (BMFT-Project SENROB), under grant 413-5801-29/90",
+   "title": "HENAMnet Homogeneous Encoding for Approximation of Mappings",
    "session": "",
    "people": [
     {
@@ -181594,7 +181608,7 @@
    "edition": 1,
    "year": 1991,
    "kind": "paper",
-   "title": "Response of Directionally Selective Cells of the Macaque Dorsal Mst Area to Visual Flow with Directional Noise and its Relation to the Noise Tolerance in Human Visual Flow Discrimination",
+   "title": "Response of Directionally Selective Cells of the Macaque Dorsal MST Area to Visual Flow with Directional Noise and its Relation to the Noise Tolerance in Human Visual Flow Discrimination",
    "session": "",
    "people": [
     {
@@ -182122,7 +182136,7 @@
    "edition": 1,
    "year": 1991,
    "kind": "paper",
-   "title": "SPEEDING-UP BACKPROPAGATION BY DATA ORTHONORMALIZATION††This work was partially supported by ESPRIT II project N. 5293",
+   "title": "Speeding-Up Backpropagation by Data Orthonormalization",
    "session": "",
    "people": [
     {
@@ -182897,7 +182911,7 @@
    "people": [
     {
      "id": "name:j-s-goldstone",
-     "as_printed": "J.S. Goldstone†"
+     "as_printed": "J.S. Goldstone"
     },
     {
      "id": "name:catherine-myers-dblpchxiej",
@@ -183034,7 +183048,7 @@
    "edition": 1,
    "year": 1991,
    "kind": "paper",
-   "title": "APPLICATION OF THE SELF-ORGANISING FEATURE MAP AND LEARNING VECTOR QUANTISATION TO RADAR CLUTTER CLASSIFICATION11This work was performed while the first authour was completing his M.Eng. thesis at McMaster University",
+   "title": "Application of the Self-Organising Feature Map and Learning Vector Quantisation to Radar Clutter Classification",
    "session": "",
    "people": [
     {
@@ -183042,8 +183056,8 @@
      "as_printed": "Richard Mann"
     },
     {
-     "id": "name:simon-hay-kin",
-     "as_printed": "Simon Hay kin"
+     "id": "name:simon-haykin-dblpihxdaea",
+     "as_printed": "Simon Haykin"
     }
    ]
   },
@@ -183120,7 +183134,7 @@
    "edition": 1,
    "year": 1991,
    "kind": "paper",
-   "title": "A NETWORK-MODEL FOR BINOCULAR INTERACTION IN THE THALAMO-CORTICAL FEEDBACK-SYSTEM **supported by the Stiftung Volkswagenwerk",
+   "title": "A Network-Model for Binocular Interaction in the Thalamo-Cortical Feedback-System",
    "session": "",
    "people": [
     {
@@ -183142,7 +183156,7 @@
    "edition": 1,
    "year": 1991,
    "kind": "paper",
-   "title": "A NEURAL NET MODEL OF SPELLING DEVELOPMENT**The research reported in this paper was supported by grants to the first author from the Medical Research Council (U.K), the Economic and Social Research Council (U.K.), and the Leverhulme Trust. We are grateful to the schools which allowed us to collect the data reported here",
+   "title": "A Neural Net Model of Spelling Development",
    "session": "",
    "people": [
     {
@@ -185677,7 +185691,7 @@
    "edition": 2,
    "year": 1992,
    "kind": "paper",
-   "title": "A Neural Network Architecture which uses Cellular Automata to get Context-Specific Associative Memory11Supported by the German Federal Department of Research and Technology (BMFT), Grant No. 413-5839-01 IN 101D",
+   "title": "A Neural Network Architecture which uses Cellular Automata to get Context-Specific Associative Memory",
    "session": "",
    "people": [
     {
@@ -186863,7 +186877,7 @@
    "edition": 2,
    "year": 1992,
    "kind": "paper",
-   "title": "Communication Load Reduction for Neural Network Implementations on Message Passing Multicomputer††Supported by Federal Ministry for Research and Technology (BMFT–Project SENROB), grant ITN 9105 AO and by the Ministry of Science and Research (MWF)",
+   "title": "Communication Load Reduction for Neural Network Implementations on Message Passing Multicomputer",
    "session": "",
    "people": [
     {
@@ -186967,7 +186981,7 @@
    "edition": 2,
    "year": 1992,
    "kind": "paper",
-   "title": "NES: a neural shell for diagnostic expert systems**The support of “Progetto Finalizzato Sistemi Informatici e Calcolo Parallelo” is gratefully acknowledged",
+   "title": "NES: a neural shell for diagnostic expert systems",
    "session": "",
    "people": [
     {
@@ -206160,7 +206174,7 @@
    "session": "Oral Presentations: Autonomous Robotics and Adaptive Behavior",
    "people": [
     {
-     "id": "name:guang-li-dblpbexdhge",
+     "id": "name:guang-li",
      "as_printed": "Guang Li"
     },
     {
@@ -211009,11 +211023,11 @@
    "session": "",
    "people": [
     {
-     "id": "name:liang-zhang-dblpfaxghfj",
+     "id": "name:liang-zhang",
      "as_printed": "Liang Zhang"
     },
     {
-     "id": "name:zemin-liu-dblpdgxgbjc",
+     "id": "name:zemin-liu",
      "as_printed": "Zemin Liu"
     }
    ]
@@ -331249,7 +331263,7 @@
      "as_printed": "Zhipeng Yu"
     },
     {
-     "id": "name:jian-dong-liang-dblpbjxccai",
+     "id": "name:jian-liang-dblpbjxccai",
      "as_printed": "Jian Liang"
     },
     {

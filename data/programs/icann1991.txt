@@ -6,7 +6,7 @@
 Probabilistic Approach for Multiclass Classification with Neural Networks | Philippe Refregier {Philippe Refregier Dblpfdxcii}; François Vallet {François Vallet Dblpcgdxaidj}
 On the Feedback Perceptron | Giuseppe Martinelli {Giuseppe Martinelli Dblphbxgige}; Renzo Perfetti {Renzo Perfetti Dblpgcxeegc}
 Mathematical Aspects of Neuro-Dynamics for Combinatorial Optimization | Yoshinori Uesaka {Yoshinori Uesaka Dblpihxgicg}
-The Quantitative Description of Pln Network's Behavior | Bo Zhang {Bo Zhang Dblpdgxccfjydc}; Ling Zhang {Ling Zhang Dblphgxfjhdyb}; Huai Zhang {Huai Zhang Dblpifxejej}
+The Quantitative Description of PLN Network's Behavior | Bo Zhang {Bo Zhang Dblpdgxccfjydc}; Ling Zhang {Ling Zhang Dblphgxfjhdyb}; Huai Zhang {Huai Zhang Dblpifxejej}
 Predicting the Annealing Range by Computing Critical Temperature in Mean Field Annealing for the Traveling Salesman Problem | Chan Ik Park {Chan Ik Park Dblphbxebic}
 Orders of Approximation of Neural Networks to Brain Structure: Levels, Modules and Computing Power | Patrick T.W. Hudson {Patrick T.W. Hudson Dblphhxbhjd}; R. Hans Phaf {R. Hans Phaf Dblpaexdigi}
 A Provably Convergent Perceptron-Like Algorithm for Learning Hypercubic Decision Regions | Robert C. Williamson {Robert C. Williamson Dblpcjxfbjj}; William A. Sethares {William A. Sethares Dblphcxdbae}
@@ -24,7 +24,7 @@ Image Processing by Neural Network Implementation of 2-D Kalman Filter | Slawomi
 Gap-Removal Image Transformation for Alias | Peter Bock {Peter Bock Dblpfjxbfjd}; Richard M. Rovner {Richard M. Rovner Dblpehxghae}
 Image Segmentation Using 4 Direction Line-Processes and Winner-Take-All | Josiane Zerubia {Josiane Zerubia Dblpzxjosianezerubia}; Davi Geiger {Davi Geiger Dblphgxbbef}
 Constraint Satisfaction Neural Networks for Image Segmentation | Wei-Chung Lin {Wei-Chung Lin Dblphjxfehc}; Eric Chen-Kuo Tsao {Eric Chen-Kuo Tsao Dblphfxbihh}; Chin-Tu Chen {Chin-Tu Chen Dblphixdcif}
-A Cut-Point Recognition Algorithm Using Pln Node | Teresa B. Ludermir {Teresa Bernarda Ludermir Dblpaaxgccg}
+A Cut-Point Recognition Algorithm Using PLN Node | Teresa B. Ludermir {Teresa Bernarda Ludermir Dblpaaxgccg}
 A Novel Character Recognition System Using a Contextual Feedback Connectionist Module to Enhance System Performance | John M. Rice
 NN and Heuristic Approach to Character Recognition | Aziz Moukrim {Aziz Moukrim Dblpahxfchd}; Corinne Muller
 Similarity-Invariant Recognition of Visual Images with Help of Kohonen's Mapping Formation Algorithm | A.P. Kartashov
@@ -32,7 +32,7 @@ Acquired Structure, Adapted Parameters: Modifications of the Neocognitron | Anne
 Model-Based Object Recognition Using Artificial Neural Networks | George N. Bebis {George Bebis Dblpdixgcab}; George M. Papadourakis {George M. Papadourakis Dblpbdxhaed}
 Automatic Classification of Visual Evoked Potentials by Feedforward Neural Networks | Juan A. Sigüenza {Juan A. Sigüenza Dblpsxjuanasiguenza}; S. González; José R. Dorronsoro {José R. Dorronsoro Dblpgbxhjh}; Vicente López {Vicente López Dblpjgxehdhyc}
 A Neural Network Model for Control and Stabilization of Reverberating Pattern Sequences | Hans-Joachim Böhme {Hans-Joachim Böhme Dblpifxjhf}; Edgar Körner {Edgar Körner Dblpcbxbjib}
-Results Obtained with the Autogenerative Nodal Memory (Anm) Model Neural Network | Frank A. Monaco
+Results Obtained with the Autogenerative Nodal Memory (ANM) Model Neural Network | Frank A. Monaco
 Learning Topological Mappings for Skeletal Representation | Chung-Chih Chen {Chung-Chih Chen Dblpdixiehg}
 Basins of Attraction in Neural Network Models Trained with External Fields | H W Yau; D J Wallace
 Fast Learning Algorithms for Neural Networks | Nicolaos B. Karayiannis {Nicolaos B. Karayiannis Dblpbaxdbid}; Anastasios N. Venetsanopoulos {Anastasios N. Venetsanopoulos Dblpbixfhif}
@@ -43,14 +43,14 @@ Towards Optimal Architectures for Logical Neural Nets | William D. Penny {Willia
 Prediction and Generalization in Logical Neural Nets | Sheng-Wei Zhang {Sheng-Wei Zhang Dblpefaxfdah}; T. John Stonham {T. John Stonham Dblpcaxffdb}
 Fusion-Technology and the Design of Evolutionary Machines for Neural Networks | Michael Zaus; Roland Megnet
 Synaptic Growth As A Learning Model | Stephen M. Bauer {Stephen M. Bauer Dblpjfxbhhh}; Raj Acharya {Raj Acharya Dblpjhxdgdi}
-LEARNING AND GENERALIZATION IN ADAPTIVE LOGIC NETWORKS *1This research has been partially supported by the Natural Sciences and Engineering Research Council of Canada (NSERC) under operating grant OGP-5714 | William W. Armstrong {William W. Armstrong Dblpaxwilliamwardarmstrong}; Andrew Dwelly {Andrew Dwelly Dblpjixgbgb}; Jian Dong Liang {Jian Dong Liang Dblpbjxccai}; Dekang Lin {Dekang Lin Dblpfgxiai}; Scott Reynolds
+Learning and Generalization in Adaptive Logic Networks | William W. Armstrong {William W. Armstrong Dblpaxwilliamwardarmstrong}; Andrew Dwelly {Andrew Dwelly Dblpjixgbgb}; Jian Dong Liang; Dekang Lin {Dekang Lin Dblpfgxiai}; Scott Reynolds
 A Comparison between Real and Complex Valued Neural Networks in Communication Applications | Nevio Benvenuto {Nevio Benvenuto Dblpcbxbffe}; Michele Marchesi {Michele Marchesi Dblpjfxejee}; Francesco Piazza {Francesco Piazza Dblpedxefji}; Aurelio Uncini {Aurelio Uncini Dblpdexdaba}
 Sdnn: an O(1) Parallel Processing with Strictly Digital Neural Networks for Combinatorial Optimization in Large Scale N-QUEEN Problem | Tohru Nakagawa {Tohru Nakagawa Dblpcgxdcjg}; Hajime Kitagawa {Hajime KItagawa Dblpbdhxhdhf}
 Stability Results of a Class of Continuous Associative Memories with High-Capacity | Tzi-Dar Chiueh {Tzi-Dar Chiueh Dblpghxggib}
 On the Retrieval in Hopfield Nets with a Finite Range of Connections | Eva Koscielny-Bunde {Eva Koscielny-Bunde Dblpbjcxichh}
 Tolerance of a Binary Associative Memory Towards Stuck-at-Faults | U. Rueckert; H. Surmann
-Multi-Font Chinese Character Recognition with Associative Memory Network | Ming Zhang {Ming Zhang Dblphdxbiee}; Ching Y. Suen {Ching Y. Suen Dblpsxchingysuen}; Tien D. Bui {Tien D. Bui Dblpbxtiendbui}
-Image Recognition in Hypercolumnar Scale Space by Sparsely Coded Associative Memory † | H. Janßen {H. Janßen Dblpiaxcef}; Jörg Kopecz {Jörg Kopecz Dblpeexbjaa}
+Multi-Font Chinese Character Recognition with Associative Memory Network | Ming Zhang; Ching Y. Suen {Ching Y. Suen Dblpsxchingysuen}; Tien D. Bui {Tien D. Bui Dblpbxtiendbui}
+Image Recognition in Hypercolumnar Scale Space by Sparsely Coded Associative Memory | H. Janßen {H. Janßen Dblpiaxcef}; Jörg Kopecz {Jörg Kopecz Dblpeexbjaa}
 Design Improvements in Associative Memories for Cerebellar Model Articulation Controllers (CMAC) | P.C. Edgar An; W. Thomas Miller; P.C. Parks
 Implementing a “Sense of Time” via Entropy in Associative Memories | Larry M. Manevitz {Larry M. Manevitz Dblpjfxdaji}
 Paging Associative Memories | Russell Beale {Russell Beale Dblpbxrussellbeale}; Tom Jackson {Tom Jackson Dblpchxcchb}; Austin. James {Austin. James Dblpdigxcich}
@@ -70,14 +70,14 @@ The Genetic Programming of an Artificial Nervous System | Hugo de Garis {Hugo de
 Genetically Programmed Neural Network for Solving Pole-Balancing Problem | Borut Maričić
 Neural Net Based Control of the Heating Process | Hannu Koivisto {Hannu Koivisto Dblpfhxegdb}; Pekka Kimpimäki; Heikki Koivo {Heikki Koivo Dblpdfbxfiib}
 A Neural Implementation of Analogic Planning Methods | Pietro G. Morasso {Pietro Morasso Dblpmxpgmorasso}; M. Solari
-USE OF CMAC NEURAL NETWORKS IN REINFORCEMENT SELF-LEARNING CONTROL11The work was supported by the National Science Foundation under the grant MIP-8808995 | Chun-Shin Lin {Chun-Shin Lin Dblpfdxbedd}; Hyongsuk Kim {Hyongsuk Kim Dblpjdxehfb}
+Use of CMAC Neural Networks in Reinforcement Self-Learning Control | Chun-Shin Lin {Chun-Shin Lin Dblpfdxbedd}; Hyongsuk Kim {Hyongsuk Kim Dblpjdxehfb}
 A Self-Organizing Algorithm for the Computational Load Balance of a Concurrent Computer | M. Goldstein
 An Unsupervised Hyperspheric Multi-Layer Feedforward Neural Network Classifier | Daniel N. Nissani {Daniel N. Nissani Dblpcgxgcd}
 A Novel Feature Map Architecture for the Representation of Classifier Condition Sets | Nigel Ball {Nigel Ball Dblpjdxfhji}; Kevin Warwick {Kevin Warwick Dblpaexcihc}
 Self Organizing Feature Maps for Contour Detection in Videophone Images | Roberto Gemello {Roberto Gemello Dblpefxgfh}; Cataldo Lettera {Cataldo Lettera Dblpbfexdeha}; Franco Mana {Franco Mana Dblpbcxbebg}; Lorenzo Masera {Lorenzo Masera Dblpdbfxffhc}
 Self-Organizing Feature Maps for Appraisal of Land Value of Shore Parcels | Eero Carlson
 Finite Element Meshing Using Kohonen's Self-Organizing Maps | Olivier Sarzeaud {Olivier Sarzeaud Dblpbixgdij}; Yann Stephan {Yann Stephan Dblpiaxdafc}; Claude Touzet {Claude Touzet Dblpbidxjhih}
-HENAMnet HOMOGENEOUS ENCODING FOR APPROXIMATION OF MAPPINGS*)*)Supported by Ministery for Research and Technology (BMFT-Project SENROB), under grant 413-5801-29/90 | J. Hakala {J. Hakala Dblpcbdxehha}
+HENAMnet Homogeneous Encoding for Approximation of Mappings | J. Hakala {J. Hakala Dblpcbdxehha}
 Self-Organising Feature Maps for Cursive Script Recognition | Pietro Morasso {Pietro Morasso Dblpmxpgmorasso}
 Enhanced Mapping: an Extension of Topological Mapping to Form Internal Representations and Spatial Mappings | Leo Vercauteren {Leo Vercauteren Dblpfjxfjge}; G. Sieben; Dirk Thierens {Dirk Thierens Dblpbfxdcgb}; G. Otte; L. Boullart
 Dvq: Dynamic Vector Quantization - an Incremental LVQ | Franck Poirier {Franck Poirier Dblpigxcieb}; Alexandre Ferrieux {Alexandre Ferrieux Dblpbeexhjgf}
@@ -96,7 +96,7 @@ Pattern Recognition of Hoarse and Healthy Voices by the Self-Organizing Map | Le
 Layered Self-Adaptive Neural Network Approach to Early Visual Information Processing | Hong Pan {Hong Pan Dblpcixbhdi}; Jian-Feng Feng; Ai-Ke Guo
 A Neural Network for Visual Motion Detection That Can Explain Psychophysical and Physiological Phenomena | Makoto Hirahara {Makoto Hirahara Dblpfcxegfe}; Takashi Nagano {Takashi Nagano Dblpccxdceg}
 A High Degree of Noise Tolerance in Human Visual Flow Discrimination | Makoto Mizuno {Makoto Mizuno Dblpfcxcehj}; Hiroshi Nakajima {Hiroshi Nakajima Dblphixcjib}; Masao Kaneko; Eiki Hida {Eiki Hida Dblpfjxbded}; Minoru Tsukada {Minoru Tsukada Dblpadxbifa}; Hide-aki Saito {Hide-aki Saito Dblpehxdccf}
-Response of Directionally Selective Cells of the Macaque Dorsal Mst Area to Visual Flow with Directional Noise and its Relation to the Noise Tolerance in Human Visual Flow Discrimination | Hide-aki Saito {Hide-aki Saito Dblpehxdccf}; Makoto Mizuno {Makoto Mizuno Dblpfcxcehj}; Hiroshi Nakajima {Hiroshi Nakajima Dblphixcjib}; Masao Kaneko; Eiki Hida {Eiki Hida Dblpfjxbded}; Minoru Tsukada {Minoru Tsukada Dblpadxbifa}
+Response of Directionally Selective Cells of the Macaque Dorsal MST Area to Visual Flow with Directional Noise and its Relation to the Noise Tolerance in Human Visual Flow Discrimination | Hide-aki Saito {Hide-aki Saito Dblpehxdccf}; Makoto Mizuno {Makoto Mizuno Dblpfcxcehj}; Hiroshi Nakajima {Hiroshi Nakajima Dblphixcjib}; Masao Kaneko; Eiki Hida {Eiki Hida Dblpfjxbded}; Minoru Tsukada {Minoru Tsukada Dblpadxbifa}
 A Dynamic Induction Process for Long-Term Potentiation in Hippocampus Studied by Temporal Pattern Stimulation | Takeshi Aihara {Takeshi Aihara Dblphbxdci}; Minoru Tsukada {Minoru Tsukada Dblpadxbifa}; Makoto Mizuno {Makoto Mizuno Dblpfcxcehj}; Hiroshi Kato {Hiroshi Kato Dblpadxjbi}; Ken-ich Ito
 Information Processing and Learning in the Olfactory Bulb | Péter érdi {Péter Érdi Dblpaexbghg}; György Barna {György Barna Dblpahxgbai}
 Patch-Clamp Studies of Cultured Olfactory Bulb Neurons | Kaisa Hartikainen {Kaisa Hartikainen Dblpjdxedag}; Tuula Jalonen; Kimmo Kaski {Kimmo Kaski Dblpefxgdej}
@@ -120,7 +120,7 @@ Functional Specification of a Neural Network | Luc M. W. J. Rutten {Luc M. W. J.
 Fully Connected Neural Networks: Simulation on Massively Parallel Computers | Antonio d'Acierno {Antonio d'Acierno Dblpihxceea}; Renato Del Balio {Renato Del Balio Dblpcjxdfjf}; Roberto Vaccaro {Roberto Vaccaro Dblphcxhbb}
 Parallel Learning Strategies on the EMMA-2 Multiprocessor | Roberto Battiti {Roberto Battiti Dblpadxbgdj}; Anna Maria Colla {Anna Maria Colla Dblpihxhge}
 Effective Neural Network Modeling in C | Gregory L. Tarr {Gregory L. Tarr Dblpjgxffbh}; Steven K. Rogers {Steven K. Rogers Dblphaxfhgi}; Matthew Kabrisky {Matthew Kabrisky Dblpahxdae}; Mark E. Oxley {Mark E. Oxley Dblpaexgdbg}; Kevin L. Priddy {Kevin L. Priddy Dblpbfxgfbh}
-SPEEDING-UP BACKPROPAGATION BY DATA ORTHONORMALIZATION††This work was partially supported by ESPRIT II project N. 5293 | Fernando M. Silva {Fernando M. Silva Dblpedxcbaa}; Luís B. Almeida {Luís B. Almeida Dblpbjxjcjf}
+Speeding-Up Backpropagation by Data Orthonormalization | Fernando M. Silva {Fernando M. Silva Dblpedxcbaa}; Luís B. Almeida {Luís B. Almeida Dblpbjxjcjf}
 Determining Weights of the Hopfield Neural Networks | Shigeo Abe {Shigeo Abe Dblpafxfeaa}
 Recurrent and Feedforward Backpropagation: Performance Studies | H. Behrens; D. Gawronska; Jürgen Hollatz {Jürgen Hollatz Dblpcbxcgfg}; Bernd Schürmann {Bernd Schürmann Dblpsxberndschurmann}
 The Normalized Backpropagation and Some Experiments on Speech Recognition | Enric Monte-Moreno {Enric Monte-Moreno Dblpaaxfhcg}; J. Arcusa; José B. Mariño {José B. Mariño Dblpbbxdcae}; Eduardo Lleida {Eduardo Lleida Dblpbexejjh}
@@ -159,20 +159,20 @@ Comparison and Cooperation of Several Classifiers | Xavier Driancourt {Xavier Dr
 Neural Nets and Task Decomposition | Michel de Bollivier {Michel de Bollivier Dblpdaxdaac}; Patrick Gallinari {Patrick Gallinari Dblpgxpatrickgallinari}; Sylvie Thiria {Sylvie Thiria Dblpbfxfdga}
 Construction of Contiguous DNA Sequences from N-Tuple Content Using Generalizing RAM Neuron Model | Janko Mrsic-Flogel {Janko Mrsic-Flogel Dblpgexedgd}
 A Hybrid Neural Net/Knowledge Based Approach to EEG Analysis | Shail Patel {Shail Patel Dblpefxchfd}; Michael J Denham {Michael J Denham Dblpdxmjdenham}
-Traffic Monitoring with Wisard and Probabilistic Logic Nodes | J.S. Goldstone†; Catherine Myers {Catherine Myers Dblpchxiej}
+Traffic Monitoring with Wisard and Probabilistic Logic Nodes | J.S. Goldstone; Catherine Myers {Catherine Myers Dblpchxiej}
 Realtime ECG Data Compression Using Dual Three Layered Neural Networks for Digital Holter Monitor | Akira Iwata {Akira Iwata Dblpbixgghf}; Yasunori Nagasaka {Yasunori Nagasaka Dblpidxdbdd}; Susumu Kuroyanagi {Susumu Kuroyanagi Dblpgbxeeah}; Nobuo Suzumura {Nobuo Suzumura Dblpbehxdihd}
 Performance Evaluation of Self-Organizing Map Based Neural Equalizers in Dynamic Discrete-Signal Detection | Teuvo Kohonen {Teuvo Kohonen Dblpkxteuvokohonen}; Kimmo Raivio {Kimmo Raivio Dblpifxfagc}; Olli Simula {Olli Simula Dblpgexgbbb}; Jukka Henriksson {Jukka Henriksson Dblpcgxbddf}
 A Hopfield-like structure to extract road boundaries from a road image | Simone Santini {Simone Santini Dblpcbxeijj}; Alberto Del Bimbo {Alberto Del Bimbo Dblpbxalbertodelbimbo}; Ramesh Jain {Ramesh Jain Dblpjxrameshjain}
 The Impact of the Learning–Set Size in Handwritten–Digit Recognition | Ulrich H.-G. Kreßel {Ulrich Kressel Dblpbbxebci}
 A Kind of Generalized Hopfield Continuous Model and its Application to the Optimal Distribution of Reactive Power Sources in Power Systems | Wen Fushuan; Han Zhenxiang
 Significant Variable Pairs Which Effect Neural Network Derived Personnel Screening Scores | Alvin J. Surkan {Alvin J. Surkan Dblpeexcbha}; Kimberly J. Surkan
-APPLICATION OF THE SELF-ORGANISING FEATURE MAP AND LEARNING VECTOR QUANTISATION TO RADAR CLUTTER CLASSIFICATION11This work was performed while the first authour was completing his M.Eng. thesis at McMaster University | Richard Mann {Richard Mann Dblpcbxehhc}; Simon Hay kin
+Application of the Self-Organising Feature Map and Learning Vector Quantisation to Radar Clutter Classification | Richard Mann {Richard Mann Dblpcbxehhc}; Simon Haykin {Simon Haykin Dblpihxdaea}
 Applications of Neural Networks in Control Technology | Raymond R. Stroud; Tom J. Harris; Karen L. Taylor Burge {Karen L. Taylor Burge Dblpbdbxicbb}
 Financial Data Recognition and Prediction Using Neural Networks | David L. Binks; Nigel M. Allinson {Nigel M. Allinson Dblpaxnigelmallinson}
 Learning to Classify Natural Language Titles in a Recurrent Connectionist Model | Stefan Wermter {Stefan Wermter Dblpadxdjbe}
 The Representation of Abstract Entities in Artificial Neural Networks | Esko Marjomaa {Esko Marjomaa Dblpfaxidi}
-A NETWORK-MODEL FOR BINOCULAR INTERACTION IN THE THALAMO-CORTICAL FEEDBACK-SYSTEM **supported by the Stiftung Volkswagenwerk | Fotios Giannakopoulos {Fotios Giannakopoulos Dblpfexdbhh}; Dietmar Heinke {Dietmar Heinke Dblpjfxcecj}; Johannes Best
-A NEURAL NET MODEL OF SPELLING DEVELOPMENT**The research reported in this paper was supported by grants to the first author from the Medical Research Council (U.K), the Economic and Social Research Council (U.K.), and the Leverhulme Trust. We are grateful to the schools which allowed us to collect the data reported here | Gordon D.A. Brown {Gordon D.A. Brown Dblpfbxdaac}; Joanna L. Romney; Richard P.W. Loosemore; Frances L. Watson
+A Network-Model for Binocular Interaction in the Thalamo-Cortical Feedback-System | Fotios Giannakopoulos {Fotios Giannakopoulos Dblpfexdbhh}; Dietmar Heinke {Dietmar Heinke Dblpjfxcecj}; Johannes Best
+A Neural Net Model of Spelling Development | Gordon D.A. Brown {Gordon D.A. Brown Dblpfbxdaac}; Joanna L. Romney; Richard P.W. Loosemore; Frances L. Watson
 Neural Nets for Intelligent Tutoring Systems | Roberto Battiti {Roberto Battiti Dblpadxbgdj}; Roberto Serra {Roberto Serra Dblpjbxfca}
 Autonomous Control of Selective Attention: Scan Architectures | Eric O. Postma {Eric O. Postma Dblpdaxggeh}; H. Jaap van den Herik {H. Jaap van den Herik Dblphxhjaapvandenherik}; Patrick T.W. Hudson {Patrick T.W. Hudson Dblphhxbhjd}
 Spatiotemporal Correlation in the Cerebellum | Maikl Braamhof
