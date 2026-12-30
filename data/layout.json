@@ -15755,9 +15755,9 @@
   -271.2,
   -3176.5
  ],
- "name:guang-li-dblpbexdhge": [
-  -4846.5,
-  198.1
+ "name:guang-li": [
+  -4926.1,
+  114.8
  ],
  "name:guang-zheng-zhang-dblpjjxcafe": [
   971.3,
@@ -22107,9 +22107,9 @@
   5530.4,
   460.7
  ],
- "name:jian-dong-liang-dblpbjxccai": [
-  -3813.0,
-  2381.7
+ "name:jian-dong-liang": [
+  -3878.4,
+  2514.5
  ],
  "name:jian-feng-feng": [
   -4818.4,
@@ -22134,6 +22134,10 @@
  "name:jian-li-dblpddxfeeiyia": [
   -4677.2,
   -887.5
+ ],
+ "name:jian-liang-dblpbjxccai": [
+  -3748.8,
+  2299.3
  ],
  "name:jian-liu-dblpdfxcjf": [
   2783.0,
@@ -29223,6 +29227,10 @@
   3373.0,
   273.8
  ],
+ "name:liang-zhang": [
+  7474.6,
+  0.0
+ ],
  "name:liang-zhang-dblpfaxghfj": [
   -3565.5,
   -3428.7
@@ -34843,9 +34851,9 @@
   3009.3,
   5793.7
  ],
- "name:ming-zhang-dblphdxbiee": [
-  -4999.3,
-  -3731.3
+ "name:ming-zhang": [
+  -4926.0,
+  -3605.5
  ],
  "name:ming-zhang-dblphdxbieeyb": [
   -2486.0,
@@ -45594,10 +45602,6 @@
  "name:simon-hakenes-dblpceixfjai": [
   -40.0,
   -248.0
- ],
- "name:simon-hay-kin": [
-  -3082.9,
-  -6344.1
  ],
  "name:simon-haykin-dblpihxdaea": [
   -1816.5,
@@ -58254,6 +58258,10 @@
  "name:zelong-wang-dblpdgxhggg": [
   -2944.6,
   -4896.3
+ ],
+ "name:zemin-liu": [
+  -7474.6,
+  0.0
  ],
  "name:zemin-liu-dblpdgxgbjc": [
   -3499.5,

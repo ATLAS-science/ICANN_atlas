@@ -2,7 +2,7 @@ edition,year,kind,title,people,session,track,programme
 1,1991,paper,Probabilistic Approach for Multiclass Classification with Neural Networks,Philippe Refregier; François Vallet,,,icann1991.txt
 1,1991,paper,On the Feedback Perceptron,Giuseppe Martinelli; Renzo Perfetti,,,icann1991.txt
 1,1991,paper,Mathematical Aspects of Neuro-Dynamics for Combinatorial Optimization,Yoshinori Uesaka,,,icann1991.txt
-1,1991,paper,The Quantitative Description of Pln Network's Behavior,Bo Zhang; Ling Zhang; Huai Zhang,,,icann1991.txt
+1,1991,paper,The Quantitative Description of PLN Network's Behavior,Bo Zhang; Ling Zhang; Huai Zhang,,,icann1991.txt
 1,1991,paper,Predicting the Annealing Range by Computing Critical Temperature in Mean Field Annealing for the Traveling Salesman Problem,Chan Ik Park,,,icann1991.txt
 1,1991,paper,"Orders of Approximation of Neural Networks to Brain Structure: Levels, Modules and Computing Power",Patrick T.W. Hudson; R. Hans Phaf,,,icann1991.txt
 1,1991,paper,A Provably Convergent Perceptron-Like Algorithm for Learning Hypercubic Decision Regions,Robert C. Williamson; William A. Sethares,,,icann1991.txt
@@ -20,7 +20,7 @@ edition,year,kind,title,people,session,track,programme
 1,1991,paper,Gap-Removal Image Transformation for Alias,Peter Bock; Richard M. Rovner,,,icann1991.txt
 1,1991,paper,Image Segmentation Using 4 Direction Line-Processes and Winner-Take-All,Josiane Zerubia; Davi Geiger,,,icann1991.txt
 1,1991,paper,Constraint Satisfaction Neural Networks for Image Segmentation,Wei-Chung Lin; Eric Chen-Kuo Tsao; Chin-Tu Chen,,,icann1991.txt
-1,1991,paper,A Cut-Point Recognition Algorithm Using Pln Node,Teresa Bernarda Ludermir,,,icann1991.txt
+1,1991,paper,A Cut-Point Recognition Algorithm Using PLN Node,Teresa Bernarda Ludermir,,,icann1991.txt
 1,1991,paper,A Novel Character Recognition System Using a Contextual Feedback Connectionist Module to Enhance System Performance,John M. Rice,,,icann1991.txt
 1,1991,paper,NN and Heuristic Approach to Character Recognition,Aziz Moukrim; Corinne Muller,,,icann1991.txt
 1,1991,paper,Similarity-Invariant Recognition of Visual Images with Help of Kohonen's Mapping Formation Algorithm,A.P. Kartashov,,,icann1991.txt
@@ -28,7 +28,7 @@ edition,year,kind,title,people,session,track,programme
 1,1991,paper,Model-Based Object Recognition Using Artificial Neural Networks,George N. Bebis; George M. Papadourakis,,,icann1991.txt
 1,1991,paper,Automatic Classification of Visual Evoked Potentials by Feedforward Neural Networks,Juan A. Sigüenza; S. González; José R. Dorronsoro; Vicente López,,,icann1991.txt
 1,1991,paper,A Neural Network Model for Control and Stabilization of Reverberating Pattern Sequences,Hans-Joachim Böhme; Edgar Körner,,,icann1991.txt
-1,1991,paper,Results Obtained with the Autogenerative Nodal Memory (Anm) Model Neural Network,Frank A. Monaco,,,icann1991.txt
+1,1991,paper,Results Obtained with the Autogenerative Nodal Memory (ANM) Model Neural Network,Frank A. Monaco,,,icann1991.txt
 1,1991,paper,Learning Topological Mappings for Skeletal Representation,Chung-Chih Chen,,,icann1991.txt
 1,1991,paper,Basins of Attraction in Neural Network Models Trained with External Fields,H W Yau; D J Wallace,,,icann1991.txt
 1,1991,paper,Fast Learning Algorithms for Neural Networks,Nicolaos B. Karayiannis; Anastasios N. Venetsanopoulos,,,icann1991.txt
@@ -39,14 +39,14 @@ edition,year,kind,title,people,session,track,programme
 1,1991,paper,Prediction and Generalization in Logical Neural Nets,Sheng-Wei Zhang; T. John Stonham,,,icann1991.txt
 1,1991,paper,Fusion-Technology and the Design of Evolutionary Machines for Neural Networks,Michael Zaus; Roland Megnet,,,icann1991.txt
 1,1991,paper,Synaptic Growth As A Learning Model,Stephen M. Bauer; Raj Acharya,,,icann1991.txt
-1,1991,paper,LEARNING AND GENERALIZATION IN ADAPTIVE LOGIC NETWORKS *1This research has been partially supported by the Natural Sciences and Engineering Research Council of Canada (NSERC) under operating grant OGP-5714,William W. Armstrong; Andrew Dwelly; Jian Dong Liang; Dekang Lin; Scott Reynolds,,,icann1991.txt
+1,1991,paper,Learning and Generalization in Adaptive Logic Networks,William W. Armstrong; Andrew Dwelly; Jian Dong Liang; Dekang Lin; Scott Reynolds,,,icann1991.txt
 1,1991,paper,A Comparison between Real and Complex Valued Neural Networks in Communication Applications,Nevio Benvenuto; Michele Marchesi; Francesco Piazza; Aurelio Uncini,,,icann1991.txt
 1,1991,paper,Sdnn: an O(1) Parallel Processing with Strictly Digital Neural Networks for Combinatorial Optimization in Large Scale N-QUEEN Problem,Tohru Nakagawa; Hajime KItagawa,,,icann1991.txt
 1,1991,paper,Stability Results of a Class of Continuous Associative Memories with High-Capacity,Tzi-Dar Chiueh,,,icann1991.txt
 1,1991,paper,On the Retrieval in Hopfield Nets with a Finite Range of Connections,Eva Koscielny-Bunde,,,icann1991.txt
 1,1991,paper,Tolerance of a Binary Associative Memory Towards Stuck-at-Faults,U. Rueckert; H. Surmann,,,icann1991.txt
 1,1991,paper,Multi-Font Chinese Character Recognition with Associative Memory Network,Ming Zhang; Ching Y. Suen; Tien D. Bui,,,icann1991.txt
-1,1991,paper,Image Recognition in Hypercolumnar Scale Space by Sparsely Coded Associative Memory †,H. Janßen; Jörg Kopecz,,,icann1991.txt
+1,1991,paper,Image Recognition in Hypercolumnar Scale Space by Sparsely Coded Associative Memory,H. Janßen; Jörg Kopecz,,,icann1991.txt
 1,1991,paper,Design Improvements in Associative Memories for Cerebellar Model Articulation Controllers (CMAC),P.C. Edgar An; W. Thomas Miller; P.C. Parks,,,icann1991.txt
 1,1991,paper,Implementing a “Sense of Time” via Entropy in Associative Memories,Larry Michael Manevitz,,,icann1991.txt
 1,1991,paper,Paging Associative Memories,Russell Beale; Tom Jackson; Austin. James,,,icann1991.txt
@@ -66,14 +66,14 @@ edition,year,kind,title,people,session,track,programme
 1,1991,paper,Genetically Programmed Neural Network for Solving Pole-Balancing Problem,Borut Maričić,,,icann1991.txt
 1,1991,paper,Neural Net Based Control of the Heating Process,Hannu Koivisto; Pekka Kimpimäki; Heikki Koivo,,,icann1991.txt
 1,1991,paper,A Neural Implementation of Analogic Planning Methods,Pietro Morasso; M. Solari,,,icann1991.txt
-1,1991,paper,USE OF CMAC NEURAL NETWORKS IN REINFORCEMENT SELF-LEARNING CONTROL11The work was supported by the National Science Foundation under the grant MIP-8808995,Chun-Shin Lin; Hyongsuk Kim,,,icann1991.txt
+1,1991,paper,Use of CMAC Neural Networks in Reinforcement Self-Learning Control,Chun-Shin Lin; Hyongsuk Kim,,,icann1991.txt
 1,1991,paper,A Self-Organizing Algorithm for the Computational Load Balance of a Concurrent Computer,M. Goldstein,,,icann1991.txt
 1,1991,paper,An Unsupervised Hyperspheric Multi-Layer Feedforward Neural Network Classifier,Daniel N. Nissani,,,icann1991.txt
 1,1991,paper,A Novel Feature Map Architecture for the Representation of Classifier Condition Sets,Nigel R. Ball; Kevin Warwick,,,icann1991.txt
 1,1991,paper,Self Organizing Feature Maps for Contour Detection in Videophone Images,Roberto Gemello; Cataldo Lettera; Franco Mana; Lorenzo Masera,,,icann1991.txt
 1,1991,paper,Self-Organizing Feature Maps for Appraisal of Land Value of Shore Parcels,Eero Carlson,,,icann1991.txt
 1,1991,paper,Finite Element Meshing Using Kohonen's Self-Organizing Maps,Olivier Sarzeaud; Yann Stephan; Claude Touzet,,,icann1991.txt
-1,1991,paper,"HENAMnet HOMOGENEOUS ENCODING FOR APPROXIMATION OF MAPPINGS*)*)Supported by Ministery for Research and Technology (BMFT-Project SENROB), under grant 413-5801-29/90",J. Hakala,,,icann1991.txt
+1,1991,paper,HENAMnet Homogeneous Encoding for Approximation of Mappings,J. Hakala,,,icann1991.txt
 1,1991,paper,Self-Organising Feature Maps for Cursive Script Recognition,Pietro Morasso,,,icann1991.txt
 1,1991,paper,Enhanced Mapping: an Extension of Topological Mapping to Form Internal Representations and Spatial Mappings,Leo Vercauteren; G. Sieben; Dirk Thierens; G. Otte; L. Boullart,,,icann1991.txt
 1,1991,paper,Dvq: Dynamic Vector Quantization - an Incremental LVQ,Franck Poirier; Alexandre Ferrieux,,,icann1991.txt
@@ -92,7 +92,7 @@ edition,year,kind,title,people,session,track,programme
 1,1991,paper,Layered Self-Adaptive Neural Network Approach to Early Visual Information Processing,Hong Pan; Jian-Feng Feng; Ai-Ke Guo,,,icann1991.txt
 1,1991,paper,A Neural Network for Visual Motion Detection That Can Explain Psychophysical and Physiological Phenomena,Makoto Hirahara; Takashi Nagano,,,icann1991.txt
 1,1991,paper,A High Degree of Noise Tolerance in Human Visual Flow Discrimination,Makoto Mizuno; Hiroshi Nakajima; Masao Kaneko; Eiki Hida; Minoru Tsukada; Hide-aki Saito,,,icann1991.txt
-1,1991,paper,Response of Directionally Selective Cells of the Macaque Dorsal Mst Area to Visual Flow with Directional Noise and its Relation to the Noise Tolerance in Human Visual Flow Discrimination,Hide-aki Saito; Makoto Mizuno; Hiroshi Nakajima; Masao Kaneko; Eiki Hida; Minoru Tsukada,,,icann1991.txt
+1,1991,paper,Response of Directionally Selective Cells of the Macaque Dorsal MST Area to Visual Flow with Directional Noise and its Relation to the Noise Tolerance in Human Visual Flow Discrimination,Hide-aki Saito; Makoto Mizuno; Hiroshi Nakajima; Masao Kaneko; Eiki Hida; Minoru Tsukada,,,icann1991.txt
 1,1991,paper,A Dynamic Induction Process for Long-Term Potentiation in Hippocampus Studied by Temporal Pattern Stimulation,Takeshi Aihara; Minoru Tsukada; Makoto Mizuno; Hiroshi Kato; Ken-ich Ito,,,icann1991.txt
 1,1991,paper,Information Processing and Learning in the Olfactory Bulb,Péter Érdi; György Barna,,,icann1991.txt
 1,1991,paper,Patch-Clamp Studies of Cultured Olfactory Bulb Neurons,Kaisa Hartikainen; Tuula Jalonen; Kimmo Kaski,,,icann1991.txt
@@ -116,7 +116,7 @@ edition,year,kind,title,people,session,track,programme
 1,1991,paper,Fully Connected Neural Networks: Simulation on Massively Parallel Computers,Antonio d'Acierno; Renato Del Balio; Roberto Vaccaro,,,icann1991.txt
 1,1991,paper,Parallel Learning Strategies on the EMMA-2 Multiprocessor,Roberto Battiti; Anna Maria Colla,,,icann1991.txt
 1,1991,paper,Effective Neural Network Modeling in C,Gregory L. Tarr; Steven K. Rogers; Matthew Kabrisky; Mark E. Oxley; Kevin L. Priddy,,,icann1991.txt
-1,1991,paper,SPEEDING-UP BACKPROPAGATION BY DATA ORTHONORMALIZATION††This work was partially supported by ESPRIT II project N. 5293,Fernando M. Silva; Luís B. Almeida,,,icann1991.txt
+1,1991,paper,Speeding-Up Backpropagation by Data Orthonormalization,Fernando M. Silva; Luís B. Almeida,,,icann1991.txt
 1,1991,paper,Determining Weights of the Hopfield Neural Networks,Shigeo Abe,,,icann1991.txt
 1,1991,paper,Recurrent and Feedforward Backpropagation: Performance Studies,H. Behrens; D. Gawronska; Jürgen Hollatz; Bernd Schürmann,,,icann1991.txt
 1,1991,paper,The Normalized Backpropagation and Some Experiments on Speech Recognition,Enric Monte-Moreno; J. Arcusa; José B. Mariño; Eduardo Lleida,,,icann1991.txt
@@ -155,20 +155,20 @@ edition,year,kind,title,people,session,track,programme
 1,1991,paper,Neural Nets and Task Decomposition,Michel de Bollivier; Patrick Gallinari; Sylvie Thiria,,,icann1991.txt
 1,1991,paper,Construction of Contiguous DNA Sequences from N-Tuple Content Using Generalizing RAM Neuron Model,Janko Mrsic-Flogel,,,icann1991.txt
 1,1991,paper,A Hybrid Neural Net/Knowledge Based Approach to EEG Analysis,Shail Patel; Michael J Denham,,,icann1991.txt
-1,1991,paper,Traffic Monitoring with Wisard and Probabilistic Logic Nodes,J.S. Goldstone†; Catherine Myers,,,icann1991.txt
+1,1991,paper,Traffic Monitoring with Wisard and Probabilistic Logic Nodes,J.S. Goldstone; Catherine Myers,,,icann1991.txt
 1,1991,paper,Realtime ECG Data Compression Using Dual Three Layered Neural Networks for Digital Holter Monitor,Akira Iwata; Yasunori Nagasaka; Susumu Kuroyanagi; Nobuo Suzumura,,,icann1991.txt
 1,1991,paper,Performance Evaluation of Self-Organizing Map Based Neural Equalizers in Dynamic Discrete-Signal Detection,Teuvo Kohonen; Kimmo Raivio; Olli Simula; Jukka Henriksson,,,icann1991.txt
 1,1991,paper,A Hopfield-like structure to extract road boundaries from a road image,Simone Santini; Alberto Del Bimbo; Ramesh Jain,,,icann1991.txt
 1,1991,paper,The Impact of the Learning–Set Size in Handwritten–Digit Recognition,Ulrich Kressel,,,icann1991.txt
 1,1991,paper,A Kind of Generalized Hopfield Continuous Model and its Application to the Optimal Distribution of Reactive Power Sources in Power Systems,Wen Fushuan; Han Zhenxiang,,,icann1991.txt
 1,1991,paper,Significant Variable Pairs Which Effect Neural Network Derived Personnel Screening Scores,Alvin J. Surkan; Kimberly J. Surkan,,,icann1991.txt
-1,1991,paper,APPLICATION OF THE SELF-ORGANISING FEATURE MAP AND LEARNING VECTOR QUANTISATION TO RADAR CLUTTER CLASSIFICATION11This work was performed while the first authour was completing his M.Eng. thesis at McMaster University,Richard Mann; Simon Hay kin,,,icann1991.txt
+1,1991,paper,Application of the Self-Organising Feature Map and Learning Vector Quantisation to Radar Clutter Classification,Richard Mann; Simon Haykin,,,icann1991.txt
 1,1991,paper,Applications of Neural Networks in Control Technology,Raymond R. Stroud; Tom J. Harris; Karen L. Taylor Burge,,,icann1991.txt
 1,1991,paper,Financial Data Recognition and Prediction Using Neural Networks,David L. Binks; Nigel M. Allinson,,,icann1991.txt
 1,1991,paper,Learning to Classify Natural Language Titles in a Recurrent Connectionist Model,Stefan Wermter,,,icann1991.txt
 1,1991,paper,The Representation of Abstract Entities in Artificial Neural Networks,Esko Marjomaa,,,icann1991.txt
-1,1991,paper,A NETWORK-MODEL FOR BINOCULAR INTERACTION IN THE THALAMO-CORTICAL FEEDBACK-SYSTEM **supported by the Stiftung Volkswagenwerk,Fotios Giannakopoulos; Dietmar Heinke; Johannes Best,,,icann1991.txt
-1,1991,paper,"A NEURAL NET MODEL OF SPELLING DEVELOPMENT**The research reported in this paper was supported by grants to the first author from the Medical Research Council (U.K), the Economic and Social Research Council (U.K.), and the Leverhulme Trust. We are grateful to the schools which allowed us to collect the data reported here",Gordon D.A. Brown; Joanna L. Romney; Richard P.W. Loosemore; Frances L. Watson,,,icann1991.txt
+1,1991,paper,A Network-Model for Binocular Interaction in the Thalamo-Cortical Feedback-System,Fotios Giannakopoulos; Dietmar Heinke; Johannes Best,,,icann1991.txt
+1,1991,paper,A Neural Net Model of Spelling Development,Gordon D.A. Brown; Joanna L. Romney; Richard P.W. Loosemore; Frances L. Watson,,,icann1991.txt
 1,1991,paper,Neural Nets for Intelligent Tutoring Systems,Roberto Battiti; Roberto Serra,,,icann1991.txt
 1,1991,paper,Autonomous Control of Selective Attention: Scan Architectures,Eric O. Postma; H. Jaap van den Herik; Patrick T.W. Hudson,,,icann1991.txt
 1,1991,paper,Spatiotemporal Correlation in the Cerebellum,Maikl Braamhof,,,icann1991.txt
@@ -306,7 +306,7 @@ edition,year,kind,title,people,session,track,programme
 2,1992,paper,The Speed and Slips of Mental Arithmetic,Richard Dallaway,,,icann1992.txt
 2,1992,paper,Looks recognition by Adaptive Junction,Yoshiaki Ajioka; Kazunori Inoue,,,icann1992.txt
 2,1992,paper,A Connectionist Approach to Effects of Anxiety and Task Difficulty on Learning,Aluízio F. R. Araújo,,,icann1992.txt
-2,1992,paper,"A Neural Network Architecture which uses Cellular Automata to get Context-Specific Associative Memory11Supported by the German Federal Department of Research and Technology (BMFT), Grant No. 413-5839-01 IN 101D",Hans-Joachim Böhme; Edgar Körner; Horst-Michael Gross; R. Moeller,,,icann1992.txt
+2,1992,paper,A Neural Network Architecture which uses Cellular Automata to get Context-Specific Associative Memory,Hans-Joachim Böhme; Edgar Körner; Horst-Michael Gross; R. Moeller,,,icann1992.txt
 2,1992,paper,"Temporal order, timing, and probability context effects on pattern recognition and categorization in neural networks",Jean-Paul Banquet; J.L. Contreras-Vidal,,,icann1992.txt
 2,1992,paper,Distributed Representation: A critique of minimal networks,F.P. Cilliers,,,icann1992.txt
 2,1992,paper,To simulate or not to simulate…,Scj Garth,,,icann1992.txt
@@ -365,13 +365,13 @@ edition,year,kind,title,people,session,track,programme
 2,1992,paper,Machine-generated music with themes,Markus Jakobsson,,,icann1992.txt
 2,1992,paper,A Neural Network for Hyphenation,Walter Daelemans; Antal van den Bosch,,,icann1992.txt
 2,1992,paper,Temporal Sparse Distributed Memory: Identifying Temporal Patterns via Homeomorphic Contractions of Memory,Larry Michael Manevitz,,,icann1992.txt
-2,1992,paper,"Communication Load Reduction for Neural Network Implementations on Message Passing Multicomputer††Supported by Federal Ministry for Research and Technology (BMFT–Project SENROB), grant ITN 9105 AO and by the Ministry of Science and Research (MWF)",B. Kreimeier; M. Schöne; Rolf Eckmiller,,,icann1992.txt
+2,1992,paper,Communication Load Reduction for Neural Network Implementations on Message Passing Multicomputer,B. Kreimeier; M. Schöne; Rolf Eckmiller,,,icann1992.txt
 2,1992,paper,Teaching a Neural Network to Play GO–MOKU,Bernd Freisleben,,,icann1992.txt
 2,1992,paper,The Neural Composer: A Network for Musical Applications,Bernd Freisleben,,,icann1992.txt
 2,1992,paper,Quadratic load flow calculation in electric power systems using a Hopfield model,Hiroyuki Mori,,,icann1992.txt
 2,1992,paper,Object Recognition in Traffic Scenes by Neural Networks,Bernhard Blöchl; Lampros Tsinas,,,icann1992.txt
 2,1992,paper,A unified theory of edge-preserving smoothing,Wesley E. Snyder; Youn-Sik Han; Griff L. Bilbro,,,icann1992.txt
-2,1992,paper,NES: a neural shell for diagnostic expert systems**The support of “Progetto Finalizzato Sistemi Informatici e Calcolo Parallelo” is gratefully acknowledged,Ernesto Burattini; Massimo De Gregorio; Guglielmo Tamburrini,,,icann1992.txt
+2,1992,paper,NES: a neural shell for diagnostic expert systems,Ernesto Burattini; Massimo De Gregorio; Guglielmo Tamburrini,,,icann1992.txt
 3,1993,session,Plenary Contributions,,,,icann1993.txt
 3,1993,invited,Dynamic Coupling in Cortical Neural Networks,Ad Aertsen,Plenary Contributions,,icann1993.txt
 3,1993,invited,Keeping Neural Networks Simple,Geoffrey E. Hinton; Drew van Camp,Plenary Contributions,,icann1993.txt
@@ -7389,7 +7389,7 @@ edition,year,kind,title,people,session,track,programme
 32,2023,session,Generative and Adversarial Learning 2,Grigorios Gasteratos,,,icann2023.txt
 32,2023,paper,ANODE-GAN: Incomplete Time Series Imputation by Augmented Neural ODE-Based Generative Adversarial Networks,Zhuoqing Chang; Shubo Liu; Zhaohui Cai; Guoqing Tu,Generative and Adversarial Learning 2,,icann2023.txt
 32,2023,paper,Boosting Adversarial Transferability Through Intermediate Feature,Chenghai He; Xiaoqian Li; Xiaohang Zhang; Kai Zhang; Hailing Li; Gang Xiong; Xuan Li,Generative and Adversarial Learning 2,,icann2023.txt
-32,2023,paper,Generative Event Extraction via Internal Knowledge-Enhanced Prompt Learning,Hetian Song; Qingmeng Zhu; Zhipeng Yu; Jian Dong Liang; Hao He,Generative and Adversarial Learning 2,,icann2023.txt
+32,2023,paper,Generative Event Extraction via Internal Knowledge-Enhanced Prompt Learning,Hetian Song; Qingmeng Zhu; Zhipeng Yu; Jian Liang; Hao He,Generative and Adversarial Learning 2,,icann2023.txt
 32,2023,paper,Towards Robustness of Large Language Models on Text-to-SQL Task: An Adversarial and Cross-Domain Investigation,Weixu Zhang; Yu Wang; Ming Fan,Generative and Adversarial Learning 2,,icann2023.txt
 32,2023,paper,TransNoise: Transferable Universal Adversarial Noise for Adversarial Attack,Yier Wei; Haichang Gao; Yufei Wang; Huan Liu; Yipeng Gao; Sainan Luo; Qianwen Guo,Generative and Adversarial Learning 2,,icann2023.txt
 32,2023,session,"Machine Learning, Generative Adversarial",Romain Ferrand,,,icann2023.txt

@@ -111,7 +111,7 @@ Rule-extraction from radial basis function networks | Kenneth McGarry {Kenneth M
 Chemical structure matching using correlation matrix memories | Jim Austin {Jim Austin Dblpaxjimaustin}; Aaron Turner {Aaron Turner Dblpabxdjd}; Mick Turner {Mick Turner Dblpjexeeic}; Ken Lees {Ken Lees Dblpcixcgg}
 The study of micro-arousals using neural network analysis of the EEG | M. Zamora; Lionel Tarassenko {Lionel Tarassenko Dblpaaxbgci}
 Analysis of IC fabrication processes using self-organizing maps | S. Rüping; J. Müller
-Application of a reduced Hopfield neural net on dynamic routing in real time communication network | Liang Zhang {Liang Zhang Dblpfaxghfj}; Zemin Liu {Zemin Liu Dblpdgxgbjc}
+Application of a reduced Hopfield neural net on dynamic routing in real time communication network | Liang Zhang; Zemin Liu
 Optimization of surface component mounting on the printed circuit board using SOM-TSP method | Kikuo Fujimura {Kikuo Fujimura Dblpfxkikuofujimura}; Kikuo Obu-Cann {Kikuo Obu-Cann Dblpcehxfedh}; Heizo Tokutaka {Heizo Tokutaka Dblpedxfdhc}
 A neural network model for an electronic nose based on quartz-crystal microbalance sensors | M. Nakamura; I. Sugimoto
 A nonlinear oscillator network circuit for image segmentation with double-threshold phase detection | Hiroshi Ando {Hiroshi Ando Dblpdcxgafj}; Makoto Miyake {Makoto Miyake Dblpecxgdji}; Takashi Morie {Takashi Morie Dblpjdxbibb}; Makoto Nagata {Makoto Nagata Dblpjfxcacj}; Atsushi Iwata {Atsushi Iwata Dblpbhxbjcf}

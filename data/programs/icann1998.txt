@@ -70,7 +70,7 @@ Non-compositional Representation in Connectionist Networks | Ronald L. Chrisley 
 A connectionist model for categorical perception and symbol grounding | Alberto Greco {Alberto Greco Dblpdexbbedyc}; Angelo Cangelosi {Angelo Cangelosi Dblphjxeeea}; Stevan Harnad {Stevan Harnad Dblphxstevanharnad}
 Enriched lexical representations, large corpora, and the performance of SRNs | Ronan G. Reilly {Ronan G. Reilly Dblprxronangreilly}
 @session Oral Presentations: Autonomous Robotics and Adaptive Behavior |
-Using Focus to Direct Environmental Mapping | Guang Li {Guang Li Dblpbexdhge}; Bertil Svensson {Bertil Svensson Dblpbdxhhb}
+Using Focus to Direct Environmental Mapping | Guang Li; Bertil Svensson {Bertil Svensson Dblpbdxhhb}
 A biologically inspired adaptive control architecture based on neural networks for a four-legged walking machine | Winfried Ilg {Winfried Ilg Dblpbdxeehf}; Jan Christian Albiez {Jan Christian Albiez Dblpjdxegab}; H. Jedele {H. Jedele Dblpjaxcedh}
 2-D Pole Balancing with Recurrent Evolutionary Networks | Faustino Gomez {Faustino J. Gomez Dblphdxfdcf}; Risto Miikkulainen {Risto Miikkulainen Dblpmxristomiikkulainen}
 GripSee: A Robot for Visually-Guided Grasping | Mark Becker {Mark Becker Dblpaexghjb}; Efthimia Kefalea {Efthimia Kefalea Dblpdexcjab}; Eric Maël {Eric Maël Dblpajxdgfb}; Christoph von der Malsburg {Christoph von der Malsburg Dblpvxvdmalsburg}; Mike Pagel {Mike Pagel Dblpejxfbbe}; Jochen Triesch {Jochen Triesch Dblpcexcjbi}; Jan C. Vorbrüggen {Jan C. Vorbrüggen Dblpccxfjbd}; Stefan Zadel {Stefan Zadel Dblpehxghef}

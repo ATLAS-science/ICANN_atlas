@@ -119,7 +119,7 @@ Unsupervised methods for finding linguistic categories | Steven Finch {Steven Fi
 The Speed and Slips of Mental Arithmetic | Richard Dallaway
 Looks recognition by Adaptive Junction | Yoshiaki Ajioka {Yoshiaki Ajioka Dblpdgxdjae}; Kazunori Inoue {Kazunori Inoue Dblpgixfhfd}
 A Connectionist Approach to Effects of Anxiety and Task Difficulty on Learning | Aluizio F.R. Araujo {Aluízio F. R. Araújo Dblpaxafraraujo}
-A Neural Network Architecture which uses Cellular Automata to get Context-Specific Associative Memory11Supported by the German Federal Department of Research and Technology (BMFT), Grant No. 413-5839-01 IN 101D | Hans-Joachim Böhme {Hans-Joachim Böhme Dblpifxjhf}; Edgar Körner {Edgar Körner Dblpcbxbjib}; Horst-Michael Groß {Horst-Michael Gross Dblpgxhorstmichaelgross}; R. Moeller
+A Neural Network Architecture which uses Cellular Automata to get Context-Specific Associative Memory | Hans-Joachim Böhme {Hans-Joachim Böhme Dblpifxjhf}; Edgar Körner {Edgar Körner Dblpcbxbjib}; Horst-Michael Groß {Horst-Michael Gross Dblpgxhorstmichaelgross}; R. Moeller
 Temporal order, timing, and probability context effects on pattern recognition and categorization in neural networks | Jean-Paul Banquet {Jean-Paul Banquet Dblpeaxbigi}; J.L. Contreras-Vidal
 Distributed Representation: A critique of minimal networks | F.P. Cilliers
 To simulate or not to simulate… | Scj Garth
@@ -178,10 +178,10 @@ Pattern Classification Using Neural Networks for Diagnostic Problem Solving | K.
 Machine-generated music with themes | Markus Jakobsson {Markus Jakobsson Dblpjixfcig}
 A Neural Network for Hyphenation | Walter Daelemans {Walter Daelemans Dblpdxwalterdaelemans}; Antal van den Bosch {Antal van den Bosch Dblpbxavdbosch}
 Temporal Sparse Distributed Memory: Identifying Temporal Patterns via Homeomorphic Contractions of Memory | Larry Michael Manevitz {Larry M. Manevitz Dblpjfxdaji}
-Communication Load Reduction for Neural Network Implementations on Message Passing Multicomputer††Supported by Federal Ministry for Research and Technology (BMFT–Project SENROB), grant ITN 9105 AO and by the Ministry of Science and Research (MWF) | B. Kreimeier {B. Kreimeier Dblpcbdxegaa}; M. Schöne {M. Schöne Dblpdbcxgdhj}; Rolf Eckmiller {Rolf Eckmiller Dblpffxehdi}
+Communication Load Reduction for Neural Network Implementations on Message Passing Multicomputer | B. Kreimeier {B. Kreimeier Dblpcbdxegaa}; M. Schöne {M. Schöne Dblpdbcxgdhj}; Rolf Eckmiller {Rolf Eckmiller Dblpffxehdi}
 Teaching a Neural Network to Play GO–MOKU | Bernd Freisleben {Bernd Freisleben Dblpfxberndfreisleben}
 The Neural Composer: A Network for Musical Applications | Bernd Freisleben {Bernd Freisleben Dblpfxberndfreisleben}
 Quadratic load flow calculation in electric power systems using a Hopfield model | Hiroyuki Mori {Hiroyuki Mori Dblpdhxcchc}
 Object Recognition in Traffic Scenes by Neural Networks | Bernhard Blöchl {Bernhard Blöchl Dblpgexdhej}; Lampros Tsinas {Lampros Tsinas Dblpgfxfca}
 A unified theory of edge-preserving smoothing | Wesley E. Snyder {Wesley E. Snyder Dblpgexbchh}; Youn-Sik Han {Youn-Sik Han Dblphgxbejg}; Griff L. Bilbro {Griff L. Bilbro Dblpfcxdfej}
-NES: a neural shell for diagnostic expert systems**The support of “Progetto Finalizzato Sistemi Informatici e Calcolo Parallelo” is gratefully acknowledged | Ernesto Burattini {Ernesto Burattini Dblphfxcfa}; Massimo De Gregorio {Massimo De Gregorio Dblphcxcddc}; Guglielmo Tamburrini {Guglielmo Tamburrini Dblpbhxbijh}
+NES: a neural shell for diagnostic expert systems | Ernesto Burattini {Ernesto Burattini Dblphfxcfa}; Massimo De Gregorio {Massimo De Gregorio Dblphcxcddc}; Guglielmo Tamburrini {Guglielmo Tamburrini Dblpbhxbijh}
