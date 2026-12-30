@@ -1,0 +1,14 @@
+# Reservoir Computing 2025, held with ICANN 2025
+# source: https://sites.google.com/view/reservoircomputing2025 (read 2026-12-30)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-30)
+Impact of Plasticity-Based Reservoir Adaptation on Spectral Radius and Performance of ESNs | Franziska Weber {Franziska Weber Dblpbdhxieid}; Lluís Belanche-Muñoz {Lluís Belanche-Muñoz Dblpebgxjhbg}; Andreas K. Maier {Andreas K. Maier Dblpbdbxhbdd}
+Benchmarking Nonlinear Readouts in Linear Reservoir Networks | Giacomo Lagomarsini {Giacomo Lagomarsini Dblpebdxdbbe}; Andrea Ceni {Andrea Ceni Dblpccdxjjej}; Claudio Gallicchio {Claudio Gallicchio Dblpebxjehd}
+Investigating Time-Scales in Deep Echo State Networks for Natural Language Processing | Corrado Baccheschi {Corrado Baccheschi Dblpebgxjfci}; Alessandro Bondielli {Alessandro Bondielli Dblpbjbxeahi}; Alessandro Lenci {Alessandro Lenci Dblpacxchab}; Alessio Micheli {Alessio Micheli Dblpdexehfj}; Lucia C. Passaro {Lucia C. Passaro Dblpbiexijcf}; Marco Podda {Marco Podda Dblpcffxgbif}; Domenico Tortorella {Domenico Tortorella Dblpdaexddfe}
+A Spectral Interpretation of Redundancy in a Graph Reservoir | Anna Bison {Anna Bison Dblpebdxdfba}; Alessandro Sperduti {Alessandro Sperduti Dblpsxasperduti}
+Shaping Attractor Landscapes in Boolean Liquid State Machines via STDP and Global Plasticity | Jérémie Cabessa {Jérémie Cabessa Dblpigxdhhg}; Alessandro E. P. Villa {Alessandro E. P. Villa Dblpdaxfgjh}
+@session Talks and panels |
+@invited Perspectives on and of Reservoir Computing | Mantas Lukosevicius {Mantas Lukosevicius Dblpefxceig}
+@talk The Impact of Readout Strategies on the Memory Capacity of Reservoir Networks | Denis Kleyko {Denis Kleyko Dblpbcaxicdi}; Martin Nilsson
+@talk Tutorial on ReservoirPy | Xavier Hinaut {Xavier Hinaut Dblpbbixiccc}
+@session Organizers |
+@talk Organizing committee | Alessio Micheli {Alessio Micheli Dblpdexehfj} [organizer]; Gouhei Tanaka {Gouhei Tanaka Dblpeixeied} [organizer]; Domenico Tortorella {Domenico Tortorella Dblpdaexddfe} [organizer]; Benjamin Paassen {Benjamin Paassen Dblpbegxieic} [organizer]; Claudio Gallicchio {Claudio Gallicchio Dblpebxjehd} [organizer]; Xavier Hinaut {Xavier Hinaut Dblpbbixiccc} [organizer]; Andrea Ceni {Andrea Ceni Dblpccdxjjej} [organizer]

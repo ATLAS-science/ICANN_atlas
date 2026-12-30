@@ -1,0 +1,18 @@
+# XAI in HRI 2024, held with ICANN 2024
+# source: https://e-nns.org/icann2024/workshops-and-special-sessions/ (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Multimodal Explainability in Human-Robot Interaction | Elmira Yadollahi {Elmira Yadollahi Dblpccaxhffd}
+@invited Actions Speak Louder than Words: How Transparency Shapes Trust in Robots | Marta Romeo {Marta Romeo Dblpcccxhjea}
+@talk User-Centric Understandable Human-Robot Interaction | Ferran Gebellí {Ferran Gebellí Dblpdijxggci}
+@talk Explaining Robots through Sparse Autoencoders | Sergio Lanza {Sergio Lanza Dblpdfjxdccf}
+@talk Automatic Speech Recognition Model Calibration and Explainability | Julia Gachot {Julia Gachot Dblpebfxeafi}
+@talk Deep Learning-Based Architectures for Semantics Discovery of Entities and Events | Yanis Diallo
+@talk Visualising and Interpreting Concept Analysis Methods for Deep Neural Networks | Tamara Bila {Tamara Bila Dblpecixhhei}
+@talk Aligning Action and Language for Transparent Communication | Theodor Wulff {Theodor Wulff Dblpdidxdfib}
+@talk End-to-End Interpretable Vision-Based Deep Reinforcement Learning for Manipulation Control | An Tien Pham
+@talk Explaining Robot Failures: Multimodality and Incoherence | Pradip Pramanick {Pradip Pramanick Dblpcbjxibjd}
+@talk Counterfactual Explanations for Human-Robot Interaction | Tamlin Love {Tamlin Love Dblpdeixiicf}
+@talk Learning Causal Legibility for Planning Human-Aware Robot Motions | Hariharan Arunachalam {Hariharan Arunachalam Dblpcbaxiajb}
+@session Organizers |
+@talk Organizing committee | Stefan Wermter {Stefan Wermter Dblpadxdjbe} [organizer]; Angelo Cangelosi {Angelo Cangelosi Dblphjxeeea} [organizer]; Igor Farkas {Igor Farkas Dblpafxgche} [organizer]; Theresa Pekarek-Rosin {Theresa Pekarek-Rosin Dblpcfdxdjcg} [organizer]

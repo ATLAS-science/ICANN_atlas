@@ -1,0 +1,11 @@
+# CVA 2010, held with ICANN 2010
+# source: https://link.springer.com/book/10.1007/978-3-642-15825-4 (read 2026-12-30)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-30)
+How Do Attention, Intention, and Consciousness Interact? | Stephen Grossberg {Stephen Grossberg Dblpcjxedf}
+Consciousness versus Attention | John G. Taylor {John G. Taylor Dblpgcxciah}
+On the Fringe of Awareness: The Glance-Look Model of Attention-Emotion Interactions | Li Su {Li Su Dblpafxdgfyc}; Philip J. Barnard {Philip J. Barnard Dblpibxcafi}; Howard Bowman {Howard Bowman Dblpfexejjb}
+No Stopping and No Slowing: Removing Visual Attention with No Effect on Reversals of Phenomenal Appearance | Alexander Pastukhov {Alexander Pastukhov Dblpchxieig}; Victoria Vonau {Victoria Vonau Dblpaixieif}; Jochen Braun {Jochen Braun Dblpgexefii}
+Modelling Neurotic Psychopathology: Memory, Attention and Symbolization | Roseli Suzi Wedemann {Roseli Suzi Wedemann Dblpfbxgdji}; Luís Alfredo V. de Carvalho {Luís Alfredo V. de Carvalho Dblpcxlavdecarvalho}; Raul Donangelo {Raul Donangelo Dblpcgxgcgd}
+@session Organizers |
+@talk Workshop chair | John G. Taylor {John G. Taylor Dblpgcxciah} [organizer]
+@talk Programme committee | Stephen Grossberg {Stephen Grossberg Dblpcjxedf} [organizer]; Wlodzislaw Duch {Wlodzislaw Duch Dblpdxwlodzislawduch} [organizer]; Amir Hussain {Amir Hussain Dblpadxghhc} [organizer]; Stefanos D. Kollias {Stefanos D. Kollias Dblpkxstefanosdkollias} [organizer]; Alessandro E. P. Villa {Alessandro E. P. Villa Dblpdaxfgjh} [organizer]; Nikola K. Kasabov {Nikola K. Kasabov Dblpkxnikolakkasabov} [organizer]

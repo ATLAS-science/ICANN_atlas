@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,session,Talks and panels,,,,mlinterp2016.txt
+1,2016,invited,Invited talk by Matthew D. Zeiler,Matthew D. Zeiler,Talks and panels,,mlinterp2016.txt
+1,2016,invited,Explaining Decisions of Deep Neural Networks with Layer-Wise Relevance Propagation,Alexander Binder,Talks and panels,,mlinterp2016.txt
+1,2016,invited,Mind the Interpreters: Notes on Making Machine Learning Interpretable in Biomedicine and Beyond,Alfredo Vellido,Talks and panels,,mlinterp2016.txt
+1,2016,invited,"Resampling Based Design, Evaluation and Interpretation of Neuroimaging Models",Lars Kai Hansen,Talks and panels,,mlinterp2016.txt

@@ -1,0 +1,18 @@
+# Efficient Deep Learning 2026, held with ICANN 2026
+# source: https://sites.google.com/view/efficientdeeplearning2026 (read 2026-12-30)
+Deep Echo State Networks for Green Hydrogen Costs and Solar Energy Production Forecasting | Luca Pedrelli {Luca Pedrelli Dblpbghxfbig}; Ismael Matino {Ismael Matino Dblpbgfxhfbc}; Stefano Dettori {Stefano Dettori Dblpbedxdiaf}; Valentina Colla {Valentina Colla Dblpibxeffb}
+Dissecting Linear Recurrent Models: How Different Gating Strategies Drive Selectivity and Generalization | Younes Bouhadjar {Younes Bouhadjar Dblpcchxcbbd}; Maxime Fabre {Maxime Fabre Dblpbcexbech}; Felix Schmidt {Felix Schmidt Dblpbbgxghca}; Emre Neftci {Emre Neftci Dblpgcxfcid}
+Loss-Gated Planning: Improving Efficiency of Model-Based Reinforcement Learning | Lorenzo Vannini {Lorenzo Vannini Dblpdghxjafa}; Stefano Dettori {Stefano Dettori Dblpbedxdiaf}; Luca Pedrelli {Luca Pedrelli Dblpbghxfbig}; Giorgio C. Buttazzo {Giorgio C. Buttazzo Dblphjxggg}; Valentina Colla {Valentina Colla Dblpibxeffb}
+Interpretable Policy Distillation for Power Grid Topology Control | Aleksandra Dmitruka {Aleksandra Dmitruka Dblpedjxhiih}; Karlis Freivalds {Karlis Freivalds Dblpfcxbccj}
+Towards Real-Time PixOOD: Efficient Anomaly Segmentation for Autonomous Vehicles | Luca de Martino {Luca de Martino Dblpeedxbbdb}; Federico Aromolo {Federico Aromolo Dblpcjgxeieb}; Federico Nesti {Federico Nesti Dblpcabxcjca}; Giorgio C. Buttazzo {Giorgio C. Buttazzo Dblphjxggg}
+Diffusion-Based Synthesis and Analysis of Neural Network Weights for Non-Trivial Tasks | Mykhailo Ruzmetov; Peter Sincák {Peter Sincák Dblpccxdehi}
+Branchless Software Emulation of FP8_E5M2 ML-MUL via 64-bit SWAR | Simone Gallo {Simone Gallo Dblpcjgxacie}; Marco Cococcioni {Marco Cococcioni Dblpidxggjd}
+BASIQ: Bayesian Sensitivity-Informed Quantization | Dmitri Demler {Dmitri Demler Dblpdgexaebe}; Thea Aarrestad {Thea Aarrestad Dblpcgixagia}
+Small Microscaling Floating Point Formats for GPT-2 Large Language Models | Marco Cococcioni {Marco Cococcioni Dblpidxggjd}; Dario Pagani {Dario Pagani Dblpecxdgcd}; Federico Rossi {Federico Rossi Dblphixcahayd}
+Training-Efficient Collaborative LLM Decoding Using Self-Supervised Token-Level Routers | Federico Putamorsi {Federico Putamorsi Dblpedgxadei}; Giuseppe Trimigno {Giuseppe Trimigno Dblpdifxiaea}; Monica Mordonini {Monica Mordonini Dblpjcxbchj}; Gianfranco Lombardo {Gianfranco Lombardo Dblpcbfxidfg}
+Jailbreak Detection in LLMs: Do Interpretability Lenses Reveal Safety Signals? | Giuseppe Trimigno {Giuseppe Trimigno Dblpdifxiaea}; Gianfranco Lombardo {Gianfranco Lombardo Dblpcbfxidfg}
+@session Talks and panels |
+@invited Is Efficiency Enough for Real-Time AI? | Giorgio C. Buttazzo {Giorgio C. Buttazzo Dblphjxggg}
+@talk Efficient Deep Learning: Methods and Applications | Luca Pedrelli {Luca Pedrelli Dblpbghxfbig}; Federico Aromolo {Federico Aromolo Dblpcjgxeieb}; Stefano Dettori {Stefano Dettori Dblpbedxdiaf}; Marco Cococcioni {Marco Cococcioni Dblpidxggjd}
+@session Organizers |
+@talk Organizing committee | Luca Pedrelli {Luca Pedrelli Dblpbghxfbig} [organizer]; Stefano Dettori {Stefano Dettori Dblpbedxdiaf} [organizer]; Federico Aromolo {Federico Aromolo Dblpcjgxeieb} [organizer]; Marco Cococcioni {Marco Cococcioni Dblpidxggjd} [organizer]

@@ -1,0 +1,30 @@
+# Reservoir Computing 2019, held with ICANN 2019
+# source: https://sites.google.com/view/reservoir-computing-workshop (read 2026-12-30)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-30)
+A Reservoir Computing Framework for Continuous Gesture Recognition | Stephan Tietz {Stephan Tietz Dblpceixgaii}; Doreen Jirak {Doreen Jirak Dblpbcfxajab}; Stefan Wermter {Stefan Wermter Dblpadxdjbe}
+Using Conceptors to Transfer Between Long-Term and Short-Term Memory | Anthony Strock {Anthony Strock Dblpbiaxdice}; Nicolas P. Rougier {Nicolas P. Rougier Dblpdexfgig}; Xavier Hinaut {Xavier Hinaut Dblpbbixiccc}
+Bistable Perception in Conceptor Networks | Felix Meyer zu Driehausen {Felix Meyer zu Driehausen Dblpcdaxhhag}; Rüdiger Busche {Rüdiger Busche Dblpcdcxeggi}; Johannes Leugering {Johannes Leugering Dblpcagxhjej}; Gordon Pipa {Gordon Pipa Dblpcgxccfh}
+Continual Learning Exploiting Structure of Fractal Reservoir Computing | Taisuke Kobayashi {Taisuke Kobayashi Dblpbcdxgihd}; Toshiki Sugino {Toshiki Sugino Dblpceixgdec}
+Continuous Blood Pressure Estimation Through Optimized Echo State Networks | Giuseppe Franco {Giuseppe Franco Dblpcacxggfi}; Luca Cerina {Luca Cerina Dblpbiixcjha}; Claudio Gallicchio {Claudio Gallicchio Dblpebxjehd}; Alessio Micheli {Alessio Micheli Dblpdexehfj}; Marco Domenico Santambrogio {Marco Domenico Santambrogio Dblpjexfeig}
+Reservoir Topology in Deep Echo State Networks | Claudio Gallicchio {Claudio Gallicchio Dblpebxjehd}; Alessio Micheli {Alessio Micheli Dblpdexehfj}
+Multiple Pattern Generations and Chaotic Itinerant Dynamics in Reservoir Computing | Hiromichi Suetani {Hiromichi Suetani Dblpcfxdhif}
+Echo State Network with Adversarial Training | Takanori Akiyama {Takanori Akiyama Dblpcdexedhc}; Gouhei Tanaka {Gouhei Tanaka Dblpeixeied}
+Hyper-spherical Reservoirs for Echo State Networks | Pietro Verzelli {Pietro Verzelli Dblpccixghjd}; Cesare Alippi {Cesare Alippi Dblpiexgddh}; Lorenzo Livi {Lorenzo Livi Dblpccxbbcgc}
+Echo State vs. LSTM Networks for Word Sense Disambiguation | Alexander Popov {Alexander Popov Dblpebxjicj}; Petia D. Koprinkova-Hristova {Petia D. Koprinkova-Hristova Dblpkxpetiadkoprinkova}; Kiril Simov {Kiril Simov Dblpaixcggi}; Petya Osenova {Petya Osenova Dblpidxbfdd}
+Echo State Networks for Named Entity Recognition | Rajkumar Ramamurthy {Rajkumar Ramamurthy Dblpbjjxcbib}; Robin Stenzel {Robin Stenzel Dblpceixgbcj}; Rafet Sifa {Rafet Sifa Dblpbccxhjhc}; Anna Ladi {Anna Ladi Dblpbfhxbbcf}; Christian Bauckhage {Christian Bauckhage Dblpeexcfga}
+Efficient Cross-Validation of Echo State Networks | Mantas Lukosevicius {Mantas Lukosevicius Dblpefxceig}; Arnas Uselis {Arnas Uselis Dblpcehxgcdi}
+Echo State Property of Neuronal Cell Cultures | Tomoyuki Kubota {Tomoyuki Kubota Dblpcecxjdhi}; Kohei Nakajima {Kohei Nakajima Dblphbxgeag}; Hirokazu Takahashi {Hirokazu Takahashi Dblpddxfijf}
+Overview on the PHRESCO Project: PHotonic REServoir COmputing | Jean-Pierre Locquet {Jean-Pierre Locquet Dblpceixgdda}
+Classification of Human Actions in Videos with a Large-Scale Photonic Reservoir Computer | Piotr Antonik {Piotr Antonik Dblpbhbxcjid}; Nicolas Marsal {Nicolas Marsal Dblpceixgeec}; Daniel Brunner {Daniel Brunner Dblpbiaxadhd}; Damien Rontani {Damien Rontani Dblpccixbhic}
+A Power-Efficient Architecture for On-Chip Reservoir Computing | Stijn Sackesyn {Stijn Sackesyn Dblpceixgeaj}; Chonghuai Ma {Chonghuai Ma Dblpcegxfcba}; Andrew Katumba {Andrew Katumba Dblpfixibee}; Joni Dambre {Joni Dambre Dblpdxjonidambre}; Peter Bienstman {Peter Bienstman Dblpjixbifb}
+Time Series Processing with VCSEL-Based Reservoir Computer | Jean Benoit Héroux {Jean Benoit Héroux Dblpcaixicbe}; Naoki Kanazawa {Naoki Kanazawa Dblpccfxfchi}; Piotr Antonik {Piotr Antonik Dblpbhbxcjid}
+Optoelectronic Reservoir Computing Using a Mixed Digital-Analog Hardware Implementation | Miguel C. Soriano {Miguel C. Soriano Dblpifxidjf}; Pau Massuti-Ballester {Pau Massuti-Ballester Dblpceixgaea}; Jesús Yelo {Jesús Yelo Dblpceixgchf}; Ingo Fischer {Ingo Fischer Dblpbaxbif}
+Comparison of Feature Extraction Techniques for Handwritten Digit Recognition with a Photonic Reservoir Computer | Piotr Antonik {Piotr Antonik Dblpbhbxcjid}; Nicolas Marsal {Nicolas Marsal Dblpceixgeec}; Daniel Brunner {Daniel Brunner Dblpbiaxadhd}; Damien Rontani {Damien Rontani Dblpccixbhic}
+Polarization Dynamics of VCSELs Improves Reservoir Computing Performance | Jeremy Vatin {Jeremy Vatin Dblpceixgfaj}; Damien Rontani {Damien Rontani Dblpccixbhic}; Marc Sciamanna {Marc Sciamanna Dblpceixgeie}
+Reservoir-Size Dependent Learning in Analogue Neural Networks | Xavier Porte {Xavier Porte Dblpcdgxfbhb}; Louis Andreoli {Louis Andreoli Dblpcefxhfgf}; Maxime Jacquot {Maxime Jacquot Dblpjjxjgag}; Laurent Larger {Laurent Larger Dblpjbxjgai}; Daniel Brunner {Daniel Brunner Dblpbiaxadhd}
+Transferring Reservoir Computing: Formulation and Application to Fluid Physics | Masanobu Inubushi {Masanobu Inubushi Dblpceixgcbh}; Susumu Goto {Susumu Goto Dblpjjxdfdj}
+@session Talks and panels |
+@invited Bringing Reservoirs Up to Speed for Deep Learning | Wolfgang Maass {Wolfgang Maass Dblpmxwolfgangmaass}
+@invited Reservoirs as Temporal Filters and Feature Mappings | Peter Tiño {Peter Tiño Dblptxpetertino}
+@session Organizers |
+@talk Organizing committee | Claudio Gallicchio {Claudio Gallicchio Dblpebxjehd} [organizer]; Alessio Micheli {Alessio Micheli Dblpdexehfj} [organizer]; Simone Scardapane {Simone Scardapane Dblpbeexcbie} [organizer]; Miguel C. Soriano {Miguel C. Soriano Dblpifxidjf} [organizer]

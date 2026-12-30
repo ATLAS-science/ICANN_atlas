@@ -1,0 +1,11 @@
+# ESRA in DNN 2023, held with ICANN 2023
+# source: https://e-nns.org/icann2023/special-session-the-challenge-of-errors-stability-robustness-and-accuracy-in-deep-neural-networks/ (read 2026-12-30)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-30)
+Approximation of Binary-Valued Functions by Networks of Finite VC Dimension | Vera Kurková {Vera Kurková Dblphjxcgcb}
+Color-Dependent Prediction Stability of Popular CNN Image Classification Architectures | Laurent P. Mertens {Laurent P. Mertens Dblpdfixchbc}; Elahe Yargholi {Elahe Yargholi Dblpefxhgge}; Jan Van den Stock {Jan Van den Stock Dblpbcfxhdeg}; Hans P. Op de Beeck {Hans P. Op de Beeck Dblpdcxheje}; Joost Vennekens {Joost Vennekens Dblpabxfhah}
+Improving Neural Network Verification Efficiency Through Perturbation Refinement | Minal Suresh Patil {Minal Suresh Patil Dblpddbxfgfi}; Kary Främling {Kary Främling Dblpjdxcjci}
+Relative Intrinsic Dimensionality Is Intrinsic to Learning | Oliver J. Sutton {Oliver J. Sutton Dblpcadxecjh}; Qinghua Zhou {Qinghua Zhou Dblpedxgabh}; Alexander N. Gorban {Alexander N. Gorban Dblpefxdafa}; Ivan Yu. Tyukin {Ivan Yu. Tyukin Dblpihxbcgc}
+The Boundaries of Verifiable Accuracy, Robustness, and Generalisation in Deep Learning | Alexander Bastounis {Alexander Bastounis Dblpbfexghgh}; Alexander N. Gorban {Alexander N. Gorban Dblpefxdafa}; Anders C. Hansen {Anders C. Hansen Dblpacxidbg}; Desmond J. Higham {Desmond J. Higham Dblphexcbga}; Danil V. Prokhorov {Danil V. Prokhorov Dblphexfbeh}; Oliver J. Sutton {Oliver J. Sutton Dblpcadxecjh}; Ivan Yu. Tyukin {Ivan Yu. Tyukin Dblpihxbcgc}; Qinghua Zhou {Qinghua Zhou Dblpedxgabh}
+Componentwise Adversarial Attacks | Lucas Beerens {Lucas Beerens Dblpdeixjgeh}; Desmond J. Higham {Desmond J. Higham Dblphexcbga}
+@session Organizers |
+@talk Organizing committee | Vera Kurková {Vera Kurková Dblphjxcgcb} [organizer]; Ivan Yu. Tyukin {Ivan Yu. Tyukin Dblpihxbcgc} [organizer]; Alexander N. Gorban {Alexander N. Gorban Dblpefxdafa} [organizer]

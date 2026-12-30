@@ -1,0 +1,62 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,A Reservoir Computing Framework for Continuous Gesture Recognition,Stephan Tietz; Doreen Jirak; Stefan Wermter,,,rc2019.txt
+1,2019,paper,Using Conceptors to Transfer Between Long-Term and Short-Term Memory,Anthony Strock; Nicolas P. Rougier; Xavier Hinaut,,,rc2019.txt
+1,2019,paper,Bistable Perception in Conceptor Networks,Felix Meyer zu Driehausen; Rüdiger Busche; Johannes Leugering; Gordon Pipa,,,rc2019.txt
+1,2019,paper,Continual Learning Exploiting Structure of Fractal Reservoir Computing,Taisuke Kobayashi; Toshiki Sugino,,,rc2019.txt
+1,2019,paper,Continuous Blood Pressure Estimation Through Optimized Echo State Networks,Giuseppe Franco; Luca Cerina; Claudio Gallicchio; Alessio Micheli; Marco Domenico Santambrogio,,,rc2019.txt
+1,2019,paper,Reservoir Topology in Deep Echo State Networks,Claudio Gallicchio; Alessio Micheli,,,rc2019.txt
+1,2019,paper,Multiple Pattern Generations and Chaotic Itinerant Dynamics in Reservoir Computing,Hiromichi Suetani,,,rc2019.txt
+1,2019,paper,Echo State Network with Adversarial Training,Takanori Akiyama; Gouhei Tanaka,,,rc2019.txt
+1,2019,paper,Hyper-spherical Reservoirs for Echo State Networks,Pietro Verzelli; Cesare Alippi; Lorenzo Livi,,,rc2019.txt
+1,2019,paper,Echo State vs. LSTM Networks for Word Sense Disambiguation,Alexander Popov; Petia D. Koprinkova-Hristova; Kiril Simov; Petya Osenova,,,rc2019.txt
+1,2019,paper,Echo State Networks for Named Entity Recognition,Rajkumar Ramamurthy; Robin Stenzel; Rafet Sifa; Anna Ladi; Christian Bauckhage,,,rc2019.txt
+1,2019,paper,Efficient Cross-Validation of Echo State Networks,Mantas Lukosevicius; Arnas Uselis,,,rc2019.txt
+1,2019,paper,Echo State Property of Neuronal Cell Cultures,Tomoyuki Kubota; Kohei Nakajima; Hirokazu Takahashi,,,rc2019.txt
+1,2019,paper,Overview on the PHRESCO Project: PHotonic REServoir COmputing,Jean-Pierre Locquet,,,rc2019.txt
+1,2019,paper,Classification of Human Actions in Videos with a Large-Scale Photonic Reservoir Computer,Piotr Antonik; Nicolas Marsal; Daniel Brunner; Damien Rontani,,,rc2019.txt
+1,2019,paper,A Power-Efficient Architecture for On-Chip Reservoir Computing,Stijn Sackesyn; Chonghuai Ma; Andrew Katumba; Joni Dambre; Peter Bienstman,,,rc2019.txt
+1,2019,paper,Time Series Processing with VCSEL-Based Reservoir Computer,Jean Benoit Héroux; Naoki Kanazawa; Piotr Antonik,,,rc2019.txt
+1,2019,paper,Optoelectronic Reservoir Computing Using a Mixed Digital-Analog Hardware Implementation,Miguel C. Soriano; Pau Massuti-Ballester; Jesús Yelo; Ingo Fischer,,,rc2019.txt
+1,2019,paper,Comparison of Feature Extraction Techniques for Handwritten Digit Recognition with a Photonic Reservoir Computer,Piotr Antonik; Nicolas Marsal; Daniel Brunner; Damien Rontani,,,rc2019.txt
+1,2019,paper,Polarization Dynamics of VCSELs Improves Reservoir Computing Performance,Jeremy Vatin; Damien Rontani; Marc Sciamanna,,,rc2019.txt
+1,2019,paper,Reservoir-Size Dependent Learning in Analogue Neural Networks,Xavier Porte; Louis Andreoli; Maxime Jacquot; Laurent Larger; Daniel Brunner,,,rc2019.txt
+1,2019,paper,Transferring Reservoir Computing: Formulation and Application to Fluid Physics,Masanobu Inubushi; Susumu Goto,,,rc2019.txt
+1,2019,session,Talks and panels,,,,rc2019.txt
+1,2019,invited,Bringing Reservoirs Up to Speed for Deep Learning,Wolfgang Maass,Talks and panels,,rc2019.txt
+1,2019,invited,Reservoirs as Temporal Filters and Feature Mappings,Peter Tiño,Talks and panels,,rc2019.txt
+1,2019,session,Organizers,,,,rc2019.txt
+1,2019,talk,Organizing committee,Claudio Gallicchio (organizer); Alessio Micheli (organizer); Simone Scardapane (organizer); Miguel C. Soriano (organizer),Organizers,,rc2019.txt
+2,2024,paper,Effects of Input Structure and Topology on Input-Driven Functional Connectivity Stability,Peter Ford Dominey,,,rc2024.txt
+2,2024,paper,Non-dissipative Reservoir Computing Approaches for Time-Series Classification,Claudio Gallicchio; Andrea Ceni,,,rc2024.txt
+2,2024,paper,Onion Echo State Networks - A Preliminary Analysis of Dynamics,Domenico Tortorella; Alessio Micheli,,,rc2024.txt
+2,2024,paper,Oscillation-Driven Reservoir Computing for Long-Term Replication of Chaotic Time Series,Yuji Kawai; Takashi Morita; Jihoon Park; Minoru Asada,,,rc2024.txt
+2,2024,paper,Prediction of Reaching Movements with Target Information Towards Trans-humeral Prosthesis Control Using Reservoir Computing and LSTMs,Paul Bernard; Frédéric Alexandre; Xavier Hinaut,,,rc2024.txt
+2,2024,paper,Reducing Reservoir Dimensionality with Phase Space Construction for Simplified Hardware Implementation,Yuanyang Guo; Robin Degraeve; Philippe Roussel; Ben Kaczer; Erik Bury; Ingrid Verbauwhede,,,rc2024.txt
+2,2024,paper,Restricted Reservoirs on Heterogeneous Timescales,Chester Wringe; Susan Stepney; Martin A. Trefzer,,,rc2024.txt
+2,2024,session,Talks and panels,,,,rc2024.txt
+2,2024,invited,What is a Good Reservoir,Peter Tiño,Talks and panels,,rc2024.txt
+2,2024,session,Organizers,,,,rc2024.txt
+2,2024,talk,Organizing committee,Alessio Micheli (organizer); Gouhei Tanaka (organizer); Claudio Gallicchio (organizer); Benjamin Paassen (organizer); Domenico Tortorella (organizer),Organizers,,rc2024.txt
+3,2025,paper,Impact of Plasticity-Based Reservoir Adaptation on Spectral Radius and Performance of ESNs,Franziska Weber; Lluís Belanche-Muñoz; Andreas K. Maier,,,rc2025.txt
+3,2025,paper,Benchmarking Nonlinear Readouts in Linear Reservoir Networks,Giacomo Lagomarsini; Andrea Ceni; Claudio Gallicchio,,,rc2025.txt
+3,2025,paper,Investigating Time-Scales in Deep Echo State Networks for Natural Language Processing,Corrado Baccheschi; Alessandro Bondielli; Alessandro Lenci; Alessio Micheli; Lucia C. Passaro; Marco Podda; Domenico Tortorella,,,rc2025.txt
+3,2025,paper,A Spectral Interpretation of Redundancy in a Graph Reservoir,Anna Bison; Alessandro Sperduti,,,rc2025.txt
+3,2025,paper,Shaping Attractor Landscapes in Boolean Liquid State Machines via STDP and Global Plasticity,Jérémie Cabessa; Alessandro E. P. Villa,,,rc2025.txt
+3,2025,session,Talks and panels,,,,rc2025.txt
+3,2025,invited,Perspectives on and of Reservoir Computing,Mantas Lukosevicius,Talks and panels,,rc2025.txt
+3,2025,talk,The Impact of Readout Strategies on the Memory Capacity of Reservoir Networks,Denis Kleyko; Martin Nilsson,Talks and panels,,rc2025.txt
+3,2025,talk,Tutorial on ReservoirPy,Xavier Hinaut,Talks and panels,,rc2025.txt
+3,2025,session,Organizers,,,,rc2025.txt
+3,2025,talk,Organizing committee,Alessio Micheli (organizer); Gouhei Tanaka (organizer); Domenico Tortorella (organizer); Benjamin Paassen (organizer); Claudio Gallicchio (organizer); Xavier Hinaut (organizer); Andrea Ceni (organizer),Organizers,,rc2025.txt
+4,2026,paper,Collaborative Awareness in Modular Dynamical Systems,Giacomo Lagomarsini; Andrea Ceni; Andrea Cossu; Davide Bacciu; Claudio Gallicchio,,,rc2026.txt
+4,2026,paper,Empirical Boundaries of Reservoir Computing for Few-Shot Sequence Pattern Tasks,Mario Mallea; Àngela Nebot; Francisco Mugica,,,rc2026.txt
+4,2026,paper,Modular Reservoir Designs of Randomized Ising Models for Graphs,Leonardo Bandiera Marlia; Maria Grazia Berni; Alessio Micheli; Domenico Tortorella,,,rc2026.txt
+4,2026,paper,DynGESN for Motor Imagery and Execution Recognition on EEG Signals,Matteo Cherubini; Alessio Micheli; Domenico Tortorella; Alessandro E. P. Villa,,,rc2026.txt
+4,2026,paper,Recurrent-Kernel Dynamic Mode Decomposition for Limit Cycles in Excitable Systems,Hiromichi Suetani; Shotaro Akaho; Ulrich Parlitz,,,rc2026.txt
+4,2026,paper,Semantic Processing in Continuously Deep and Connectome Reservoirs: The Advantage of Shortcut Connections,Peter Ford Dominey,,,rc2026.txt
+4,2026,paper,Diffusion Models for Gradient-Based Design and Optimisation of Physical Reservoir Computing Substrates,Jack Griffiths; Rawana Yagan; Thomas Hayward; Matthew Ellis,,,rc2026.txt
+4,2026,paper,A Frequency-Resolved Task-Aware Diagnostic Pipeline for Reservoir Computing,Jia Jin Teh; Matthew Ellis; Eleni Vasilaki,,,rc2026.txt
+4,2026,paper,Cavity Solitons as a Nonlinear Substrate for Photonic Neuromorphic Computing,Amir Arsalan Arabieh,,,rc2026.txt
+4,2026,paper,Photonic Delay Reservoir with Enhanced Dynamical Features,Laurent Larger,,,rc2026.txt
+4,2026,session,Organizers,,,,rc2026.txt
+4,2026,talk,Organizing committee,Domenico Tortorella (organizer); Benjamin Paassen (organizer); Andrea Ceni (organizer); Gouhei Tanaka (organizer); Anna Bison (organizer); Claudio Gallicchio (organizer); Xavier Hinaut (organizer),Organizers,,rc2026.txt

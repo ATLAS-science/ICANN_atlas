@@ -1,0 +1,14 @@
+# Reservoir Computing 2026, held with ICANN 2026
+# source: https://sites.google.com/unipi.it/reservoircomputing2026 (read 2026-12-30)
+Collaborative Awareness in Modular Dynamical Systems | Giacomo Lagomarsini {Giacomo Lagomarsini Dblpebdxdbbe}; Andrea Ceni {Andrea Ceni Dblpccdxjjej}; Andrea Cossu {Andrea Cossu Dblpcgcxgcgc}; Davide Bacciu {Davide Bacciu Dblpahxggcg}; Claudio Gallicchio {Claudio Gallicchio Dblpebxjehd}
+Empirical Boundaries of Reservoir Computing for Few-Shot Sequence Pattern Tasks | Mario Mallea {Mario Mallea Dblpdfixbdii}; Àngela Nebot {Àngela Nebot Dblpihxdhjf}; Francisco Mugica {Francisco Mugica Dblpcfxeeia}
+Modular Reservoir Designs of Randomized Ising Models for Graphs | Leonardo Bandiera Marlia; Maria Grazia Berni {Maria Grazia Berni Dblpdjfxejei}; Alessio Micheli {Alessio Micheli Dblpdexehfj}; Domenico Tortorella {Domenico Tortorella Dblpdaexddfe}
+DynGESN for Motor Imagery and Execution Recognition on EEG Signals | Matteo Cherubini; Alessio Micheli {Alessio Micheli Dblpdexehfj}; Domenico Tortorella {Domenico Tortorella Dblpdaexddfe}; Alessandro E. P. Villa {Alessandro E. P. Villa Dblpdaxfgjh}
+Recurrent-Kernel Dynamic Mode Decomposition for Limit Cycles in Excitable Systems | Hiromichi Suetani {Hiromichi Suetani Dblpcfxdhif}; Shotaro Akaho {Shotaro Akaho Dblpibxceai}; Ulrich Parlitz {Ulrich Parlitz Dblpadxghcd}
+Semantic Processing in Continuously Deep and Connectome Reservoirs: The Advantage of Shortcut Connections | Peter Ford Dominey {Peter Ford Dominey Dblphgxcbi}
+Diffusion Models for Gradient-Based Design and Optimisation of Physical Reservoir Computing Substrates | Jack Griffiths {Jack Griffiths Dblpcjixjcdj}; Rawana Yagan {Rawana Yagan Dblpeeexiadd}; Thomas Hayward {Thomas Hayward Dblpdahxgiej}; Matthew Ellis {Matthew Ellis Dblpcidxeefc}
+A Frequency-Resolved Task-Aware Diagnostic Pipeline for Reservoir Computing | Jia Jin Teh; Matthew Ellis {Matthew Ellis Dblpcidxeefc}; Eleni Vasilaki {Eleni Vasilaki Dblpigxdigh}
+Cavity Solitons as a Nonlinear Substrate for Photonic Neuromorphic Computing | Amir Arsalan Arabieh
+Photonic Delay Reservoir with Enhanced Dynamical Features | Laurent Larger {Laurent Larger Dblpjbxjgai}
+@session Organizers |
+@talk Organizing committee | Domenico Tortorella {Domenico Tortorella Dblpdaexddfe} [organizer]; Benjamin Paassen {Benjamin Paassen Dblpbegxieic} [organizer]; Andrea Ceni {Andrea Ceni Dblpccdxjjej} [organizer]; Gouhei Tanaka {Gouhei Tanaka Dblpeixeied} [organizer]; Anna Bison {Anna Bison Dblpebdxdfba} [organizer]; Claudio Gallicchio {Claudio Gallicchio Dblpebxjehd} [organizer]; Xavier Hinaut {Xavier Hinaut Dblpbbixiccc} [organizer]

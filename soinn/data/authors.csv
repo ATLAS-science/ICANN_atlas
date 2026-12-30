@@ -1,0 +1,13 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:osamu-hasegawa-dblphbxedig,Osamu Hasegawa,,6,0,0,0,0,1,0,2010,2010,2010,8,0,high,one spelling of the name
+name:furao-shen-dblpiaxegif,Furao Shen,,3,0,0,0,0,1,0,2010,2010,2010,3,0,high,one spelling of the name
+name:aram-kawewong-dblpbjxfac,Aram Kawewong,,2,0,0,0,0,0,0,2010,2010,2010,3,0,high,one spelling of the name
+name:naoya-makibuchi-dblpbhxieig,Naoya Makibuchi,,2,0,0,0,0,0,0,2010,2010,2010,3,0,high,one spelling of the name
+name:shogo-okada-dblpafxjfg,Shogo Okada,,1,0,0,0,0,1,0,2010,2010,2010,2,0,high,one spelling of the name
+name:hirotaka-inoue-dblpicxbaia,Hirotaka Inoue,,1,0,0,0,0,0,0,2010,2010,2010,0,1,high,one spelling of the name
+name:kazuhiro-yamasaki-dblpihxieif,Kazuhiro Yamasaki,,1,0,0,0,0,0,0,2010,2010,2010,3,0,high,one spelling of the name
+name:manabu-tsuboyama-dblpjdxchif,Manabu Tsuboyama,,1,0,0,0,0,0,0,2010,2010,2010,3,0,high,one spelling of the name
+name:sirinart-tangruamsub-dblpcdxheai,Sirinart Tangruamsub,,1,0,0,0,0,0,0,2010,2010,2010,3,0,high,one spelling of the name
+name:toyoaki-nishida-dblpijxbfdi,Toyoaki Nishida,,1,0,0,0,0,0,0,2010,2010,2010,2,0,high,one spelling of the name
+name:akihito-sudo-dblpejxgdjc,Akihito Sudo,,0,0,0,0,0,1,0,2010,2010,2010,0,-1,medium,"speaker or session chair only, known by name"
+name:wataru-kasai-dblpdbxhdga,Wataru Kasai,,0,0,0,0,0,1,0,2010,2010,2010,0,-1,medium,"speaker or session chair only, known by name"

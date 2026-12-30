@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:aleksandra-dmitruka-dblpedjxhiih, dblp: "439/7887"}
+  - {id: name:dario-pagani-dblpecxdgcd, dblp: "42/3623"}
+  - {id: name:dmitri-demler-dblpdgexaebe, dblp: "364/0414"}
+  - {id: name:emre-neftci-dblpgcxfcid, dblp: "62/5283"}
+  - {id: name:federico-aromolo-dblpcjgxeieb, dblp: "296/4841"}
+  - {id: name:federico-nesti-dblpcabxcjca, dblp: "201/2920"}
+  - {id: name:federico-putamorsi-dblpedgxadei, dblp: "436/0348"}
+  - {id: name:federico-rossi-dblphixcahayd, dblp: "78/2070-3"}
+  - {id: name:felix-schmidt-dblpbbgxghca, dblp: "116/6720"}
+  - {id: name:gianfranco-lombardo-dblpcbfxidfg, dblp: "215/8356"}
+  - {id: name:giorgio-c-buttazzo-dblphjxggg, dblp: "79/666"}
+  - {id: name:giuseppe-trimigno-dblpdifxiaea, dblp: "385/8040"}
+  - {id: name:ismael-matino-dblpbgfxhfbc, dblp: "165/7512"}
+  - {id: name:karlis-freivalds-dblpfcxbccj, dblp: "52/1229"}
+  - {id: name:lorenzo-vannini-dblpdghxjafa, dblp: "367/9050"}
+  - {id: name:luca-de-martino-dblpeedxbbdb, dblp: "443/1131"}
+  - {id: name:luca-pedrelli-dblpbghxfbig, dblp: "167/5186"}
+  - {id: name:marco-cococcioni-dblpidxggjd, dblp: "83/6693"}
+  - {id: name:maxime-fabre-dblpbcexbech, dblp: "124/1427"}
+  - {id: name:monica-mordonini-dblpjcxbchj, dblp: "92/1279"}
+  - {id: name:peter-sincak-dblpccxdehi, dblp: "22/3478"}
+  - {id: name:simone-gallo-dblpcjgxacie, dblp: "296/0284"}
+  - {id: name:stefano-dettori-dblpbedxdiaf, dblp: "143/3805"}
+  - {id: name:thea-aarrestad-dblpcgixagia, dblp: "268/0680"}
+  - {id: name:valentina-colla-dblpibxeffb, dblp: "81/4551"}
+  - {id: name:younes-bouhadjar-dblpcchxcbbd, dblp: "227/2113"}

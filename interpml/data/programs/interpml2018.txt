@@ -1,0 +1,7 @@
+# Interpretable Methods 2018, held with ICANN 2018
+# source: https://link.springer.com/book/10.1007/978-3-030-01418-6 (read 2026-12-30)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-30)
+A Game-Theoretic Framework for Interpretable Preference and Feature Learning | Mirko Polato {Mirko Polato Dblpbfaxeacb}; Fabio Aiolli {Fabio Aiolli Dblpggxbfhe}
+An Overview of Frank-Wolfe Optimization for Stochasticity Constrained Interpretable Matrix and Tensor Factorization | Rafet Sifa {Rafet Sifa Dblpbccxhjhc}
+@session Organizers |
+@talk Organizing committee | Carlos Andrés Peña-Reyes {Carlos Andrés Peña-Reyes Dblpaixeegi} [organizer]

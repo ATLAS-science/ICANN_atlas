@@ -1,0 +1,19 @@
+# Conscious & Unconscious Functions 2012, held with ICANN 2012
+# source: https://pages.mini.pw.edu.pl/~mandziukj/cis_tf_thli/files/ICANNConsciousUnconscious.pdf (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Invited talk by Harald Atmanspacher | Harald Atmanspacher {Harald Atmanspacher Dblpcgxfffh}
+@invited Invited talk by Azizi Ab Aziz | Azizi Ab Aziz {Azizi Ab Aziz Dblpffxeich}
+@invited Invited talk by Antonio Chella | Antonio Chella {Antonio Chella Dblpfbxjc}
+@invited Invited talk by Marina Fiori | Marina Fiori {Marina Fiori Dblpbdixdbgh}
+@invited Invited talk by Stephen Grossberg | Stephen Grossberg {Stephen Grossberg Dblpcjxedf}
+@invited Invited talk by Germund Hesslow | Germund Hesslow {Germund Hesslow Dblpbdxeegf}
+@invited Invited talk by Henrik Jeldtoft Jensen | Henrik Jeldtoft Jensen {Henrik Jeldtoft Jensen Dblpdjxfafd}
+@invited Invited talk by Jürgen Kurths | Jürgen Kurths {Jürgen Kurths Dblpdcxdbjj}
+@invited Invited talk by Riccardo Manzotti | Riccardo Manzotti {Riccardo Manzotti Dblpfgxejii}
+@invited Invited talk by Charles C. Peck | Charles C. Peck {Charles C. Peck Dblpgdxfchi}
+@invited Invited talk by Paavo Pylkkänen | Paavo Pylkkänen {Paavo Pylkkänen Dblpbfixhjhe}
+@invited Invited talk by Ricardo Sanz | Ricardo Sanz {Ricardo Sanz Dblpcjxbaf}
+@invited Invited talk by Roseli S. Wedemann | Roseli S. Wedemann {Roseli S. Wedemann Dblpfbxgdji}
+@session Organizers |
+@talk Organizing committee | Marina Fiori {Marina Fiori Dblpbdixdbgh} [organizer]; Roseli S. Wedemann {Roseli S. Wedemann Dblpfbxgdji} [organizer]

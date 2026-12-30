@@ -1,0 +1,15 @@
+# AI in Drug Discovery 2026, held with ICANN 2026
+# source: https://aichemist.eu/icann2026 (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@talk Accurate ΔTm Prediction Without Protein Structure Inputs for Biomolecular Stability | Mario Wieser {Mario Wieser Dblpcbixggea}
+@talk Fuzzy Atom Guidance for Ligand Generation | Joel Nicholls {Joel Nicholls Dblpdidxejce}
+@talk A Physically Interpretable Symbolic Language of Molecular Recognition | Emanuele Criscuolo {Emanuele Criscuolo Dblpebcxgabj}
+@talk ELF Graphs: Beyond Atoms and Bonds for Molecular Property Prediction | Subashini Kennedy
+@talk GraphVAEBM: Modular Energy-Guided Graph Generation | Christian Mancini {Christian Mancini Dblpdagxeaca}
+@talk Optimization of Parallel Synthesis Conditions with Machine Learning Methods | Fabrizio Ambrogi {Fabrizio Ambrogi Dblpdigxdhcb}
+@talk Mini Chemical Llama Based Model for Compound Toxicity Prediction | Abraham Yosipof {Abraham Yosipof Dblpbeixeied}
+@talk Compound-Target Networks Improve Protein Sensitivity Prediction over PPI Networks | Alessandro Dipalma {Alessandro Dipalma Dblpdecxddgi}
+@talk Data Quality Matters: Improving Reaction Prediction via USPTO Database Curation | Ferruccio Palazzesi {Ferruccio Palazzesi Dblpcibxfdaj}
+@session Organizers |
+@talk Organizing committee | Igor V. Tetko {Igor V. Tetko Dblpcexcdbj} [organizer]; Ola Engkvist {Ola Engkvist Dblpeaxbdha} [organizer]; Matteo Aldeghi {Matteo Aldeghi Dblpbhhxghjg} [organizer]; Djork-Arné Clevert {Djork-Arné Clevert Dblpadxbgbh} [organizer]; Marc Bianciotto {Marc Bianciotto Dblpchexhdgj} [organizer]; Katya Ahmad {Katya Ahmad Dblpdhjxjbgg} [organizer]

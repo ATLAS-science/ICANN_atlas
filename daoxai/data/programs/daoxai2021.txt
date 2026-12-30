@@ -1,0 +1,15 @@
+# DAO-XAI 2021, held with ICANN 2021
+# source: https://daoxai.inf.unibz.it/ (read 2026-12-30)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-30)
+Towards Knowledge-driven Distillation and Explanation of Black-box Models | Roberto Confalonieri {Roberto Confalonieri Dblpaixghdbyb}; Pietro Galliani {Pietro Galliani Dblpaixiiid}; Oliver Kutz {Oliver Kutz Dblpdixcbjc}; Daniele Porello {Daniele Porello Dblpddxicbj}; Guendalina Righetti {Guendalina Righetti Dblpcecxgfbb}; Nicolas Troquard {Nicolas Troquard Dblpggxcafh}
+Can Ontologies help making Machine Learning Accountable? (Extended Abstract) | Iker Esnaola-Gonzalez {Iker Esnaola-Gonzalez Dblpcbaxedah}
+Using Ontologies for Human-understandable Explanations of Black-box Models (Extended Abstract) | Roberto Confalonieri {Roberto Confalonieri Dblpaixghdbyb}; Tillman Weyde {Tillman Weyde Dblpcfxggae}; Tarek R. Besold {Tarek R. Besold Dblpgbxhihb}; Fermín Moscoso del Prado Martín {Fermín Moscoso del Prado Martín Dblpbgxhcfh}
+Knowledge-Based Construction of Confusion Matrices for Multi-Label Classification Algorithms using Semantic Similarity Measures | Houcemeddine Turki {Houcemeddine Turki Dblpbhgxbfdb}; Mohamed Ali Hadj Taieb {Mohamed Ali Hadj Taieb Dblpbcaxidcc}; Mohamed Ben Aouicha {Mohamed Ben Aouicha Dblpbbxhabc}
+Complementing Language Embeddings with Knowledge Bases for Specific Domains | Paolo Tenti {Paolo Tenti Dblpchxbgbi}; Gabriella Pasi {Gabriella Pasi Dblpcgxeghc}; Rafael Peñaloza {Rafael Peñaloza Dblpfgxdjga}
+Automated and Explainable Ontology Extension based on Deep Learning: A Case Study in the Chemical Domain | Adel Memariani {Adel Memariani Dblpchgxcada}; Martin Glauer {Martin Glauer Dblpbfexgeha}; Fabian Neuhaus {Fabian Neuhaus Dblpdixjeee}; Till Mossakowski {Till Mossakowski Dblpmxtillmossakowski}; Janna Hastings {Janna Hastings Dblpifxfahj}
+Knowledge Representation for Explainability in Collaborative Robotics and Adaptation | Alberto Olivares-Alarcos {Alberto Olivares-Alarcos Dblpbjixbgbb}; Sergi Foix {Sergi Foix Dblpcaxiai}; Guillem Alenyà {Guillem Alenyà Dblpfaxdhh}
+Semantic Queries Explaining Opaque Machine Learning Classifiers | Jason Liartis {Jason Liartis Dblpdafxjhjf}; Edmund Dervakos {Edmund Dervakos Dblpcijxiedj}; Orfeas Menis-Mastromichalakis {Orfeas Menis-Mastromichalakis Dblpchfxiafj}; Alexandros Chortaras {Alexandros Chortaras Dblphgxjcd}; Giorgos Stamou {Giorgos Stamou Dblpsxgbstamou}
+@session Talks and panels |
+@invited Learning and Reasoning with Logic Tensor Networks: The Framework and an Application (Abstract of Invited Talk) | Luciano Serafini {Luciano Serafini Dblpsxlucianoserafini}
+@session Organizers |
+@talk Organizing committee | Roberto Confalonieri {Roberto Confalonieri Dblpaixghdbyb} [organizer]; Oliver Kutz {Oliver Kutz Dblpdixcbjc} [organizer]; Diego Calvanese {Diego Calvanese Dblpcxdiegocalvanese} [organizer]; Alessandro Mosca {Alessandro Mosca Dblpjaxgcgyb} [organizer]

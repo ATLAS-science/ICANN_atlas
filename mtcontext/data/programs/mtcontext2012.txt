@@ -1,0 +1,9 @@
+# MT & Multimodal Contexts 2012, held with ICANN 2012
+# source: https://research.ics.aalto.fi/cog/MTMC2012/ (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@talk COMTIS: Using Discourse Structure as Textual Context | Andrei Popescu-Belis {Andrei Popescu-Belis Dblpfhxbhf}
+@talk LIMSI Experience on the META-NET Challenge on Context in MT | Pierre Zweigenbaum {Pierre Zweigenbaum Dblpgbxbcfc}
+@talk Multimodal Contexts in Natural Language Processing and Machine Translation | Timo Honkela {Timo Honkela Dblpdcxedej}
+@session Organizers |
+@talk Organizing committee | Timo Honkela {Timo Honkela Dblpdcxedej} [organizer]; Jaakko J. Väyrynen {Jaakko J. Väyrynen Dblpeaxdabe} [organizer]

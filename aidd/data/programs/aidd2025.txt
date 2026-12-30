@@ -1,0 +1,17 @@
+# AI in Drug Discovery 2025, held with ICANN 2025
+# source: https://e-nns.org/icann2026/wp-content/uploads/sites/14/2025/09/Program_ICANN_2025September5.pdf (read 2026-12-30)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-30)
+Early-Stage Discovery in the Era of Hard-To-Drug Targets and Giga-Scale Chemical Spaces | Dmitri Kireev {Dmitri Kireev Dblpcibxjbih}
+Comparative Analysis of Chemical Structure String Representations for Neural Machine Translation | Kohulan Rajan {Kohulan Rajan Dblpchhxcfdh}; Achim Zielesny {Achim Zielesny Dblpiaxifh}; Christoph Steinbeck {Christoph Steinbeck Dblpdhxcgfh}
+ADMETrix: ADMET-Driven De Novo Molecular Generation | Nikolaos Mourdoukoutas {Nikolaos Mourdoukoutas Dblpcjixaihc}; Aigli Korfiati {Aigli Korfiati Dblpjfxbbeeb}; Vassilis Pitsikalis {Vassilis Pitsikalis Dblpdbxhafb}
+Dimension-Augmented Anisotropy in Graph Neural Diffusion | Tatiana Sycheva {Tatiana Sycheva Dblpebgxjgje}; Maxim Beketov {Maxim Beketov Dblpdaaxecee}; Ivan Smolyar {Ivan Smolyar Dblpebgxjhed}
+Uni-Mol Docking V2: Towards Realistic and Accurate Binding Pose Prediction | Eric Alcaide {Eric Alcaide Dblpcbdxhjcf}; Zhifeng Gao {Zhifeng Gao Dblphbxgbgb}; Guolin Ke {Guolin Ke Dblpbjaxhiba}; Yaqi Li {Yaqi Li Dblpbecxfhag}; Linfeng Zhang {Linfeng Zhang Dblpjdxeiiyc}; Hang Zheng {Hang Zheng Dblpjcxbgag}; Gengmo Zhou {Gengmo Zhou Dblpddaxdach}
+MolEncoder: Improved Masked Language Modeling for Molecules | Fabian Krüger {Fabian Krüger Dblpbcjxfcge}; Nicklas Österbacka {Nicklas Österbacka Dblpdhexbccf}; Mikhail Kabeshov {Mikhail Kabeshov Dblpdgfxfjbg}; Ola Engkvist {Ola Engkvist Dblpeaxbdha}; Igor V. Tetko {Igor V. Tetko Dblpcexcdbj}
+Consensus Prediction of Chemical Reactions with OCHEM-R Platform | Igor V. Tetko {Igor V. Tetko Dblpcexcdbj}; Guillaume Godin {Guillaume Godin Dblpcdcxccce}; Kevin Maik Jablonka {Kevin Maik Jablonka Dblpcfgxjjcb}; Adrian Mirza {Adrian Mirza Dblpdhexghia}; Luc Patiny {Luc Patiny Dblpiixjjdj}
+@session Talks and panels |
+@talk Interpreting Graph Neural Networks with Myerson Values for Cheminformatics Approaches | Malte Modlich {Malte Modlich Dblpcbbxfcdb}
+@talk A Cost-Effective Deep-Learning Method for Extraction of Single and Multi-Stage Organic Synthesis Procedures | Mantas Vaskevicius {Mantas Vaskevicius Dblpdfhxhiah}
+@talk Protein Content-Based Microbial Representations Improve Predictions of Antimicrobial Activity | Roberto Olayo-Alarcon {Roberto Olayo-Alarcon Dblpefcxebig}
+@talk MARCUS: A Multimodal AI Platform for Chemical Structure Extraction and Analysis from Scientific Literature | Kohulan Rajan {Kohulan Rajan Dblpchhxcfdh}
+@session Organizers |
+@talk Organizing committee | Igor V. Tetko {Igor V. Tetko Dblpcexcdbj} [organizer]

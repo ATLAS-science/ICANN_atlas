@@ -1,0 +1,10 @@
+# Perception-Action Cycle 2008, held with ICANN 2008
+# source: https://link.springer.com/book/10.1007/978-3-540-87559-8 (read 2026-12-30)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-30)
+The Schizophrenic Brain: A Broken Hermeneutic Circle | Péter Érdi {Péter Érdi Dblpaexbghg}; Vaibhav A. Diwadkar {Vaibhav A. Diwadkar Dblpfixbahej}; Balázs Ujfalussy {Balázs Ujfalussy Dblpfbxbbga}
+Neural Model for the Visual Recognition of Goal-Directed Movements | Falk Fleischer {Falk Fleischer Dblpjfxbfcg}; Antonino Casile {Antonino Casile Dblpffxdbef}; Martin A. Giese {Martin A. Giese Dblpgxmartinagiese}
+Emergent Common Functional Principles in Control Theory and the Vertebrate Brain: A Case Study with Autonomous Vehicle Control | Amir Hussain {Amir Hussain Dblpadxghhc}; Kevin N. Gurney {Kevin N. Gurney Dblpgdxdbca}; Rudwan Abdullah {Rudwan Abdullah Dblpbhxeabj}; Jonathan M. Chambers {Jonathan M. Chambers Dblphdxgjji}
+Organising the Complexity of Behaviour | Stathis Kasderidis {Stathis Kasderidis Dblpjdxbjee}
+Towards a Neural Model of Mental Simulation | Matthew Hartley {Matthew Hartley Dblpdgxcac}; John G. Taylor {John G. Taylor Dblpgcxciah}
+@session Organizers |
+@talk Organizing committee | John G. Taylor {John G. Taylor Dblpgcxciah} [organizer]; Amir Hussain {Amir Hussain Dblpadxghhc} [organizer]; Vassilis Cutsuridis {Vassilis Cutsuridis Dblpiixcfab} [organizer]

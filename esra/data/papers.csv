@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Approximation of Binary-Valued Functions by Networks of Finite VC Dimension,Vera Kurková,,,esra2023.txt
+1,2023,paper,Color-Dependent Prediction Stability of Popular CNN Image Classification Architectures,Laurent P. Mertens; Elahe Yargholi; Jan Van den Stock; Hans P. Op de Beeck; Joost Vennekens,,,esra2023.txt
+1,2023,paper,Improving Neural Network Verification Efficiency Through Perturbation Refinement,Minal Suresh Patil; Kary Främling,,,esra2023.txt
+1,2023,paper,Relative Intrinsic Dimensionality Is Intrinsic to Learning,Oliver J. Sutton; Qinghua Zhou; Alexander N. Gorban; Ivan Yu. Tyukin,,,esra2023.txt
+1,2023,paper,"The Boundaries of Verifiable Accuracy, Robustness, and Generalisation in Deep Learning",Alexander Bastounis; Alexander N. Gorban; Anders C. Hansen; Desmond J. Higham; Danil V. Prokhorov; Oliver J. Sutton; Ivan Yu. Tyukin; Qinghua Zhou,,,esra2023.txt
+1,2023,paper,Componentwise Adversarial Attacks,Lucas Beerens; Desmond J. Higham,,,esra2023.txt
+1,2023,session,Organizers,,,,esra2023.txt
+1,2023,talk,Organizing committee,Vera Kurková (organizer); Ivan Yu. Tyukin (organizer); Alexander N. Gorban (organizer),Organizers,,esra2023.txt

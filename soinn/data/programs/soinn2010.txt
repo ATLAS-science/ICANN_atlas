@@ -1,0 +1,13 @@
+# SOINN 2010, held with ICANN 2010
+# source: https://link.springer.com/book/10.1007/978-3-642-15825-4 (read 2026-12-30)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-30)
+How to Use the SOINN Software: User's Guide (Version 1.0) | Kazuhiro Yamasaki {Kazuhiro Yamasaki Dblpihxieif}; Naoya Makibuchi {Naoya Makibuchi Dblpbhxieig}; Furao Shen {Furao Shen Dblpiaxegif}; Osamu Hasegawa {Osamu Hasegawa Dblphbxedig}
+Unguided Robot Navigation Using Continuous Action Space | Sirinart Tangruamsub {Sirinart Tangruamsub Dblpcdxheai}; Manabu Tsuboyama {Manabu Tsuboyama Dblpjdxchif}; Aram Kawewong {Aram Kawewong Dblpbjxfac}; Osamu Hasegawa {Osamu Hasegawa Dblphbxedig}
+Self-Organizing Incremental Neural Network and Its Application | Furao Shen {Furao Shen Dblpiaxegif}; Osamu Hasegawa {Osamu Hasegawa Dblphbxedig}
+Machine Learning Approaches for Time-Series Data Based on Self-Organizing Incremental Neural Network | Shogo Okada {Shogo Okada Dblpafxjfg}; Osamu Hasegawa {Osamu Hasegawa Dblphbxedig}; Toyoaki Nishida {Toyoaki Nishida Dblpijxbfdi}
+Online Knowledge Acquisition and General Problem Solving in a Real World by Humanoid Robots | Naoya Makibuchi {Naoya Makibuchi Dblpbhxieig}; Furao Shen {Furao Shen Dblpiaxegif}; Osamu Hasegawa {Osamu Hasegawa Dblphbxedig}
+Incremental Learning Using Self-Organizing Neural Grove | Hirotaka Inoue {Hirotaka Inoue Dblpicxbaia}
+Fast and Incremental Attribute Transferring and Classifying System for Detecting Unseen Object Classes | Aram Kawewong {Aram Kawewong Dblpbjxfac}; Osamu Hasegawa {Osamu Hasegawa Dblphbxedig}
+@session Organizers |
+@talk Organizing committee | Furao Shen {Furao Shen Dblpiaxegif} [organizer]; Osamu Hasegawa {Osamu Hasegawa Dblphbxedig} [organizer]
+@talk Programme committee | Shogo Okada {Shogo Okada Dblpafxjfg} [organizer]; Akihito Sudo {Akihito Sudo Dblpejxgdjc} [organizer]; Wataru Kasai {Wataru Kasai Dblpdbxhdga} [organizer]

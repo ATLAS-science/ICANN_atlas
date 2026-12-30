@@ -1,0 +1,8 @@
+# TLCS 2026, held with ICANN 2026
+# source: https://tlcs2026.github.io (read 2026-12-30)
+The Trade-Off between Accuracy and Learnability | Marcello Sanguineti {Marcello Sanguineti Dblpcjxbcai}; Vera Kurková {Vera Kurková Dblphjxcgcb}
+Native Calibration in ViTs via Spatial Dispersion | Francesco Olivato {Francesco Olivato Dblpedfxieea}; Matteo Olivato {Matteo Olivato Dblpcfhxdhga}
+Gaussian Process Operator Regression for Probabilistic Yield Curve Forecasting | Jiyuan Tian; Junbin Gao {Junbin Gao Dblpdaxdjid}
+A Chaos-Informed Fingerprinting Framework for Analyzing Predictability in Spatio-Temporal Datasets | Henok Tenaw Moges {Henok Tenaw Moges Dblpdiexigfe}; Deshendran Moodley {Deshendran Moodley Dblpiaxdbb}
+@session Organizers |
+@talk Organizing committee | Davide Rigoni {Davide Rigoni Dblpcixbadjgyb} [organizer]; Luca Bergamin {Luca Bergamin Dblpdbixbeeh} [organizer]; Alessandro Betti {Alessandro Betti Dblpbiaxhgfi} [organizer]; Samuel Cognolato {Samuel Cognolato Dblpdcexcehg} [organizer]; Giovanni Donghi {Giovanni Donghi Dblpdidxggid} [organizer]
