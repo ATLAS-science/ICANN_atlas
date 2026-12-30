@@ -1,0 +1,40 @@
+# ICANN 1995
+# source: https://mailman.srv.cs.cmu.edu/pipermail/connectionists/2006-June/004947.html (the programme or the call for participation, read 2026-12-30)
+# GAP: no sessions (no programme with their names is open).
+# GAP: no session chairs.
+@session Keynotes |
+@keynote Plenary talk by Jerome H. Friedman | Jerome H. Friedman {Jerome H. Friedman Dblpjcxfdja}
+@keynote Plenary talk by Mitsuo Kawato | Mitsuo Kawato {Mitsuo Kawato Dblpbfxdbaa}
+@keynote Plenary talk by Teuvo Kohonen | Teuvo Kohonen {Teuvo Kohonen Dblpkxteuvokohonen}
+@keynote Plenary talk by Lennart Ljung | Lennart Ljung {Lennart Ljung Dblphhxcidb}
+@keynote Plenary talk by Wolf Singer | Wolf Singer {Wolf Singer Dblpedxehai}
+@session Invited Talks |
+@invited Invited talk by Christopher M. Bishop | Christopher M. Bishop {Christopher M. Bishop Dblpbxchristophermbishop}
+@invited Invited talk by Hervé Bourlard | Hervé Bourlard {Hervé Bourlard Dblpbcxghaf}
+@invited Invited talk by Bruce Denby | Bruce Denby {Bruce Denby Dblpcixgbbh}
+@invited Invited talk by Isabelle Guyon | Isabelle Guyon {Isabelle Guyon Dblpdbxgbhg}
+@invited Invited talk by Geoffrey E. Hinton | Geoffrey E. Hinton {Geoffrey E. Hinton Dblpbaxdcei}
+@invited Invited talk by Andreas König | Andreas König
+@invited Invited talk by Yann LeCun | Yann LeCun {Yann LeCun Dblplxyannlecun}
+@invited Invited talk by David J. C. MacKay | David J. C. MacKay {David J. C. MacKay Dblpjgxdhja}
+@invited Invited talk by Christoph von der Malsburg | Christoph von der Malsburg {Christoph von der Malsburg Dblpvxvdmalsburg}
+@invited Invited talk by Erkki Oja | Erkki Oja {Erkki Oja Dblpibxcbhi}
+@invited Invited talk by Carsten Peterson | Carsten Peterson {Carsten Peterson Dblpgbxgejc}
+@invited Invited talk by Tomaso A. Poggio | Tomaso A. Poggio {Tomaso A. Poggio Dblpbcxffee}
+@invited Invited talk by Sarunas Raudys | Sarunas Raudys {Sarunas Raudys Dblprxsraudys}
+@invited Invited talk by John G. Taylor | John G. Taylor {John G. Taylor Dblpgcxciah}
+@invited Invited talk by Carme Torras | Carme Torras {Carme Torras Dblptxcarmetorras}
+@invited Invited talk by Vladimir Vapnik | Vladimir Vapnik {Vladimir Vapnik Dblpdbxgeie}
+@session Tutorials |
+@talk Tutorial by Christopher M. Bishop | Christopher M. Bishop {Christopher M. Bishop Dblpbxchristophermbishop}
+@talk Tutorial by Léon Bottou | Léon Bottou {Léon Bottou Dblpdaxbaeg}
+@talk Tutorial by Jerome H. Friedman | Jerome H. Friedman {Jerome H. Friedman Dblpjcxfdja}
+@talk Tutorial by Andrew Gee | Andrew Gee {Andrew Gee Dblphbxjdc}
+@talk Tutorial by John Hertz | John Hertz {John Hertz Dblpbexfcfg}
+@talk Tutorial by Lawrence D. Jackel | Lawrence D. Jackel {Lawrence D. Jackel Dblpahxeee}
+@talk Tutorial by Lennart Ljung | Lennart Ljung {Lennart Ljung Dblphhxcidb}
+@talk Tutorial by Erkki Oja | Erkki Oja {Erkki Oja Dblpibxcbhi}
+@talk Tutorial by Léon Personnaz | Léon Personnaz {Léon Personnaz Dblpfjxechb}
+@talk Tutorial by Tomaso A. Poggio | Tomaso A. Poggio {Tomaso A. Poggio Dblpbcxffee}
+@talk Tutorial by Isabelle Rivals | Isabelle Rivals {Isabelle Rivals Dblpffxbgja}
+@talk Tutorial by Vladimir Vapnik | Vladimir Vapnik {Vladimir Vapnik Dblpdbxgeie}

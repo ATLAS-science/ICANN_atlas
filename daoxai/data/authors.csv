@@ -1,0 +1,33 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:roberto-confalonieri-dblpaixghdbyb,Roberto Confalonieri,,2,0,0,0,0,1,0,2021,2021,2021,8,0,high,one spelling of the name
+name:oliver-kutz-dblpdixcbjc,Oliver Kutz,,1,0,0,0,0,1,0,2021,2021,2021,5,0,high,one spelling of the name
+name:adel-memariani-dblpchgxcada,Adel Memariani,,1,0,0,0,0,0,0,2021,2021,2021,4,1,high,one spelling of the name
+name:alberto-olivares-alarcos-dblpbjixbgbb,Alberto Olivares-Alarcos,,1,0,0,0,0,0,0,2021,2021,2021,2,3,high,one spelling of the name
+name:alexandros-chortaras-dblphgxjcd,Alexandros Chortaras,,1,0,0,0,0,0,0,2021,2021,2021,4,2,high,one spelling of the name
+name:daniele-porello-dblpddxicbj,Daniele Porello,,1,0,0,0,0,0,0,2021,2021,2021,5,0,high,one spelling of the name
+name:edmund-dervakos-dblpcijxiedj,Edmund Dervakos,,1,0,0,0,0,0,0,2021,2021,2021,4,2,high,one spelling of the name
+name:fabian-neuhaus-dblpdixjeee,Fabian Neuhaus,,1,0,0,0,0,0,0,2021,2021,2021,4,1,high,one spelling of the name
+name:fermin-moscoso-del-prado-martin-dblpbgxhcfh,Fermín Moscoso del Prado Martín,,1,0,0,0,0,0,0,2021,2021,2021,3,0,high,one spelling of the name
+name:gabriella-pasi-dblpcgxeghc,Gabriella Pasi,,1,0,0,0,0,0,0,2021,2021,2021,2,4,high,one spelling of the name
+name:giorgos-stamou-dblpsxgbstamou,Giorgos Stamou,,1,0,0,0,0,0,0,2021,2021,2021,4,2,high,one spelling of the name
+name:guendalina-righetti-dblpcecxgfbb,Guendalina Righetti,,1,0,0,0,0,0,0,2021,2021,2021,5,0,high,one spelling of the name
+name:guillem-alenya-dblpfaxdhh,Guillem Alenyà,,1,0,0,0,0,0,0,2021,2021,2021,2,3,high,one spelling of the name
+name:houcemeddine-turki-dblpbhgxbfdb,Houcemeddine Turki,,1,0,0,0,0,0,0,2021,2021,2021,2,5,high,one spelling of the name
+name:iker-esnaola-gonzalez-dblpcbaxedah,Iker Esnaola-Gonzalez,,1,0,0,0,0,0,0,2021,2021,2021,0,6,high,one spelling of the name
+name:janna-hastings-dblpifxfahj,Janna Hastings,,1,0,0,0,0,0,0,2021,2021,2021,4,1,high,one spelling of the name
+name:jason-liartis-dblpdafxjhjf,Jason Liartis,,1,0,0,0,0,0,0,2021,2021,2021,4,2,high,one spelling of the name
+name:martin-glauer-dblpbfexgeha,Martin Glauer,,1,0,0,0,0,0,0,2021,2021,2021,4,1,high,one spelling of the name
+name:mohamed-ali-hadj-taieb-dblpbcaxidcc,Mohamed Ali Hadj Taieb,,1,0,0,0,0,0,0,2021,2021,2021,2,5,high,one spelling of the name
+name:mohamed-ben-aouicha-dblpbbxhabc,Mohamed Ben Aouicha,,1,0,0,0,0,0,0,2021,2021,2021,2,5,high,one spelling of the name
+name:nicolas-troquard-dblpggxcafh,Nicolas Troquard,,1,0,0,0,0,0,0,2021,2021,2021,5,0,high,one spelling of the name
+name:orfeas-menis-mastromichalakis-dblpchfxiafj,Orfeas Menis-Mastromichalakis,,1,0,0,0,0,0,0,2021,2021,2021,4,2,high,one spelling of the name
+name:paolo-tenti-dblpchxbgbi,Paolo Tenti,,1,0,0,0,0,0,0,2021,2021,2021,2,4,high,one spelling of the name
+name:pietro-galliani-dblpaixiiid,Pietro Galliani,,1,0,0,0,0,0,0,2021,2021,2021,5,0,high,one spelling of the name
+name:rafael-penaloza-dblpfgxdjga,Rafael Peñaloza,,1,0,0,0,0,0,0,2021,2021,2021,2,4,high,one spelling of the name
+name:sergi-foix-dblpcaxiai,Sergi Foix,,1,0,0,0,0,0,0,2021,2021,2021,2,3,high,one spelling of the name
+name:tarek-r-besold-dblpgbxhihb,Tarek R. Besold,,1,0,0,0,0,0,0,2021,2021,2021,3,0,high,one spelling of the name
+name:till-mossakowski-dblpmxtillmossakowski,Till Mossakowski,,1,0,0,0,0,0,0,2021,2021,2021,4,1,high,one spelling of the name
+name:tillman-weyde-dblpcfxggae,Tillman Weyde,,1,0,0,0,0,0,0,2021,2021,2021,3,0,high,one spelling of the name
+name:alessandro-mosca-dblpjaxgcgyb,Alessandro Mosca,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:diego-calvanese-dblpcxdiegocalvanese,Diego Calvanese,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:luciano-serafini-dblpsxlucianoserafini,Luciano Serafini,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"

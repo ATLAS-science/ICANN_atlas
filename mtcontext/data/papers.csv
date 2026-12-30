@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,session,Talks and panels,,,,mtcontext2011.txt
+1,2011,talk,The META-NET Challenge on Context in Machine Translation,Jaakko J. Väyrynen; Timo Honkela; Marcus Dobrinkat,Talks and panels,,mtcontext2011.txt
+2,2012,session,Talks and panels,,,,mtcontext2012.txt
+2,2012,talk,COMTIS: Using Discourse Structure as Textual Context,Andrei Popescu-Belis,Talks and panels,,mtcontext2012.txt
+2,2012,talk,LIMSI Experience on the META-NET Challenge on Context in MT,Pierre Zweigenbaum,Talks and panels,,mtcontext2012.txt
+2,2012,talk,Multimodal Contexts in Natural Language Processing and Machine Translation,Timo Honkela,Talks and panels,,mtcontext2012.txt
+2,2012,session,Organizers,,,,mtcontext2012.txt
+2,2012,talk,Organizing committee,Timo Honkela (organizer); Jaakko J. Väyrynen (organizer),Organizers,,mtcontext2012.txt

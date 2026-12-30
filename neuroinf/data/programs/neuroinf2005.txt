@@ -1,0 +1,14 @@
+# Neuroinformatics 2005, held with ICANN 2005
+# source: https://neuroinf.pl/Members/WB/My%20Events/neuroinf.workshop (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@talk Decomposition of Evoked Potentials in the Brain | Daniel K. Wójcik {Daniel K. Wójcik Dblpfixhccf}
+@talk Wavelet Analysis of Frequency Composition Dynamics of Stimulus-Evoked Potential with Respect to Respiratory Cycle | Stéphane Gaëtan Roux {Stéphane Gaëtan Roux Dblphixjihh}
+@talk Feedback Circuits in Neural Models | Andrzej Nowak {Andrzej Nowak Dblphexdfah}
+@talk Multichannel EEG Analysis | Maciej Kaminski {Maciej Kaminski Dblpjaxggf}
+@talk A Methodological Unification of Electroencephalography | Piotr J. Durka {Piotr J. Durka Dblphixbcfh}
+@talk New Tools and Perspectives for Human Brain Computer Interface Based on EEG and ECoG | Andrzej Cichocki {Andrzej Cichocki Dblpcxandrzejcichocki}
+@talk Modeling Approach and Neuroinformatics in Vision Science | Shiro Usui {Shiro Usui Dblphcxbhbh}
+@talk Neuroinformatics in the Net | Katarzyna J. Blinowska {Katarzyna J. Blinowska Dblphdxcdfc}
+@session Organizers |
+@talk Organizing committee | Shiro Usui {Shiro Usui Dblphcxbhbh} [organizer]; Andrzej Wróbel {Andrzej Wróbel Dblpiexdacf} [organizer]

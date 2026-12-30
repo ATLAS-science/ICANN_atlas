@@ -1,0 +1,8 @@
+# MEG Mind Reading 2011, held with ICANN 2011
+# source: https://research.cs.aalto.fi/pml/online-papers/megicann_proceedings.pdf (read 2026-12-30)
+ICANN/PASCAL2 Challenge: MEG Mind Reading - Overview and Results | Arto Klami {Arto Klami Dblpcbxfdbg}; Pavan Ramkumar {Pavan Ramkumar Dblpbbgxedfe}; Seppo Virtanen {Seppo Virtanen Dblpebxecgc}; Lauri Parkkonen {Lauri Parkkonen Dblpjcxfccf}; Riitta Hari {Riitta Hari Dblpbdxfaic}; Samuel Kaski {Samuel Kaski Dblpgexficg}
+Regularized Logistic Regression for Mind Reading with Parallel Validation | Heikki Huttunen {Heikki Huttunen Dblpdjxjh}; Jukka-Pekka Kauppi {Jukka-Pekka Kauppi Dblpfexihjh}; Jussi Tohka {Jussi Tohka Dblphbxdggh}
+An Ensemble of Classifiers Approach with Multiple Sources of Information | Roberto Santana {Roberto Santana Dblpegxfjc}; Concha Bielza {Concha Bielza Dblpbgxffce}; Pedro Larrañaga {Pedro Larrañaga Dblpaexfifc}
+Multi-Class Gaussian Process Classification of Single-Trial MEG Based on Frequency Specific Latent Features Extracted with Linear Binary Classifiers | Pasi Jylänki {Pasi Jylänki Dblphhxbaedc}; Jaakko Riihimäki {Jaakko Riihimäki Dblpfbxjdib}; Aki Vehtari {Aki Vehtari Dblpfhxfeia}
+@session Organizers |
+@talk Organizing committee | Arto Klami {Arto Klami Dblpcbxfdbg} [organizer]; Pavan Ramkumar {Pavan Ramkumar Dblpbbgxedfe} [organizer]; Seppo Virtanen {Seppo Virtanen Dblpebxecgc} [organizer]; Lauri Parkkonen {Lauri Parkkonen Dblpjcxfccf} [organizer]; Riitta Hari {Riitta Hari Dblpbdxfaic} [organizer]; Samuel Kaski {Samuel Kaski Dblpgexficg} [organizer]

@@ -1,0 +1,10 @@
+# Neurorobotics 2023, held with ICANN 2023
+# source: https://mailman.srv.cs.cmu.edu/pipermail/connectionists/2023-March/039573.html (read 2026-12-30)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-30)
+A System-Level Brain Model for Enactive Haptic Perception in a Humanoid Robot | Kristín Ósk Ingvarsdóttir {Kristín Ósk Ingvarsdóttir Dblpdigxgiec}; Birger Johansson {Birger Johansson Dblpgdxfcgf}; Trond A. Tjøstheim {Trond A. Tjøstheim Dblpcbixjcfd}; Christian Balkenius {Christian Balkenius Dblphcxdeeh}
+Clarifying the Half Full or Half Empty Question: Multimodal Container Classification | Josua Spisak {Josua Spisak Dblpchgxgdgi}; Matthias Kerzel {Matthias Kerzel Dblphaxbbaed}; Stefan Wermter {Stefan Wermter Dblpadxdjbe}
+CycleIK: Neuro-inspired Inverse Kinematics | Jan-Gerrit Habekost {Jan-Gerrit Habekost Dblpdehxcfeg}; Erik Strahl {Erik Strahl Dblpbfixjbie}; Philipp Allgeuer {Philipp Allgeuer Dblpbeixdcjf}; Matthias Kerzel {Matthias Kerzel Dblphaxbbaed}; Stefan Wermter {Stefan Wermter Dblpadxdjbe}
+Robot at the Mirror: Learning to Imitate via Associating Self-supervised Models | Andrej Lúcny {Andrej Lúcny Dblpfcxiiej}; Kristína Malinovská {Kristína Malinovská Dblpcchxbffe}; Igor Farkas {Igor Farkas Dblpafxgche}
+Safe Reinforcement Learning in a Simulated Robotic Arm | Luka Kovac {Luka Kovac Dblpcicxjbhh}; Igor Farkas {Igor Farkas Dblpafxgche}
+@session Organizers |
+@talk Organizing committee | Matthias Kerzel {Matthias Kerzel Dblphaxbbaed} [organizer]; Stefan Wermter {Stefan Wermter Dblpadxdjbe} [organizer]; Igor Farkas {Igor Farkas Dblpafxgche} [organizer]; Angelo Cangelosi {Angelo Cangelosi Dblphjxeeea} [organizer]

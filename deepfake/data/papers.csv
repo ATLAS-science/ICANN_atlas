@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,AgentForensics: An Open-Protocol Multi-Agent Framework for Synthetic Image Analysis,Paolo Bestagini; Mohamed Aziz Cherif; Ashkriti Dewan; Daniele Ugo Leonzio; Sara Mandelli; Moro Moro; Davide Redaelli; Vivek Kumar Sharma,,,deepfake2026.txt
+1,2026,paper,On the Robustness of AI-Generated Image Attribution Systems Under Adversarial Attacks,Nasrin Malekzadeh Goradel; Niccolò Pancino; Yaser Gholizade Atani; Benedetta Tondi; Mauro Barni,,,deepfake2026.txt
+1,2026,paper,Probing Stable Diffusion 3.5: A Comparative Exploration of Internal Features for Synthetic Image Source Attribution,Duccio Meconcelli; Paolo Andreini; Sara Bacconi; Simone Bonechi; Pietro Bongini; Franco Scarselli; Monica Bianchini,,,deepfake2026.txt
+1,2026,paper,Angular-Margin Representation Learning for Synthetic Image Source Attribution under Controlled Post-Processing Shifts,Tsuyoshi Tanaka,,,deepfake2026.txt
+1,2026,paper,Restoring the Hidden Degradation Chain: Post-Processing-Aware Training for Robust Synthetic Image Source Attribution,Lev Kokovkin,,,deepfake2026.txt
+1,2026,session,Talks and panels,,,,deepfake2026.txt
+1,2026,invited,FRIDA: Fake Image Recognition and Source Identification via Diffusion Features Analysis,Simone Bonechi,Talks and panels,,deepfake2026.txt
+1,2026,session,Organizers,,,,deepfake2026.txt
+1,2026,talk,Organizing committee,Paolo Andreini (organizer); Simone Bonechi (organizer); Pietro Bongini (organizer); Barbara Toniella Corradini (organizer); Caterina Gallegati (organizer); Sara Mandelli (organizer); Duccio Meconcelli (organizer); Andrea Montibeller (organizer); Niccolò Pancino (organizer),Organizers,,deepfake2026.txt

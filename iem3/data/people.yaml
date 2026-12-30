@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ageliki-tsioliaridou-dblpijxejbf, dblp: "89/4915"}
+  - {id: name:andrea-emilio-rizzoli-dblprxandreaemiliorizzoli, dblp: "r/AndreaEmilioRizzoli"}
+  - {id: name:daniel-w-beard-dblpbdxieif, dblp: "13/8485"}
+  - {id: name:dimitris-vrakas-dblpeixcied, dblp: "48/2843"}
+  - {id: name:enrique-merida-casermeiro-dblpjbxcgfa, dblp: "91/2650"}
+  - {id: name:eros-pasero-dblpbfxgffg, dblp: "15/6556"}
+  - {id: name:fiammetta-orione-dblpjbxieie, dblp: "91/8484"}
+  - {id: name:gabriel-aguilera-venegas-dblpdcxjci, dblp: "32/928"}
+  - {id: name:george-koutitas-dblpdexeafi, dblp: "34/4058"}
+  - {id: name:george-papadourakis-dblpbdxhaed, dblp: "13/7043"}
+  - {id: name:ioannis-kyriakidis-dblpbbxdcdc, dblp: "11/3232"}
+  - {id: name:ioannis-n-athanasiadis-dblpggxhhf, dblp: "66/775"}
+  - {id: name:ioannis-p-vlahavas-dblpvxioannispvlahavas, dblp: "v/IoannisPVlahavas"}
+  - {id: name:ivan-holoubek-dblpjfxieie, dblp: "95/8484"}
+  - {id: name:jaroslav-urbanek-dblpbjxieig, dblp: "19/8486"}
+  - {id: name:jiri-hrebicek-dblpfbxcgfb, dblp: "51/2651"}
+  - {id: name:jose-luis-galan-garcia-dblpeexieif, dblp: "44/8485"}
+  - {id: name:karel-brabec-dblpcaxieig, dblp: "20/8486"}
+  - {id: name:kostas-d-karatzas-dblpicxbaad, dblp: "82/1003"}
+  - {id: name:ladislav-dusek-dblpcdxfdad, dblp: "23/5303"}
+  - {id: name:luca-mesin-dblpaexieig, dblp: "04/8486"}
+  - {id: name:miroslav-kubasek-dblpgixdgia, dblp: "68/3680"}
+  - {id: name:nikolaos-e-mitrakis-dblpgcxjfjg, dblp: "62/9596"}
+  - {id: name:pedro-rodriguez-cielos-dblpecxieif, dblp: "42/8485"}
+  - {id: name:riccardo-taormina-dblpifxieif, dblp: "85/8485"}
+  - {id: name:siegfried-jaeger-dblphexieif, dblp: "74/8485"}
+  - {id: name:thanos-g-stavropoulos-dblpjgxieif, dblp: "96/8485"}

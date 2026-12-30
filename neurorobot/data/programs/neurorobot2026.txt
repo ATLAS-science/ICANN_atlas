@@ -1,0 +1,12 @@
+# Neurorobotics 2026, held with ICANN 2026
+# source: https://cogsci.fmph.uniba.sk/neurorobotics-ws (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@talk Talk on fine-tuning monocular depth foundation models for robotics | Matthias Kerzel {Matthias Kerzel Dblphaxbbaed}
+@talk Talk on task-sufficient active perception for mobile manipulators | Mariana da Silva Barros {Mariana da Silva Barros Dblpdahxjddj}
+@talk Talk on refining VLA behavior with world models | Parsa Mastouri Kashani {Parsa Mastouri Kashani Dblpeehxdheg}
+@talk Talk on bio-inspired trajectory planning with obstacle avoidance | Kristína Malinovská {Kristína Malinovská Dblpcchxbffe}
+@talk Talk on sim-to-real transfer in the NICO humanoid | Juraj Gavura {Juraj Gavura Dblpebcxihee}
+@talk Talk on motion primitive discovery via self-organising maps | Radovan Gregor {Radovan Gregor Dblpeecxjdji}
+@session Organizers |
+@talk Organizing committee | Stefan Wermter {Stefan Wermter Dblpadxdjbe} [organizer]; Igor Farkas {Igor Farkas Dblpafxgche} [organizer]; Kristína Malinovská {Kristína Malinovská Dblpcchxbffe} [organizer]; Matthias Kerzel {Matthias Kerzel Dblphaxbbaed} [organizer]; Jan-Gerrit Habekost {Jan-Gerrit Habekost Dblpdehxcfeg} [organizer]; Miroslav Cibula {Miroslav Cibula Dblpdigxdiea} [organizer]; Hassan Ali {Hassan Ali Dblpgaxeejiyf} [organizer]

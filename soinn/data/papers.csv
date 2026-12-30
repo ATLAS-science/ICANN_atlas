@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2010,paper,How to Use the SOINN Software: User's Guide (Version 1.0),Kazuhiro Yamasaki; Naoya Makibuchi; Furao Shen; Osamu Hasegawa,,,soinn2010.txt
+1,2010,paper,Unguided Robot Navigation Using Continuous Action Space,Sirinart Tangruamsub; Manabu Tsuboyama; Aram Kawewong; Osamu Hasegawa,,,soinn2010.txt
+1,2010,paper,Self-Organizing Incremental Neural Network and Its Application,Furao Shen; Osamu Hasegawa,,,soinn2010.txt
+1,2010,paper,Machine Learning Approaches for Time-Series Data Based on Self-Organizing Incremental Neural Network,Shogo Okada; Osamu Hasegawa; Toyoaki Nishida,,,soinn2010.txt
+1,2010,paper,Online Knowledge Acquisition and General Problem Solving in a Real World by Humanoid Robots,Naoya Makibuchi; Furao Shen; Osamu Hasegawa,,,soinn2010.txt
+1,2010,paper,Incremental Learning Using Self-Organizing Neural Grove,Hirotaka Inoue,,,soinn2010.txt
+1,2010,paper,Fast and Incremental Attribute Transferring and Classifying System for Detecting Unseen Object Classes,Aram Kawewong; Osamu Hasegawa,,,soinn2010.txt
+1,2010,session,Organizers,,,,soinn2010.txt
+1,2010,talk,Organizing committee,Furao Shen (organizer); Osamu Hasegawa (organizer),Organizers,,soinn2010.txt
+1,2010,talk,Programme committee,Shogo Okada (organizer); Akihito Sudo (organizer); Wataru Kasai (organizer),Organizers,,soinn2010.txt

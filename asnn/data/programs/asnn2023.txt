@@ -1,0 +1,10 @@
+# ASNN 2023, held with ICANN 2023
+# source: https://mailman.srv.cs.cmu.edu/pipermail/connectionists/2023-March/039417.html (read 2026-12-30)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-30)
+Accurate Detection of Spiking Motifs in Multi-unit Raster Plots | Laurent U. Perrinet {Laurent U. Perrinet Dblpajxifdg}
+Context-Dependent Computations in Spiking Neural Networks with Apical Modulation | Romain Ferrand {Romain Ferrand Dblpdifxhcdd}; Maximilian Baronig {Maximilian Baronig Dblpdifxhdib}; Thomas Limbacher {Thomas Limbacher Dblpchdxabha}; Robert Legenstein {Robert Legenstein Dblpfexgid}
+Efficient Uncertainty Estimation in Spiking Neural Networks via MC-dropout | Tao Sun {Tao Sun Dblphexdfjaycg}; Bojian Yin {Bojian Yin Dblpcccxbjcf}; Sander M. Bohté {Sander M. Bohté Dblpbfxfhdh}
+QMTS: Fixed-point Quantization for Multiple-timescale Spiking Neural Networks | Sherif Eissa {Sherif Eissa Dblpcedxdcag}; Federico Corradi {Federico Corradi Dblpbdhxdbac}; Floran de Putter {Floran de Putter Dblpdccxjeie}; Sander Stuijk {Sander Stuijk Dblpecxgfbd}; Henk Corporaal {Henk Corporaal Dblpfdxgdhf}
+Self-Organizing Temporally Coded Representation Learning | Adrien Fois {Adrien Fois Dblpcdbxiiga}; Bernard Girau {Bernard Girau Dblpbgxcech}
+@session Organizers |
+@talk Organizing committee | Sander M. Bohté {Sander M. Bohté Dblpbfxfhdh} [organizer]; Sebastian Otte {Sebastian Otte Dblpjfxbabfb} [organizer]

@@ -1,0 +1,14 @@
+# NESTCOM 2007, held with ICANN 2007
+# source: https://www2.informatik.uni-hamburg.de/WTM/projects/nestcom/reports/Dev2/D2R6.pdf (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@talk Introduction: What It Means to Communicate | Stefan Wermter {Stefan Wermter Dblpadxdjbe}
+@talk Modulation of the Motor System during Language Processing | Giovanni Buccino {Giovanni Buccino Dblpbfxiabe}
+@talk A Computational Learning Perspective | Günther Palm {Günther Palm Dblppxguntherpalm}
+@talk The Neurocognition of Spatial Categorization and Spatial Language Processing | Albert Postma {Albert Postma Dblpfcxicfg}
+@talk Embodiment of Words, Rules, and Meaning in Minds, Brains, and Automata | Friedemann Pulvermüller {Friedemann Pulvermüller Dblpdhxgbdd}
+@talk The Evolution, Development and Intentional Control of Imitation | Ludwig Huber {Ludwig Huber Dblpbhgxjcgd}
+@talk Coordination, Attention, Communication | Frédéric Alexandre {Frédéric Alexandre Dblpidxdai}
+@talk Investigating Behavioural Problems in Text-Based Communication | Didem Gökçay {Didem Gökçay Dblpacxbacha}
+@session Organizers |
+@talk Organizing committee | Stefan Wermter {Stefan Wermter Dblpadxdjbe} [organizer]

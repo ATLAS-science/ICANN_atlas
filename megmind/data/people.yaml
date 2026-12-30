@@ -1,0 +1,27 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:aki-vehtari-dblpfhxfeia, dblp: "57/5480"}
+  - {id: name:arto-klami-dblpcbxfdbg, dblp: "21/5316"}
+  - {id: name:concha-bielza-dblpbgxffce, dblp: "16/5524"}
+  - {id: name:heikki-huttunen-dblpdjxjh, dblp: "39/97"}
+  - {id: name:jaakko-riihimaki-dblpfbxjdib, dblp: "51/9381"}
+  - {id: name:jukka-pekka-kauppi-dblpfexihjh, dblp: "54/8797"}
+  - {id: name:jussi-tohka-dblphbxdggh, dblp: "71/3667"}
+  - {id: name:lauri-parkkonen-dblpjcxfccf, dblp: "92/5225"}
+  - {id: name:pasi-jylanki-dblphhxbaedc, dblp: "77/10432"}
+  - {id: name:pavan-ramkumar-dblpbbgxedfe, dblp: "116/4354"}
+  - {id: name:pedro-larranaga-dblpaexfifc, dblp: "04/5852"}
+  - {id: name:riitta-hari-dblpbdxfaic, dblp: "13/5082"}
+  - {id: name:roberto-santana-dblpegxfjc, dblp: "46/592"}
+  - {id: name:samuel-kaski-dblpgexficg, dblp: "64/5826"}
+  - {id: name:seppo-virtanen-dblpebxecgc, dblp: "41/4262"}

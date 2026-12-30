@@ -1,0 +1,8 @@
+# ML & Interpretability 2016, held with ICANN 2016
+# source: http://www.interpretable-ml.org/icann2016workshop/ (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Invited talk by Matthew D. Zeiler | Matthew D. Zeiler {Matthew D. Zeiler Dblpajxigfd}
+@invited Explaining Decisions of Deep Neural Networks with Layer-Wise Relevance Propagation | Alexander Binder {Alexander Binder Dblpfexhfeg}
+@invited Mind the Interpreters: Notes on Making Machine Learning Interpretable in Biomedicine and Beyond | Alfredo Vellido {Alfredo Vellido Dblpfgxcbai}
+@invited Resampling Based Design, Evaluation and Interpretation of Neuroimaging Models | Lars Kai Hansen {Lars Kai Hansen Dblpiaxdegi}

@@ -1,0 +1,8 @@
+# Critical Infrastructure Systems 2009, held with ICANN 2009
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-30)
+Multiple Kernel Learning of Environmental Data. Case Study: Analysis and Mapping of Wind Fields | Loris Foresti {Loris Foresti Dblpccxheci}; Devis Tuia {Devis Tuia Dblpjjxgag}; Alexei Pozdnoukhov {Alexei Pozdnoukhov Dblpidxeehi}; Mikhail F. Kanevski {Mikhail F. Kanevski Dblpabxdbia}
+Contributor Diagnostics for Anomaly Detection | Alexander Borisov {Alexander Borisov Dblpfjxbed}; George C. Runger {George C. Runger Dblpgjxfcgh}; Eugene Tuv {Eugene Tuv Dblpgaxffbj}
+Indoor Localization Using Neural Networks with Location Fingerprints | Christos Laoudias {Christos Laoudias Dblpccxhecj}; Demetrios G. Eliades {Demetrios G. Eliades Dblpcaxhech}; Paul Kemppi {Paul Kemppi Dblphhxdbeb}; Christos G. Panayiotou {Christos G. Panayiotou Dblppxchristoforospanayiotou}; Marios M. Polycarpou {Marios M. Polycarpou Dblpfgxdhah}
+Distributed Faulty Sensor Detection in Sensor Networks | Xuanwen Luo {Xuanwen Luo Dblphcxejag}; Ming Dong {Ming Dong Dblpccxcdhjyb}
+Detection of Failures in Civil Structures Using Artificial Neural Networks | Zhan Wei Lim {Zhan Wei Lim Dblpdaxhech}; Colin Keng-Yan Tan {Colin Keng-Yan Tan Dblpiexcdbg}; Winston Khoon Guan Seah {Winston Khoon Guan Seah Dblpsxwkgseah}; Guan-Hong Tan {Guan-Hong Tan Dblpjdxhech}
+Congestion Control in Autonomous Decentralized Networks Based on the Lotka-Volterra Competition Model | Pavlos Antoniou {Pavlos Antoniou Dblpccxggch}; Andreas Pitsillides {Andreas Pitsillides Dblpdhxcbeh}

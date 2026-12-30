@@ -1,0 +1,50 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Combinatorial Library Neural Network (CoLiNN) for Combinatorial Library Visualization Without Compound Enumeration,Regina Pikalyova; Tagir Akhmetshin; Dragos Horvath; Alexandre Varnek,,,aidd2024.txt
+1,2024,paper,"De Novo Drug Design - Do We Really Want to Be ""Original""? - A Real-world Case Study on Colchicine-Site Tubulin Binders",Maxim Shevelev; Dragos Horvath; Gilles Marcou; Alexandre Varnek,,,aidd2024.txt
+1,2024,paper,Elucidation of Molecular Substructures from Nuclear Magnetic Resonance Spectra Using Gradient Boosting,Josef Berman; Yehudit Aperstein; Abraham Yosipof,,,aidd2024.txt
+1,2024,paper,Neural SHAKE: Geometric Constraints in Graph Generative Models,Justin Sidney Diamond; Markus A. Lill,,,aidd2024.txt
+1,2024,paper,Scaffold Splits Overestimate Virtual Screening Performance,Qianrong Guo; Saiveth Hernández-Hernández; Pedro J. Ballester,,,aidd2024.txt
+1,2024,paper,Target-Aware Drug Activity Model: A Deep Learning Approach to Virtual HTS,Szymon Czaplak; Tomasz Fraczek; Fabrizio Ambrogi; Michal Kmicikiewicz; Jörg Wichard; Anna Karawajczyk,,,aidd2024.txt
+1,2024,paper,Enhancing Interpretability in Molecular Property Prediction with Contextual Explanations of Molecular Graphical Depictions,Marco Bertolini; Linlin Zhao; Floriane Montanari; Djork-Arné Clevert,,,aidd2024.txt
+1,2024,paper,Temporal Evaluation of Probability Calibration with Experimental Errors,Hannah Rosa Friesacher; Emma Svensson; Adam Arany; Lewis H. Mervin; Ola Engkvist,,,aidd2024.txt
+1,2024,paper,Curating Reagents in Chemical Reaction Data with an Interactive Reagent Space Map,Mikhail Andronov; Natalia Andronova; Michael Wand; Jürgen Schmidhuber; Djork-Arné Clevert,,,aidd2024.txt
+1,2024,paper,Latent-Conditioned Equivariant Diffusion for Structure-Based De Novo Ligand Generation,Julian Cremer; Tuan Le; Djork-Arné Clevert; Kristof T. Schütt,,,aidd2024.txt
+1,2024,paper,Leveraging Quantum Mechanical Properties to Predict Solvent Effects on Large Drug-Like Molecules,Mathias Hilfiker; Leonardo Medrano Sandonas; Marco Klähn; Ola Engkvist; Alexandre Tkatchenko,,,aidd2024.txt
+1,2024,paper,Towards Interpretable Models of Chemist Preferences for Human-in-the-Loop Assisted Drug Discovery,Yasmine Nahal; Markus Heinonen; Mikhail Kabeshov; Jon Paul Janet; Eva Nittinger; Ola Engkvist; Samuel Kaski,,,aidd2024.txt
+1,2024,paper,Atom-Level Quantum Pretraining Enhances the Spectral Perception of Molecular Graphs in Graphormer,Alessio Fallani; José Antonio Arjona-Medina; Konstantin Chernichenko; Ramil I. Nugmanov; Jörg Kurt Wegner; Alexandre Tkatchenko,,,aidd2024.txt
+1,2024,paper,Balancing Imbalanced Toxicity Models: Using MolBERT with Focal Loss,Muhammad Arslan Masood; Samuel Kaski; Hugo Ceulemans; Dorota Herman; Markus Heinonen,,,aidd2024.txt
+1,2024,paper,Registries in Machine Learning-Based Drug Discovery: A Shortcut to Code Reuse,Peter B. R. Hartog; Emma Svensson; Lewis H. Mervin; Samuel Genheden; Ola Engkvist; Igor V. Tetko,,,aidd2024.txt
+1,2024,paper,Artificial Intelligence Methods for Evaluating Mitochondrial Dysfunction: Exploring Various Chemical Notations Suitable for Neural Language Processing Models,Edoardo Luca Viganò; Erika Colombo; Davide Ballabio; Alessandra Roncaglioni,,,aidd2024.txt
+1,2024,paper,Temporal Evaluation of Uncertainty Quantification Under Distribution Shift,Emma Svensson; Hannah Rosa Friesacher; Adam Arany; Lewis H. Mervin; Ola Engkvist,,,aidd2024.txt
+1,2024,paper,Deep Bayesian Experimental Design for Drug Discovery,Muhammad Arslan Masood; Tianyu Cui; Samuel Kaski,,,aidd2024.txt
+1,2024,session,Talks and panels,,,,aidd2024.txt
+1,2024,invited,The Use of Active Learning for Effective Exploration of Chemical Universe,Artem Cherkasov,Talks and panels,,aidd2024.txt
+1,2024,talk,Cross Multimodal Learning of Cell Painting and Transcriptomics Data,Son Ha,Talks and panels,,aidd2024.txt
+1,2024,session,Organizers,,,,aidd2024.txt
+1,2024,talk,Organizing committee,Igor V. Tetko (organizer); Djork-Arné Clevert (organizer),Organizers,,aidd2024.txt
+2,2025,paper,Early-Stage Discovery in the Era of Hard-To-Drug Targets and Giga-Scale Chemical Spaces,Dmitri Kireev,,,aidd2025.txt
+2,2025,paper,Comparative Analysis of Chemical Structure String Representations for Neural Machine Translation,Kohulan Rajan; Achim Zielesny; Christoph Steinbeck,,,aidd2025.txt
+2,2025,paper,ADMETrix: ADMET-Driven De Novo Molecular Generation,Nikolaos Mourdoukoutas; Aigli Korfiati; Vassilis Pitsikalis,,,aidd2025.txt
+2,2025,paper,Dimension-Augmented Anisotropy in Graph Neural Diffusion,Tatiana Sycheva; Maxim Beketov; Ivan Smolyar,,,aidd2025.txt
+2,2025,paper,Uni-Mol Docking V2: Towards Realistic and Accurate Binding Pose Prediction,Eric Alcaide; Zhifeng Gao; Guolin Ke; Yaqi Li; Linfeng Zhang; Hang Zheng; Gengmo Zhou,,,aidd2025.txt
+2,2025,paper,MolEncoder: Improved Masked Language Modeling for Molecules,Fabian Krüger; Nicklas Österbacka; Mikhail Kabeshov; Ola Engkvist; Igor V. Tetko,,,aidd2025.txt
+2,2025,paper,Consensus Prediction of Chemical Reactions with OCHEM-R Platform,Igor V. Tetko; Guillaume Godin; Kevin Maik Jablonka; Adrian Mirza; Luc Patiny,,,aidd2025.txt
+2,2025,session,Talks and panels,,,,aidd2025.txt
+2,2025,talk,Interpreting Graph Neural Networks with Myerson Values for Cheminformatics Approaches,Malte Modlich,Talks and panels,,aidd2025.txt
+2,2025,talk,A Cost-Effective Deep-Learning Method for Extraction of Single and Multi-Stage Organic Synthesis Procedures,Mantas Vaskevicius,Talks and panels,,aidd2025.txt
+2,2025,talk,Protein Content-Based Microbial Representations Improve Predictions of Antimicrobial Activity,Roberto Olayo-Alarcon,Talks and panels,,aidd2025.txt
+2,2025,talk,MARCUS: A Multimodal AI Platform for Chemical Structure Extraction and Analysis from Scientific Literature,Kohulan Rajan,Talks and panels,,aidd2025.txt
+2,2025,session,Organizers,,,,aidd2025.txt
+2,2025,talk,Organizing committee,Igor V. Tetko (organizer),Organizers,,aidd2025.txt
+3,2026,session,Talks and panels,,,,aidd2026.txt
+3,2026,talk,Accurate ΔTm Prediction Without Protein Structure Inputs for Biomolecular Stability,Mario Wieser,Talks and panels,,aidd2026.txt
+3,2026,talk,Fuzzy Atom Guidance for Ligand Generation,Joel Nicholls,Talks and panels,,aidd2026.txt
+3,2026,talk,A Physically Interpretable Symbolic Language of Molecular Recognition,Emanuele Criscuolo,Talks and panels,,aidd2026.txt
+3,2026,talk,ELF Graphs: Beyond Atoms and Bonds for Molecular Property Prediction,Subashini Kennedy,Talks and panels,,aidd2026.txt
+3,2026,talk,GraphVAEBM: Modular Energy-Guided Graph Generation,Christian Mancini,Talks and panels,,aidd2026.txt
+3,2026,talk,Optimization of Parallel Synthesis Conditions with Machine Learning Methods,Fabrizio Ambrogi,Talks and panels,,aidd2026.txt
+3,2026,talk,Mini Chemical Llama Based Model for Compound Toxicity Prediction,Abraham Yosipof,Talks and panels,,aidd2026.txt
+3,2026,talk,Compound-Target Networks Improve Protein Sensitivity Prediction over PPI Networks,Alessandro Dipalma,Talks and panels,,aidd2026.txt
+3,2026,talk,Data Quality Matters: Improving Reaction Prediction via USPTO Database Curation,Ferruccio Palazzesi,Talks and panels,,aidd2026.txt
+3,2026,session,Organizers,,,,aidd2026.txt
+3,2026,talk,Organizing committee,Igor V. Tetko (organizer); Ola Engkvist (organizer); Matteo Aldeghi (organizer); Djork-Arné Clevert (organizer); Marc Bianciotto (organizer); Katya Ahmad (organizer),Organizers,,aidd2026.txt

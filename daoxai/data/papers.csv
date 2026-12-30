@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Towards Knowledge-driven Distillation and Explanation of Black-box Models,Roberto Confalonieri; Pietro Galliani; Oliver Kutz; Daniele Porello; Guendalina Righetti; Nicolas Troquard,,,daoxai2021.txt
+1,2021,paper,Can Ontologies help making Machine Learning Accountable? (Extended Abstract),Iker Esnaola-Gonzalez,,,daoxai2021.txt
+1,2021,paper,Using Ontologies for Human-understandable Explanations of Black-box Models (Extended Abstract),Roberto Confalonieri; Tillman Weyde; Tarek R. Besold; Fermín Moscoso del Prado Martín,,,daoxai2021.txt
+1,2021,paper,Knowledge-Based Construction of Confusion Matrices for Multi-Label Classification Algorithms using Semantic Similarity Measures,Houcemeddine Turki; Mohamed Ali Hadj Taieb; Mohamed Ben Aouicha,,,daoxai2021.txt
+1,2021,paper,Complementing Language Embeddings with Knowledge Bases for Specific Domains,Paolo Tenti; Gabriella Pasi; Rafael Peñaloza,,,daoxai2021.txt
+1,2021,paper,Automated and Explainable Ontology Extension based on Deep Learning: A Case Study in the Chemical Domain,Adel Memariani; Martin Glauer; Fabian Neuhaus; Till Mossakowski; Janna Hastings,,,daoxai2021.txt
+1,2021,paper,Knowledge Representation for Explainability in Collaborative Robotics and Adaptation,Alberto Olivares-Alarcos; Sergi Foix; Guillem Alenyà,,,daoxai2021.txt
+1,2021,paper,Semantic Queries Explaining Opaque Machine Learning Classifiers,Jason Liartis; Edmund Dervakos; Orfeas Menis-Mastromichalakis; Alexandros Chortaras; Giorgos Stamou,,,daoxai2021.txt
+1,2021,session,Talks and panels,,,,daoxai2021.txt
+1,2021,invited,Learning and Reasoning with Logic Tensor Networks: The Framework and an Application (Abstract of Invited Talk),Luciano Serafini,Talks and panels,,daoxai2021.txt
+1,2021,session,Organizers,,,,daoxai2021.txt
+1,2021,talk,Organizing committee,Roberto Confalonieri (organizer); Oliver Kutz (organizer); Diego Calvanese (organizer); Alessandro Mosca (organizer),Organizers,,daoxai2021.txt

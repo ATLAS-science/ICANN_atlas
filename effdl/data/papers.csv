@@ -1,0 +1,17 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Deep Echo State Networks for Green Hydrogen Costs and Solar Energy Production Forecasting,Luca Pedrelli; Ismael Matino; Stefano Dettori; Valentina Colla,,,effdl2026.txt
+1,2026,paper,Dissecting Linear Recurrent Models: How Different Gating Strategies Drive Selectivity and Generalization,Younes Bouhadjar; Maxime Fabre; Felix Schmidt; Emre Neftci,,,effdl2026.txt
+1,2026,paper,Loss-Gated Planning: Improving Efficiency of Model-Based Reinforcement Learning,Lorenzo Vannini; Stefano Dettori; Luca Pedrelli; Giorgio C. Buttazzo; Valentina Colla,,,effdl2026.txt
+1,2026,paper,Interpretable Policy Distillation for Power Grid Topology Control,Aleksandra Dmitruka; Karlis Freivalds,,,effdl2026.txt
+1,2026,paper,Towards Real-Time PixOOD: Efficient Anomaly Segmentation for Autonomous Vehicles,Luca de Martino; Federico Aromolo; Federico Nesti; Giorgio C. Buttazzo,,,effdl2026.txt
+1,2026,paper,Diffusion-Based Synthesis and Analysis of Neural Network Weights for Non-Trivial Tasks,Mykhailo Ruzmetov; Peter Sincák,,,effdl2026.txt
+1,2026,paper,Branchless Software Emulation of FP8_E5M2 ML-MUL via 64-bit SWAR,Simone Gallo; Marco Cococcioni,,,effdl2026.txt
+1,2026,paper,BASIQ: Bayesian Sensitivity-Informed Quantization,Dmitri Demler; Thea Aarrestad,,,effdl2026.txt
+1,2026,paper,Small Microscaling Floating Point Formats for GPT-2 Large Language Models,Marco Cococcioni; Dario Pagani; Federico Rossi,,,effdl2026.txt
+1,2026,paper,Training-Efficient Collaborative LLM Decoding Using Self-Supervised Token-Level Routers,Federico Putamorsi; Giuseppe Trimigno; Monica Mordonini; Gianfranco Lombardo,,,effdl2026.txt
+1,2026,paper,Jailbreak Detection in LLMs: Do Interpretability Lenses Reveal Safety Signals?,Giuseppe Trimigno; Gianfranco Lombardo,,,effdl2026.txt
+1,2026,session,Talks and panels,,,,effdl2026.txt
+1,2026,invited,Is Efficiency Enough for Real-Time AI?,Giorgio C. Buttazzo,Talks and panels,,effdl2026.txt
+1,2026,talk,Efficient Deep Learning: Methods and Applications,Luca Pedrelli; Federico Aromolo; Stefano Dettori; Marco Cococcioni,Talks and panels,,effdl2026.txt
+1,2026,session,Organizers,,,,effdl2026.txt
+1,2026,talk,Organizing committee,Luca Pedrelli (organizer); Stefano Dettori (organizer); Federico Aromolo (organizer); Marco Cococcioni (organizer),Organizers,,effdl2026.txt

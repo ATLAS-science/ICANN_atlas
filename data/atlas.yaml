@@ -1,0 +1,30 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: icann                      # short id, lower case; ids of papers start with it ("icann2025:004")
+short: ICANN
+name: "International Conference on Artificial Neural Networks (ICANN)"
+edition_word: conference       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ATLAS-science/ICANN_atlas
+site: https://atlas-science.github.io/ICANN_atlas/
+intro: >-
+  Every circle is a person who took part in ICANN (the International Conference on Artificial Neural Networks), the yearly
+  meeting of the European Neural Network Society since 1991.
+  An artificial neural network is a program built a little like a brain: many simple cells pass signals to each other, and the
+  network learns by making some of the links stronger and others weaker. For example: after seeing a thousand photos of cats
+  and dogs, it tells them apart by itself. At ICANN the people who build such programs meet those who study the living brain.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are people who wrote alone at ICANN.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every author an id of their own,
+  so two people with the same name stay two circles, and from the publishers; the sessions, invited talks and
+  tutorials come from the books and the programmes of the conferences.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Missing: the papers of 1995 and those in volume 1 of 1991 and of 1992 and volume 2 of 1994 (no open list of them was found);
+  the sessions of 1991, 1992, 1999, 2000, 2004 and 2011; most session chairs (known: a few of 2005 and those of 2016-2018, 2022, 2023 and 2026);
+  the invited talks of 1992, 1994, 1999, 2000, 2002-2004 and 2006-2009. In the books of 1991-1994, 1998 and 1999 many authors are printed with
+  initials only, so some of them have no dblp page.
+talks_note: >-
+  Keynotes, invited talks, panels and tutorials are shown with a label and counted apart from the papers; choose what to see
+  in the list “Show”. In 2000 and 2004 ICANN and IJCNN were one meeting, so the papers of these two years belong to both.

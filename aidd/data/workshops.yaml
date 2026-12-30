@@ -1,0 +1,15 @@
+# All AI in Drug Discovery workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2024, dates: "September 17-20, 2024", place: "Lugano, Switzerland", web: "https://e-nns.org/icann2024/workshops-and-special-sessions/", program: "aidd2024.txt", checked: true, host: icann}
+- {n: 2, year: 2025, dates: "September 9-12, 2025", place: "Kaunas, Lithuania", web: "https://e-nns.org/icann2026/wp-content/uploads/sites/14/2025/09/Program_ICANN_2025September5.pdf", program: "aidd2025.txt", checked: true, host: icann}
+- {n: 3, year: 2026, dates: "September 14-17, 2026", place: "Padua, Italy", web: "https://aichemist.eu/icann2026", program: "aidd2026.txt", checked: true, host: icann}

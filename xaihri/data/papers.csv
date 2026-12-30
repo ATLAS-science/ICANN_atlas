@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,session,Talks and panels,,,,xaihri2024.txt
+1,2024,invited,Multimodal Explainability in Human-Robot Interaction,Elmira Yadollahi,Talks and panels,,xaihri2024.txt
+1,2024,invited,Actions Speak Louder than Words: How Transparency Shapes Trust in Robots,Marta Romeo,Talks and panels,,xaihri2024.txt
+1,2024,talk,User-Centric Understandable Human-Robot Interaction,Ferran Gebellí,Talks and panels,,xaihri2024.txt
+1,2024,talk,Explaining Robots through Sparse Autoencoders,Sergio Lanza,Talks and panels,,xaihri2024.txt
+1,2024,talk,Automatic Speech Recognition Model Calibration and Explainability,Julia Gachot,Talks and panels,,xaihri2024.txt
+1,2024,talk,Deep Learning-Based Architectures for Semantics Discovery of Entities and Events,Yanis Diallo,Talks and panels,,xaihri2024.txt
+1,2024,talk,Visualising and Interpreting Concept Analysis Methods for Deep Neural Networks,Tamara Bila,Talks and panels,,xaihri2024.txt
+1,2024,talk,Aligning Action and Language for Transparent Communication,Theodor Wulff,Talks and panels,,xaihri2024.txt
+1,2024,talk,End-to-End Interpretable Vision-Based Deep Reinforcement Learning for Manipulation Control,An Tien Pham,Talks and panels,,xaihri2024.txt
+1,2024,talk,Explaining Robot Failures: Multimodality and Incoherence,Pradip Pramanick,Talks and panels,,xaihri2024.txt
+1,2024,talk,Counterfactual Explanations for Human-Robot Interaction,Tamlin Love,Talks and panels,,xaihri2024.txt
+1,2024,talk,Learning Causal Legibility for Planning Human-Aware Robot Motions,Hariharan Arunachalam,Talks and panels,,xaihri2024.txt
+1,2024,session,Organizers,,,,xaihri2024.txt
+1,2024,talk,Organizing committee,Stefan Wermter (organizer); Angelo Cangelosi (organizer); Igor Farkas (organizer); Theresa Pekarek-Rosin (organizer),Organizers,,xaihri2024.txt

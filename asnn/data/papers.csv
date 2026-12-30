@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Accurate Detection of Spiking Motifs in Multi-unit Raster Plots,Laurent U. Perrinet,,,asnn2023.txt
+1,2023,paper,Context-Dependent Computations in Spiking Neural Networks with Apical Modulation,Romain Ferrand; Maximilian Baronig; Thomas Limbacher; Robert Legenstein,,,asnn2023.txt
+1,2023,paper,Efficient Uncertainty Estimation in Spiking Neural Networks via MC-dropout,Tao Sun; Bojian Yin; Sander M. Bohté,,,asnn2023.txt
+1,2023,paper,QMTS: Fixed-point Quantization for Multiple-timescale Spiking Neural Networks,Sherif Eissa; Federico Corradi; Floran de Putter; Sander Stuijk; Henk Corporaal,,,asnn2023.txt
+1,2023,paper,Self-Organizing Temporally Coded Representation Learning,Adrien Fois; Bernard Girau,,,asnn2023.txt
+1,2023,session,Organizers,,,,asnn2023.txt
+1,2023,talk,Organizing committee,Sander M. Bohté (organizer); Sebastian Otte (organizer),Organizers,,asnn2023.txt

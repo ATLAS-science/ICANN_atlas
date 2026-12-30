@@ -1,0 +1,5 @@
+# AI for Industry 5.0 2026, held with ICANN 2026
+# source: https://workshopicann2026.github.io/workshop/workshop.html (read 2026-12-30)
+TimePred: Efficient and Interpretable Offline Change Point Detection for High Volume Data | Simon Leszek {Simon Leszek Dblpecexghji}
+@session Organizers |
+@talk Organizing committee | Fabrizia Devito {Fabrizia Devito Dblpdjjxgeia} [organizer]; Donato Impedovo {Donato Impedovo Dblpbixcigg} [organizer]; Fulvio Lavecchia {Fulvio Lavecchia Dblpbeexibic} [organizer]

@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,The Trade-Off between Accuracy and Learnability,Marcello Sanguineti; Vera Kurková,,,tlcs2026.txt
+1,2026,paper,Native Calibration in ViTs via Spatial Dispersion,Francesco Olivato; Matteo Olivato,,,tlcs2026.txt
+1,2026,paper,Gaussian Process Operator Regression for Probabilistic Yield Curve Forecasting,Jiyuan Tian; Junbin Gao,,,tlcs2026.txt
+1,2026,paper,A Chaos-Informed Fingerprinting Framework for Analyzing Predictability in Spatio-Temporal Datasets,Henok Tenaw Moges; Deshendran Moodley,,,tlcs2026.txt
+1,2026,session,Organizers,,,,tlcs2026.txt
+1,2026,talk,Organizing committee,Davide Rigoni (organizer); Luca Bergamin (organizer); Alessandro Betti (organizer); Samuel Cognolato (organizer); Giovanni Donghi (organizer),Organizers,,tlcs2026.txt

@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,ICANN/PASCAL2 Challenge: MEG Mind Reading - Overview and Results,Arto Klami; Pavan Ramkumar; Seppo Virtanen; Lauri Parkkonen; Riitta Hari; Samuel Kaski,,,megmind2011.txt
+1,2011,paper,Regularized Logistic Regression for Mind Reading with Parallel Validation,Heikki Huttunen; Jukka-Pekka Kauppi; Jussi Tohka,,,megmind2011.txt
+1,2011,paper,An Ensemble of Classifiers Approach with Multiple Sources of Information,Roberto Santana; Concha Bielza; Pedro Larrañaga,,,megmind2011.txt
+1,2011,paper,Multi-Class Gaussian Process Classification of Single-Trial MEG Based on Frequency Specific Latent Features Extracted with Linear Binary Classifiers,Pasi Jylänki; Jaakko Riihimäki; Aki Vehtari,,,megmind2011.txt
+1,2011,session,Organizers,,,,megmind2011.txt
+1,2011,talk,Organizing committee,Arto Klami (organizer); Pavan Ramkumar (organizer); Seppo Virtanen (organizer); Lauri Parkkonen (organizer); Riitta Hari (organizer); Samuel Kaski (organizer),Organizers,,megmind2011.txt

@@ -1,0 +1,14 @@
+# Reservoir Computing 2024, held with ICANN 2024
+# source: https://e-nns.org/icann2024/workshops-and-special-sessions/ (read 2026-12-30)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-30)
+Effects of Input Structure and Topology on Input-Driven Functional Connectivity Stability | Peter Ford Dominey {Peter Ford Dominey Dblphgxcbi}
+Non-dissipative Reservoir Computing Approaches for Time-Series Classification | Claudio Gallicchio {Claudio Gallicchio Dblpebxjehd}; Andrea Ceni {Andrea Ceni Dblpccdxjjej}
+Onion Echo State Networks - A Preliminary Analysis of Dynamics | Domenico Tortorella {Domenico Tortorella Dblpdaexddfe}; Alessio Micheli {Alessio Micheli Dblpdexehfj}
+Oscillation-Driven Reservoir Computing for Long-Term Replication of Chaotic Time Series | Yuji Kawai {Yuji Kawai Dblpcfxgbae}; Takashi Morita {Takashi Morita Dblpfjxdfigyb}; Jihoon Park {Jihoon Park Dblpcjxfaae}; Minoru Asada {Minoru Asada Dblpabxbdja}
+Prediction of Reaching Movements with Target Information Towards Trans-humeral Prosthesis Control Using Reservoir Computing and LSTMs | Paul Bernard {Paul Bernard Dblpdigxdjae}; Frédéric Alexandre {Frédéric Alexandre Dblpidxdai}; Xavier Hinaut {Xavier Hinaut Dblpbbixiccc}
+Reducing Reservoir Dimensionality with Phase Space Construction for Simplified Hardware Implementation | Yuanyang Guo {Yuanyang Guo Dblpdigxdhbf}; Robin Degraeve {Robin Degraeve Dblpgbxbbfa}; Philippe Roussel {Philippe Roussel Dblpfgxdiaa}; Ben Kaczer {Ben Kaczer Dblpdjxbfj}; Erik Bury {Erik Bury Dblpbcbxdhac}; Ingrid Verbauwhede {Ingrid Verbauwhede Dblpjcxbg}
+Restricted Reservoirs on Heterogeneous Timescales | Chester Wringe {Chester Wringe Dblpddgxdfbc}; Susan Stepney {Susan Stepney Dblpsxsusanstepney}; Martin A. Trefzer {Martin A. Trefzer Dblpabxcjeh}
+@session Talks and panels |
+@invited What is a Good Reservoir | Peter Tiño {Peter Tiño Dblptxpetertino}
+@session Organizers |
+@talk Organizing committee | Alessio Micheli {Alessio Micheli Dblpdexehfj} [organizer]; Gouhei Tanaka {Gouhei Tanaka Dblpeixeied} [organizer]; Claudio Gallicchio {Claudio Gallicchio Dblpebxjehd} [organizer]; Benjamin Paassen {Benjamin Paassen Dblpbegxieic} [organizer]; Domenico Tortorella {Domenico Tortorella Dblpdaexddfe} [organizer]

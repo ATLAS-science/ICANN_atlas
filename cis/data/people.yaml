@@ -1,0 +1,32 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alexander-borisov-dblpfjxbed, dblp: "59/143"}
+  - {id: name:alexei-pozdnoukhov-dblpidxeehi, dblp: "83/4478"}
+  - {id: name:andreas-pitsillides-dblpdhxcbeh, dblp: "37/2147"}
+  - {id: name:christos-g-panayiotou-dblppxchristoforospanayiotou, dblp: "p/ChristoforosPanayiotou"}
+  - {id: name:christos-laoudias-dblpccxhecj, dblp: "22/7429"}
+  - {id: name:colin-keng-yan-tan-dblpiexcdbg, dblp: "84/2316"}
+  - {id: name:demetrios-g-eliades-dblpcaxhech, dblp: "20/7427"}
+  - {id: name:devis-tuia-dblpjjxgag, dblp: "99/606"}
+  - {id: name:eugene-tuv-dblpgaxffbj, dblp: "60/5519"}
+  - {id: name:george-c-runger-dblpgjxfcgh, dblp: "69/5267"}
+  - {id: name:guan-hong-tan-dblpjdxhech, dblp: "93/7427"}
+  - {id: name:loris-foresti-dblpccxheci, dblp: "22/7428"}
+  - {id: name:marios-m-polycarpou-dblpfgxdhah, dblp: "56/3707"}
+  - {id: name:mikhail-f-kanevski-dblpabxdbia, dblp: "01/3180"}
+  - {id: name:ming-dong-dblpccxcdhjyb, dblp: "22/2379-1"}
+  - {id: name:paul-kemppi-dblphhxdbeb, dblp: "77/3141"}
+  - {id: name:pavlos-antoniou-dblpccxggch, dblp: "22/6627"}
+  - {id: name:winston-khoon-guan-seah-dblpsxwkgseah, dblp: "s/WKGSeah"}
+  - {id: name:xuanwen-luo-dblphcxejag, dblp: "72/4906"}
+  - {id: name:zhan-wei-lim-dblpdaxhech, dblp: "30/7427"}

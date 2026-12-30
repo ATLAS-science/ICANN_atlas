@@ -1,0 +1,175 @@
+# ICANN 2020
+# source: https://dblp.org/db/conf/icann/ (dblp XML dump https://dblp.org/xml/, read 2026-12-30)
+# source: https://doi.org/10.1007/978-3-030-61609-0 (the contents page of the book, read 2026-12-30)
+# source: https://doi.org/10.1007/978-3-030-61616-8 (the contents page of the book, read 2026-12-30)
+# source: https://e-nns.org/icann2020/ (the programme or the call for participation, read 2026-12-30)
+# GAP: no session chairs.
+@session Adversarial Machine Learning |
+On the Security Relevance of Initial Weights in Deep Neural Networks | Kathrin Grosse {Kathrin Grosse Dblpbcaxbifg}; Thomas Alexander Trost {Thomas Alexander Trost Dblpcbbxjiia}; Marius Mosbach {Marius Mosbach Dblpccixidia}; Michael Backes {Michael Backes Dblpbxmichaelbackesb}; Dietrich Klakow {Dietrich Klakow Dblpaaxbieg}
+Fractal Residual Network for Face Image Super-Resolution | Yuchun Fang {Yuchun Fang Dblpgcxehe}; Qicai Ran {Qicai Ran Dblpchgxgddg}; Yifan Li {Yifan Li Dblpedxfgbbyh}
+From Imbalanced Classification to Supervised Outlier Detection Problems: Adversarially Trained Auto Encoders | Max Lübbering {Max Lübbering Dblpcejxbjcb}; Rajkumar Ramamurthy {Rajkumar Ramamurthy Dblpbjjxcbib}; Michael Gebauer {Michael Gebauer Dblpchgxgdfg}; Thiago Bell {Thiago Bell Dblpcejxbjbb}; Rafet Sifa {Rafet Sifa Dblpbccxhjhc}; Christian Bauckhage {Christian Bauckhage Dblpeexcfga}
+Generating Adversarial Texts for Recurrent Neural Networks | Chang Liu {Chang Liu Dblpfcxfhbgyfb}; Wang Lin {Wang Lin Dblpdgxfdhg}; Zhengfeng Yang {Zhengfeng Yang Dblpgixdiie}
+Enforcing Linearity in DNN Succours Robustness and Adversarial Image Generation | Anindya Sarkar {Anindya Sarkar Dblpihxcehh}; Raghu Sesha Iyengar {Raghu Sesha Iyengar Dblpcdhxjhhb}
+Computational Analysis of Robustness in Neural Network Classifiers | Iveta Becková {Iveta Becková Dblpchgxgdec}; Stefan Pócos {Stefan Pócos Dblpchgxgddh}; Igor Farkas {Igor Farkas Dblpafxgche}
+@session Bioinformatics and Biosignal Analysis |
+Convolutional Neural Networks with Reusable Full-Dimension-Long Layers for Feature Selection and Classification of Motor Imagery in EEG Signals | Mikhail Tokovarov {Mikhail Tokovarov Dblpcagxccfc}
+Compressing Genomic Sequences by Using Deep Learning | Wenwen Cui {Wenwen Cui Dblpchgxgdeg}; Zhaoyang Yu {Zhaoyang Yu Dblpahxgeejyd}; Zhuangzhuang Liu {Zhuangzhuang Liu Dblpcdhxbfia}; Gang Wang {Gang Wang Dblphbxecjcyb}; Xiaoguang Liu {Xiaoguang Liu Dblpcfxbccbyb}
+Learning Tn5 Sequence Bias from ATAC-seq on Naked Chromatin | Meshal Ansari {Meshal Ansari Dblpchgxgdei}; David S. Fischer {David S. Fischer Dblpchgxbfbe}; Fabian J. Theis {Fabian J. Theis Dblptxfabianjtheis}
+Tucker Tensor Decomposition of Multi-session EEG Data | Zuzana Rostáková {Zuzana Rostáková Dblpcabxcbgi}; Roman Rosipal {Roman Rosipal Dblpifxggca}; Saman Seifpour {Saman Seifpour Dblpcbixhadg}
+Reactive Hand Movements from Arm Kinematics and EMG Signals Based on Hierarchical Gaussian Process Dynamical Models | Nick Taubert {Nick Taubert Dblpaaxbacgg}; Jesse St. Amand {Jesse St. Amand Dblpchgxgdfe}; Prerana Kumar {Prerana Kumar Dblpchgxgdca}; Leonardo Gizzi {Leonardo Gizzi Dblpbffxgbge}; Martin A. Giese {Martin A. Giese Dblpgxmartinagiese}
+@session Cognitive Models |
+Investigating Efficient Learning and Compositionality in Generative LSTM Networks | Sarah Fabi {Sarah Fabi Dblpcgdxccag}; Sebastian Otte {Sebastian Otte Dblpjfxbabfb}; Jonas Gregor Wiese {Jonas Gregor Wiese Dblpcgdxbiee}; Martin V. Butz {Martin V. Butz Dblpbxmartinvbutz}
+Fostering Event Compression Using Gated Surprise | Dania Humaidan {Dania Humaidan Dblpcchxdadd}; Sebastian Otte {Sebastian Otte Dblpjfxbabfb}; Martin V. Butz {Martin V. Butz Dblpbxmartinvbutz}
+Physiologically-Inspired Neural Circuits for the Recognition of Dynamic Faces | Michael Stettler {Michael Stettler Dblpccaxiceg}; Nick Taubert {Nick Taubert Dblpaaxbacgg}; Tahereh Azizpour {Tahereh Azizpour Dblpchgxgcjd}; Ramona Siebert {Ramona Siebert Dblpchgxgdeb}; Silvia Spadacenta {Silvia Spadacenta Dblpchgxgcii}; Peter W. Dicke {Peter W. Dicke Dblpgdxfddi}; Peter Thier {Peter Thier Dblpbgxfhaj}; Martin A. Giese {Martin A. Giese Dblpgxmartinagiese}
+Hierarchical Modeling with Neurodynamical Agglomerative Analysis | Michael Marino {Michael Marino Dblpcabxhgff}; Georg Schröter {Georg Schröter Dblpchgxgddf}; Gunther Heidemann {Gunther Heidemann Dblpbexbdif}; Joachim Hertzberg {Joachim Hertzberg Dblpbcxfjhj}
+@session Convolutional Neural Networks and Kernel Methods |
+Deep and Wide Neural Networks Covariance Estimation | Argimiro Arratia {Argimiro Arratia Dblpdexbhbb}; Alejandra Cabaña {Alejandra Cabaña Dblpjexbafee}; José Rafael León {José Rafael León Dblpchgxgdbe}
+Monotone Deep Spectrum Kernels | Ivano Lauriola {Ivano Lauriola Dblpcahxehei}; Fabio Aiolli {Fabio Aiolli Dblpggxbfhe}
+Permutation Learning in Convolutional Neural Networks for Time-Series Analysis | Gavneet Singh Chadha {Gavneet Singh Chadha Dblpcbcxgdhc}; Jinwoo Kim {Jinwoo Kim Dblpifxbiaj}; Andreas Schwung {Andreas Schwung Dblpjexhifg}; Steven X. Ding {Steven X. Ding Dblpejxhci}
+@session Deep Learning Applications I |
+GTFNet: Ground Truth Fitting Network for Crowd Counting | Jinghan Tan {Jinghan Tan Dblpchgxgdde}; Jun Sang {Jun Sang Dblpecxgjaa}; Zhili Xiang {Zhili Xiang Dblpbhixbbfh}; Ying Shi {Ying Shi Dblpbcxecbj}; Xiaofeng Xia {Xiaofeng Xia Dblpidxhjhi}
+Evaluation of Deep Learning Methods for Bone Suppression from Dual Energy Chest Radiography | Ilyas Sirazitdinov {Ilyas Sirazitdinov Dblpccbxafid}; Konstantin Kubrak {Konstantin Kubrak Dblpcfjxghie}; Semen Kiselev {Semen Kiselev Dblpchgxgdcc}; Alexey Tolkachev {Alexey Tolkachev Dblpchgxgdfb}; Maksym Kholiavchenko {Maksym Kholiavchenko Dblpcbhxcdbe}; Bulat Ibragimov {Bulat Ibragimov Dblpbbjxjbfb}
+Multi-person Absolute 3D Human Pose Estimation with Weak Depth Supervision | Márton Véges {Márton Véges Dblpcchxddfd}; András Lorincz {András Lörincz Dblpibxccga}
+Solar Power Forecasting Based on Pattern Sequence Similarity and Meta-learning | Yang Lin {Yang Lin Dblpfjxfbgg}; Irena Koprinska {Irena Koprinska Dblpkxirenakoprinska}; Mashud Rana {Mashud Rana Dblpffxbbcbe}; Alicia Troncoso {Alicia Troncoso Dblpihxcea}
+Analysis and Prediction of Deforming 3D Shapes Using Oriented Bounding Boxes and LSTM Autoencoders | Sara Hahner {Sara Hahner Dblpchexcdca}; Rodrigo Iza-Teran {Rodrigo Iza-Teran Dblpbdaxficf}; Jochen Garcke {Jochen Garcke Dblpijxgbic}
+@session Deep Learning Applications II |
+Novel Sketch-Based 3D Model Retrieval via Cross-domain Feature Clustering and Matching | Kai Gao {Kai Gao Dblpbcxeaaa}; Jian Zhang {Jian Zhang Dblpahxdbeyha}; Chen Li {Chen Li Dblpbgexdcjeydf}; Changbo Wang {Changbo Wang Dblpihxhaef}; Gaoqi He {Gaoqi He Dblphdxejid}; Hong Qin {Hong Qin Dblphjxgchyb}
+Multi-objective Cuckoo Algorithm for Mobile Devices Network Architecture Search | Nan Zhang {Nan Zhang Dblpcixgcjh}; Jianzong Wang {Jianzong Wang Dblphaxidia}; Jian Yang {Jian Yang Dblpbibxcife}; Xiaoyang Qu {Xiaoyang Qu Dblpbgixcgcd}; Jing Xiao {Jing Xiao Dblpghxeaaiyg}
+DeepED: A Deep Learning Framework for Estimating Evolutionary Distances | Zhuangzhuang Liu {Zhuangzhuang Liu Dblpcdhxbfia}; Mingming Ren {Mingming Ren Dblpdaxchei}; Zhiheng Niu {Zhiheng Niu Dblpiaxdjjc}; Gang Wang {Gang Wang Dblphbxecjcyb}; Xiaoguang Liu {Xiaoguang Liu Dblpcfxbccbyb}
+Interpretable Machine Learning Structure for an Early Prediction of Lane Changes | Oliver Gallitz {Oliver Gallitz Dblpcfexgdcc}; Oliver De Candido {Oliver De Candido Dblpbhdxhafa}; Michael Botsch {Michael Botsch Dblpcixbbc}; Ron Melz {Ron Melz Dblpchgxgdah}; Wolfgang Utschick {Wolfgang Utschick Dblpdexfbbf}
+@session Explainable Methods |
+Convex Density Constraints for Computing Plausible Counterfactual Explanations | André Artelt {André Artelt Dblpcegxfahh}; Barbara Hammer {Barbara Hammer Dblphxbarbarahammer}
+Identifying Critical States by the Action-Based Variance of Expected Return | Izumi Karino {Izumi Karino Dblpcchxcbgb}; Yoshiyuki Ohmura {Yoshiyuki Ohmura Dblpbexfeag}; Yasuo Kuniyoshi {Yasuo Kuniyoshi Dblpecxeddh}
+Explaining Concept Drift by Mean of Direction | Fabian Hinder {Fabian Hinder Dblpcejxchcb}; Johannes Kummert {Johannes Kummert Dblpbiexhhgf}; Barbara Hammer {Barbara Hammer Dblphxbarbarahammer}
+@session Few-Shot Learning |
+Context Adaptive Metric Model for Meta-learning | Zhe Wang {Zhe Wang Dblphfxdbfi}; Fanzhang Li {Fanzhang Li Dblpibxbbdg}
+Ensemble-Based Deep Metric Learning for Few-Shot Learning | Meng Zhou {Meng Zhou Dblpcixbdhe}; Yaoyi Li {Yaoyi Li Dblpbhcxaiic}; Hongtao Lu {Hongtao Lu Dblpfgxceiayb}
+More Attentional Local Descriptors for Few-Shot Learning | Hui Li {Hui Li Dblpggxddihygj}; Liu Yang {Liu Yang Dblpchxddghyba}; Fei Gao {Fei Gao Dblpbgxhcc}
+Implementation of Siamese-Based Few-Shot Learning Algorithms for the Distinction of COPD and Asthma Subjects | Pouya Soltani Zarrin {Pouya Soltani Zarrin Dblpcadxfbcb}; Christian Wenger {Christian Wenger Dblpbcdxhhja}
+Few-Shot Learning for Medical Image Classification | Aihua Cai {Aihua Cai Dblpcbbxfigf}; Wenxin Hu {Wenxin Hu Dblpbgdxcifd}; Jun Zheng {Jun Zheng Dblpjdxdeij}
+@session Generative Adversarial Network |
+Adversarial Defense via Attention-Based Randomized Smoothing | Xiao Xu {Xiao Xu Dblpgexecbg}; Shiyu Feng {Shiyu Feng Dblpbdixecce}; Zheng Wang {Zheng Wang Dblpbibxcide}; Lizhe Xie {Lizhe Xie Dblpccjxbbag}; Yining Hu {Yining Hu Dblpbbhxaefd}
+Learning to Learn from Mistakes: Robust Optimization for Adversarial Noise | Alex Serban {Alex Serban Dblpccdxiagh}; Erik Poll {Erik Poll Dblppxerikpoll}; Joost Visser {Joost Visser Dblpeaxfcdf}
+Unsupervised Anomaly Detection with a GAN Augmented Autoencoder | Laya Rafiee {Laya Rafiee Dblpchgxgdce}; Thomas Fevens {Thomas Fevens Dblpfxthomasfevens}
+An Efficient Blurring-Reconstruction Model to Defend Against Adversarial Attacks | Wen Zhou {Wen Zhou Dblpihxgacg}; Liming Wang {Liming Wang Dblpfbxiyb}; Yaohao Zheng {Yaohao Zheng Dblpchgxgdej}
+EdgeAugment: Data Augmentation by Fusing and Filling Edge Maps | Bangfeng Xia {Bangfeng Xia Dblpchgxgdaa}; Yueling Zhang {Yueling Zhang Dblphgxbagbb}; Weiting Chen {Weiting Chen Dblpdaxbedgyb}; Xiangfeng Wang {Xiangfeng Wang Dblpiexegjfyb}; Jiangtao Wang {Jiangtao Wang Dblpijxbijbyj}
+Face Anti-spoofing with a Noise-Attention Network Using Color-Channel Difference Images | Yuanyuan Ren {Yuanyuan Ren Dblpfexbaaee}; Yongjian Hu {Yongjian Hu Dblpdjxhdh}; Beibei Liu {Beibei Liu Dblpgcxhafcyb}; Yixiang Xie {Yixiang Xie Dblpcghxfcfa}; Yufei Wang {Yufei Wang Dblpgbxffgi}
+@session Generative and Graph Models |
+Variational Autoencoder with Global- and Medium Timescale Auxiliaries for Emotion Recognition from Speech | Hussam Almotlak {Hussam Almotlak Dblpchgxgdbf}; Cornelius Weber {Cornelius Weber Dblpfhxgcji}; Leyuan Qu {Leyuan Qu Dblpbiaxcica}; Stefan Wermter {Stefan Wermter Dblpadxdjbe}
+Improved Classification Based on Deep Belief Networks | Jaehoon Koo {Jaehoon Koo Dblpdexeccc}; Diego Klabjan {Diego Klabjan Dblpbhxbaf}
+Temporal Anomaly Detection by Deep Generative Models with Applications to Biological Data | Takaya Ueda {Takaya Ueda Dblpeexgigd}; Yukako Tohsato {Yukako Tohsato Dblpdbxfggc}; Ikuko Nishikawa {Ikuko Nishikawa Dblpffxcgdb}
+Inferring, Predicting, and Denoising Causal Wave Dynamics | Matthias Karlbauer {Matthias Karlbauer Dblpcffxfiea}; Sebastian Otte {Sebastian Otte Dblpjfxbabfb}; Hendrik P. A. Lensch {Hendrik P. A. Lensch Dblpjjxgffc}; Thomas Scholten {Thomas Scholten Dblpcffxfhgc}; Volker Wulfmeyer {Volker Wulfmeyer Dblpbddxjgif}; Martin V. Butz {Martin V. Butz Dblpbxmartinvbutz}
+PART-GAN: Privacy-Preserving Time-Series Sharing | Shuo Wang {Shuo Wang Dblpgdxbfjbybc}; Carsten Rudolph {Carsten Rudolph Dblpefxbeed}; Surya Nepal {Surya Nepal Dblpccxdjdj}; Marthie Grobler {Marthie Grobler Dblpaaxbaedh}; Shangyu Chen {Shangyu Chen Dblpbijxjbeb}
+EvoNet: A Neural Network for Predicting the Evolution of Dynamic Graphs | Changmin Wu {Changmin Wu Dblpcfdxjehi}; Giannis Nikolentzos {Giannis Nikolentzos Dblpbgdxgchi}; Michalis Vazirgiannis {Michalis Vazirgiannis Dblpvxmvazirgiannis}
+@session Hybrid Neural-Symbolic Architectures |
+Facial Expression Recognition Method Based on a Part-Based Temporal Convolutional Network with a Graph-Structured Representation | Lei Zhong {Lei Zhong Dblpccxdedb}; Changmin Bai {Changmin Bai Dblpbhbxbbjf}; Jianfeng Li {Jianfeng Li Dblpbaxdieeyd}; Tong Chen {Tong Chen Dblpccxbfbcyi}; Shigang Li {Shigang Li Dblpcexgbhiyb}
+Generating Facial Expressions Associated with Text | Lisa Graziani {Lisa Graziani Dblpccixibij}; Stefano Melacci {Stefano Melacci Dblpjgxeefg}; Marco Gori {Marco Gori Dblpgxmarcogori}
+Bilinear Fusion of Commonsense Knowledge with Attention-Based NLI Models | Amit Gajbhiye {Amit Gajbhiye Dblpcccxbjia}; Thomas Winterbottom {Thomas Winterbottom Dblpchgxgdfh}; Noura Al Moubayed {Noura Al Moubayed Dblpchxifaj}; Steven Bradley {Steven Bradley Dblpadxbegi}
+Neural-Symbolic Relational Reasoning on Graph Models: Effective Link Inference and Computation from Knowledge Bases | Henrique Lemos {Henrique Lemos Dblpbgixcbee}; Pedro H. C. Avelar {Pedro H. C. Avelar Dblpcchxcfcf}; Marcelo O. R. Prates {Marcelo O. R. Prates Dblpbdhxdidf}; Artur S. d'Avila Garcez {Artur S. d'Avila Garcez Dblpcgxeica}; Luís C. Lamb {Luís C. Lamb Dblplxlclamb}
+Tell Me Why You Feel That Way: Processing Compositional Dependency for Tree-LSTM Aspect Sentiment Triplet Extraction (TASTE) | Alexander Sutherland {Alexander Sutherland Dblpcbhxcdjh}; Suna Bensch {Suna Bensch Dblpiexcgcc}; Thomas Hellström {Thomas Hellström Dblpffxddag}; Sven Magg {Sven Magg Dblpdhxbaij}; Stefan Wermter {Stefan Wermter Dblpadxdjbe}
+SOM-Based System for Sequence Chunking and Planning | Martin Takác {Martin Takác Dblpecxdhfjyc}; Alistair Knott {Alistair Knott Dblpfjxdjbf}; Mark Sagar {Mark Sagar Dblpeaxdbbb}
+@session Image Processing |
+Bilinear Models for Machine Learning | Tayssir Doghri {Tayssir Doghri Dblpcffxejdb}; Leszek Szczecinski {Leszek Szczecinski Dblpghxhacg}; Jacob Benesty {Jacob Benesty Dblpehxcehc}; Amar Mitiche {Amar Mitiche Dblpaaxfdjh}
+Enriched Feature Representation and Combination for Deep Saliency Detection | Lecheng Zhou {Lecheng Zhou Dblpcaixeice}; Xiaodong Gu {Xiaodong Gu Dblphbxeeghyb}
+Spectral Graph Reasoning Network for Hyperspectral Image Classification | Huiling Wang {Huiling Wang Dblpdgxbacah}
+Salient Object Detection with Edge Recalibration | Zhenshan Tan {Zhenshan Tan Dblpcfdxadai}; Yikai Hua {Yikai Hua Dblpccbxijcj}; Xiaodong Gu {Xiaodong Gu Dblphbxeeghyb}
+Multi-Scale Cross-Modal Spatial Attention Fusion for Multi-label Image Recognition | Junbing Li {Junbing Li Dblpgcxbahhe}; Changqing Zhang {Changqing Zhang Dblphixcggiyc}; Xueman Wang {Xueman Wang Dblpchgxgddj}; Ling Du {Ling Du Dblpicxfdjf}
+A New Efficient Finger-Vein Verification Based on Lightweight Neural Network Using Multiple Schemes | Haocong Zheng {Haocong Zheng Dblpchgxgcjj}; Yongjian Hu {Yongjian Hu Dblpdjxhdh}; Beibei Liu {Beibei Liu Dblpgcxhafcyb}; Guang Chen {Guang Chen Dblpajxeijb}; Alex C. Kot {Alex C. Kot Dblpkxalexchichungkot}
+@session Medical Image Processing |
+SU-Net: An Efficient Encoder-Decoder Model of Federated Learning for Brain Tumor Segmentation | Liping Yi {Liping Yi Dblpcejxhhch}; Jinsong Zhang {Jinsong Zhang Dblpfgxhci}; Rui Zhang {Rui Zhang Dblpgaxcfdg}; Jiaqi Shi {Jiaqi Shi Dblpbjhxhcde}; Gang Wang {Gang Wang Dblphbxecjcyb}; Xiaoguang Liu {Xiaoguang Liu Dblpcfxbccbyb}
+Synthesis of Registered Multimodal Medical Images with Lesions | Yili Qu {Yili Qu Dblpccbxeggi}; Wanqi Su {Wanqi Su Dblpchdxahdb}; Xuan Lv {Xuan Lv Dblpcixhhgb}; Chufu Deng {Chufu Deng Dblpchcxbagh}; Ying Wang {Ying Wang Dblpjexdbae}; Yutong Lu {Yutong Lu Dblpedxfgic}; Zhiguang Chen {Zhiguang Chen Dblphfxheejyb}; Nong Xiao {Nong Xiao Dblpecxcfcfyb}
+ACE-Net: Adaptive Context Extraction Network for Medical Image Segmentation | Tuo Leng {Tuo Leng Dblpbfaxgdfe}; Yu Wang {Yu Wang Dblpacxfiij}; Ying Li {Ying Li Dblpccxbiafyci}; Zhijie Wen {Zhijie Wen Dblpehxjgdi}
+Wavelet U-Net for Medical Image Segmentation | Ying Li {Ying Li Dblpccxbiafyci}; Yu Wang {Yu Wang Dblpacxfiij}; Tuo Leng {Tuo Leng Dblpbfaxgdfe}; Zhijie Wen {Zhijie Wen Dblpehxjgdi}
+@session Recurrent Neural Networks |
+Character-Based LSTM-CRF with Semantic Features for Chinese Event Element Recognition | Wei Liu {Wei Liu Dblpejxdcidych}; Yusen Wu {Yusen Wu Dblpfjxiigf}; Lei Jiang {Lei Jiang Dblpjgxbjje}; Jianfeng Fu {Jianfeng Fu Dblpjhxiaaf}; Weimin Li {Weimin Li Dblpcixfbddyb}
+Sequence Prediction Using Spectral RNNs | Moritz Wolter {Moritz Wolter Dblpcccxcgcj}; Jürgen Gall {Jürgen Gall Dblpbdxgjca}; Angela Yao {Angela Yao Dblpgexieie}
+Attention Based Mechanism for Load Time Series Forecasting: AN-LSTM | Jatin Bedi {Jatin Bedi Dblpcccxcace}
+DartsReNet: Exploring New RNN Cells in ReNet Architectures | Brian B. Moser {Brian B. Moser Dblpceixfgib}; Federico Raue {Federico Raue Dblpbgjxeiia}; Jörn Hees {Jörn Hees Dblpedxheab}; Andreas Dengel {Andreas Dengel Dblpdxandreasdengel}
+On Multi-modal Fusion for Freehand Gesture Recognition | Monika Schak {Monika Schak Dblpceixficf}; Alexander Gepperth {Alexander Gepperth Dblpafxbbbgg}
+Recurrent Neural Network Learning of Performance and Intrinsic Population Dynamics from Sparse Neural Data | Alessandro Salatiello {Alessandro Salatiello Dblpcgexfjec}; Martin A. Giese {Martin A. Giese Dblpgxmartinagiese}
+@session Model Compression I |
+Fine-Grained Channel Pruning for Deep Residual Neural Networks | Siang Chen {Siang Chen Dblpcgaxcgjb}; Kai Huang {Kai Huang Dblpigxeijyc}; Dongliang Xiong {Dongliang Xiong Dblpbjcxdhdh}; Bowen Li {Bowen Li Dblphfxbaehaybh}; Luc Claesen {Luc Claesen Dblpghxfaei}
+A Lightweight Fully Convolutional Neural Network of High Accuracy Surface Defect Detection | Yajie Li {Yajie Li Dblpejxfhjc}; Yiqiang Chen {Yiqiang Chen Dblpeixbajbyb}; Yang Gu {Yang Gu Dblpabxfifiyb}; Jianquan Ouyang {Jianquan Ouyang Dblpbdcxgdbdyb}; Jiwei Wang {Jiwei Wang Dblpdfxggfg}; Ni Zeng {Ni Zeng Dblpcixcjf}
+Detecting Uncertain BNN Outputs on FPGA Using Monte Carlo Dropout Sampling | Tomoyuki Myojin {Tomoyuki Myojin Dblpbcdxhhdd}; Shintaro Hashimoto {Shintaro Hashimoto Dblpcdfxhecf}; Naoki Ishihama {Naoki Ishihama Dblpiaxgeei}
+Neural Network Compression via Learnable Wavelet Transforms | Moritz Wolter {Moritz Wolter Dblpcccxcgcj}; Shaohui Lin {Shaohui Lin Dblpbidxajbh}; Angela Yao {Angela Yao Dblpgexieie}
+Fast and Robust Compression of Deep Convolutional Neural Networks | Jia Wen {Jia Wen Dblpiexbcb}; Liu Yang {Liu Yang Dblpchxddghyba}; Chenyang Shen {Chenyang Shen Dblpbddxcegd}
+@session Model Compression II |
+Pruning Artificial Neural Networks: A Way to Find Well-Generalizing, High-Entropy Sharp Minima | Enzo Tartaglione {Enzo Tartaglione Dblpbhaxabbf}; Andrea Bragagnolo {Andrea Bragagnolo Dblpcdbxedji}; Marco Grangetto {Marco Grangetto Dblphhxcafi}
+Log-Nets: Logarithmic Feature-Product Layers Yield More Compact Networks | Philipp Grüning {Philipp Grüning Dblpbgbxcfec}; Thomas Martinetz {Thomas Martinetz Dblpcexcddj}; Erhardt Barth {Erhardt Barth Dblpjaxefcj}
+Tuning Deep Neural Network's Hyperparameters Constrained to Deployability on Tiny Systems | Riccardo Perego {Riccardo Perego Dblpcdcxeghe}; Antonio Candelieri {Antonio Candelieri Dblpeaxgdif}; Francesco Archetti {Francesco Archetti Dblpbhxibe}; Danilo Pau {Danilo Pau Dblpjhxbeff}
+Obstacles to Depth Compression of Neural Networks | Will Burstein {Will Burstein Dblpchgxgdga}; John Wilmes {John Wilmes Dblpbdaxagca}
+@session Multi-task and Multi-label Learning |
+Multi-label Quadruplet Dictionary Learning | Jiayu Zheng {Jiayu Zheng Dblpcgaxcibj}; Wencheng Zhu {Wencheng Zhu Dblpbiexaief}; Pengfei Zhu {Pengfei Zhu Dblpeaxgbhcyb}
+Pareto Multi-task Deep Learning | Salvatore Danilo Riccio {Salvatore Danilo Riccio Dblpcfcxjjif}; Deyan Dyankov {Deyan Dyankov Dblpcfgxbceh}; Giorgio Jansen {Giorgio Jansen Dblpcdixjcff}; Giuseppe Di Fatta {Giuseppe Di Fatta Dblpegxgacf}; Giuseppe Nicosia {Giuseppe Nicosia Dblpcixgjci}
+Convex Graph Laplacian Multi-Task Learning SVM | Carlos Ruiz {Carlos Ruiz Dblpchxehcc}; Carlos M. Alaíz {Carlos M. Alaíz Dblphhxbadfb}; José R. Dorronsoro {José R. Dorronsoro Dblpgbxhjh}
+@session Neural Network Theory and Information Theoretic Learning |
+Prediction Stability as a Criterion in Active Learning | Junyu Liu {Junyu Liu Dblpjgxheabye}; Xiang Li {Xiang Li Dblpeaxbejb}; Jiqiang Zhou {Jiqiang Zhou Dblpcfbxigbe}; Jianxiong Shen {Jianxiong Shen Dblpccixjdai}
+Neural Spectrum Alignment: Empirical Study | Dmitry Kopitkov {Dmitry Kopitkov Dblpbjaxigbj}; Vadim Indelman {Vadim Indelman Dblpbgxjjgh}
+Nonlinear, Nonequilibrium Landscape Approach to Neural Network Dynamics | Roseli Suzi Wedemann {Roseli Suzi Wedemann Dblpfbxgdji}; Angel Ricardo Plastino {Angel Ricardo Plastino Dblpggxfgag}
+Hopfield Networks for Vector Quantization | Christian Bauckhage {Christian Bauckhage Dblpeexcfga}; Rajkumar Ramamurthy {Rajkumar Ramamurthy Dblpbjjxcbib}; Rafet Sifa {Rafet Sifa Dblpbccxhjhc}
+Prototype-Based Online Learning on Homogeneously Labeled Streaming Data | Christian Limberg {Christian Limberg Dblpccgxjiei}; Jan Philip Göpfert {Jan Philip Göpfert Dblpcbcxjcie}; Heiko Wersing {Heiko Wersing Dblpjdxbaee}; Helge J. Ritter {Helge J. Ritter Dblprxhritter}
+@session Normalization and Regularization Methods |
+Neural Network Training with Safe Regularization in the Null Space of Batch Activations | Matthias Kissel {Matthias Kissel Dblpcgexabjd}; Martin Gottwald {Martin Gottwald Dblpcbbxfgbf}; Klaus Diepold {Klaus Diepold Dblpchxfhbe}
+The Effect of Batch Normalization in the Symmetric Phase | Shiro Takagi {Shiro Takagi Dblpchgxgdha}; Yuki Yoshida {Yuki Yoshida Dblpigxbeic}; Masato Okada {Masato Okada Dblpbixgeii}
+Regularized Pooling | Takato Otsuzuki {Takato Otsuzuki Dblpcgexjgea}; Hideaki Hayashi {Hideaki Hayashi Dblpeaxbbdgf}; Yuchen Zheng {Yuchen Zheng Dblpbedxaihayb}; Seiichi Uchida {Seiichi Uchida Dblpahxcdib}
+@session Reinforcement Learning I |
+Deep Recurrent Deterministic Policy Gradient for Physical Control | Lei Zhang {Lei Zhang Dblpjhxihae}; Shuai Han {Shuai Han Dblpfjxjcecyf}; Zhiruo Zhang {Zhiruo Zhang Dblpcacxibgh}; Lefan Li {Lefan Li Dblpchgxgdgd}; Shuai Lü {Shuai Lü Dblpchxbaiciyb}
+Exploration via Progress-Driven Intrinsic Rewards | Nicolas Bougie {Nicolas Bougie Dblpcbbxhbgb}; Ryutaro Ichise {Ryutaro Ichise Dblpcexfdic}
+An Improved Reinforcement Learning Based Heuristic Dynamic Programming Algorithm for Model-Free Optimal Control | Jia Li {Jia Li Dblpcdxgjfa}; Zhaolin Yuan {Zhaolin Yuan Dblpccgxhghc}; Xiaojuan Ban {Xiaojuan Ban Dblpdexedbi}
+PBCS: Efficient Exploration and Exploitation Using a Synergy Between Reinforcement Learning and Motion Planning | Guillaume Matheron {Guillaume Matheron Dblpccfxeggc}; Nicolas Perrin {Nicolas Perrin Dblpdhxbefc}; Olivier Sigaud {Olivier Sigaud Dblpfaxffcc}
+Understanding Failures of Deterministic Actor-Critic with Continuous Action Spaces and Sparse Rewards | Guillaume Matheron {Guillaume Matheron Dblpccfxeggc}; Nicolas Perrin {Nicolas Perrin Dblpdhxbefc}; Olivier Sigaud {Olivier Sigaud Dblpfaxffcc}
+@session Reinforcement Learning II |
+GAN-Based Planning Model in Deep Reinforcement Learning | Song Chen {Song Chen Dblpaexecjb}; Junpeng Jiang {Junpeng Jiang Dblpcggxcigh}; Xiaofang Zhang {Xiaofang Zhang Dblpaixbaed}; Jin-Jin Wu {Jin-Jin Wu Dblpcdbxagae}; Gongzheng Lu {Gongzheng Lu Dblpbdixfjed}
+Guided Reinforcement Learning via Sequence Learning | Rajkumar Ramamurthy {Rajkumar Ramamurthy Dblpbjjxcbib}; Rafet Sifa {Rafet Sifa Dblpbccxhjhc}; Max Lübbering {Max Lübbering Dblpcejxbjcb}; Christian Bauckhage {Christian Bauckhage Dblpeexcfga}
+Neural Machine Translation Based on Improved Actor-Critic Method | Ziyue Guo {Ziyue Guo Dblpbijxbcjg}; Hongxu Hou {Hongxu Hou Dblpfexdfag}; Nier Wu {Nier Wu Dblpcefxigfd}; Shuo Sun {Shuo Sun Dblpaexeejdyd}
+Neural Machine Translation Based on Prioritized Experience Replay | Shuo Sun {Shuo Sun Dblpaexeejdyd}; Hongxu Hou {Hongxu Hou Dblpfexdfag}; Nier Wu {Nier Wu Dblpcefxigfd}; Ziyue Guo {Ziyue Guo Dblpbijxbcjg}
+Improving Multi-agent Reinforcement Learning with Imperfect Human Knowledge | Xiaoxu Han {Xiaoxu Han Dblpibxdjec}; Hongyao Tang {Hongyao Tang Dblpccaxechf}; Yuan Li {Yuan Li Dblpigxgbjg}; Guang Kou {Guang Kou Dblpceaxcfgg}; Leilei Liu {Leilei Liu Dblpegxdcgd}
+@session Reinforcement Learning III |
+Adaptive Skill Acquisition in Hierarchical Reinforcement Learning | Juraj Holas {Juraj Holas Dblpchgxgdgg}; Igor Farkas {Igor Farkas Dblpafxgche}
+Social Navigation with Human Empowerment Driven Deep Reinforcement Learning | Tessa van der Heiden {Tessa van der Heiden Dblpcfaxjajh}; Florian Mirus {Florian Mirus Dblpbcjxhfaj}; Herke van Hoof {Herke van Hoof Dblpbcdxghfj}
+Curious Hierarchical Actor-Critic Reinforcement Learning | Frank Röder {Frank Röder Dblpcgexfjfd}; Manfred Eppe {Manfred Eppe Dblpbcaxcjai}; Phuong D. H. Nguyen {Phuong D. H. Nguyen Dblpbjaxigca}; Stefan Wermter {Stefan Wermter Dblpadxdjbe}
+Policy Entropy for Out-of-Distribution Classification | Andreas Sedlmeier {Andreas Sedlmeier Dblpbdbxajch}; Robert Müller {Robert Müller Dblpiexcgdgyf}; Steffen Illium {Steffen Illium Dblpccjxihaf}; Claudia Linnhoff-Popien {Claudia Linnhoff-Popien Dblplxclaudialinnhoffpopien}
+@session Reservoir Computing |
+Analysis of Reservoir Structure Contributing to Robustness Against Structural Failure of Liquid State Machine | Yuta Okumura {Yuta Okumura Dblpchgxgdhc}; Naoki Wakamiya {Naoki Wakamiya Dblpdexccgj}
+Quantifying Robustness and Capacity of Reservoir Computers with Consistency Profiles | Thomas Lymburn {Thomas Lymburn Dblpceexhfgd}; Thomas Jüngling {Thomas Jüngling Dblpceexhecj}; Michael Small {Michael Small Dblpfcxcbhj}
+Two-Step FORCE Learning Algorithm for Fast Convergence in Reservoir Computing | Hiroto Tamura {Hiroto Tamura Dblpbdexcjib}; Gouhei Tanaka {Gouhei Tanaka Dblpeixeied}
+Morphological Computation of Skin Focusing on Fingerprint Structure | Akane Musha {Akane Musha Dblpchgxgdgh}; Manabu Daihara {Manabu Daihara Dblpchgxgdge}; Hiroki Shigemune {Hiroki Shigemune Dblpbfdxhige}; Hideyuki Sawada {Hideyuki Sawada Dblpchxgcjc}
+Time Series Clustering with Deep Reservoir Computing | Miguel A. Atencia Ruiz {Miguel A. Atencia Ruiz Dblphfxfjjb}; Claudio Gallicchio {Claudio Gallicchio Dblpebxjehd}; Gonzalo Joya {Gonzalo Joya Caparrós Dblpibxigc}; Alessio Micheli {Alessio Micheli Dblpdexehfj}
+ReservoirPy: An Efficient and User-Friendly Library to Design Echo State Networks | Nathan Trouvain {Nathan Trouvain Dblpchgxgdhd}; Luca Pedrelli {Luca Pedrelli Dblpbghxfbig}; Thanh Trung Dinh {Thanh Trung Dinh Dblpchgxgdhb}; Xavier Hinaut {Xavier Hinaut Dblpbbixiccc}
+@session Robotics and Neural Models of Perception and Action |
+Adaptive, Neural Robot Control - Path Planning on 3D Spiking Neural Networks | Lea Steffen {Lea Steffen Dblpccgxjggi}; Artur Liebert {Artur Liebert Dblpchgxgdhg}; Stefan Ulbrich {Stefan Ulbrich Dblpabxeiif}; Arne Roennau {Arne Roennau Dblpjcxihci}; Rüdiger Dillmann {Rüdiger Dillmann Dblpdxrudigerdillmann}
+CABIN: A Novel Cooperative Attention Based Location Prediction Network Using Internal-External Trajectory Dependencies | Tangwen Qian {Tangwen Qian Dblpchfxhhbj}; Fei Wang {Fei Wang Dblpfcxdbjeybe}; Yongjun Xu {Yongjun Xu Dblpffxgidfyb}; Yu Jiang {Yu Jiang Dblpcbxegdd}; Tao Sun {Tao Sun Dblphexdfjaybb}; Yong Yu {Yong Yu Dblpedxfgif}
+Neuro-Genetic Visuomotor Architecture for Robotic Grasping | Matthias Kerzel {Matthias Kerzel Dblphaxbbaed}; Josua Spisak {Josua Spisak Dblpchgxgdgi}; Erik Strahl {Erik Strahl Dblpbfixjbie}; Stefan Wermter {Stefan Wermter Dblpadxdjbe}
+From Geometries to Contact Graphs | Martin Meier {Martin Meier Dblpcexcja}; Robert Haschke {Robert Haschke Dblpaixedbi}; Helge J. Ritter {Helge J. Ritter Dblprxhritter}
+@session Sentiment Classification |
+Structural Position Network for Aspect-Based Sentiment Classification | Pu Song {Pu Song Dblpbdaxfjbc}; Wei Jiang {Wei Jiang Dblpcbxdidjyci}; Fuqing Zhu {Fuqing Zhu Dblpcaaxibaf}; Yan Zhou {Yan Zhou Dblpgaxfbfh}; Jizhong Han {Jizhong Han Dblphcxgidh}; Songlin Hu {Songlin Hu Dblpghxebaiyb}
+Cross-Domain Sentiment Classification Using Topic Attention and Dual-Task Adversarial Training | Kwun Ping Lai {Kwun Ping Lai Dblpbjexfcha}; Jackie Chun-Sing Ho {Jackie Chun-Sing Ho Dblpchdxfgeg}; Wai Lam {Wai Lam Dblpeixbhah}
+Data Augmentation for Sentiment Analysis in English - The Online Approach | Michal Jungiewicz {Michal Jungiewicz Dblpbfaxfhhi}; Aleksander Smywinski-Pohl {Aleksander Smywinski-Pohl Dblpbfhxhgjj}
+@session Spiking Neural Networks I |
+Dendritic Computation in a Point Neuron Model | Alexander Vandesompele {Alexander Vandesompele Dblpbjfxbdfg}; Francis Wyffels {Francis Wyffels Dblpggxbdgh}; Joni Dambre {Joni Dambre Dblpdxjonidambre}
+Benchmarking Deep Spiking Neural Networks on Neuromorphic Hardware | Christoph Ostrau {Christoph Ostrau Dblpcgcxdgjd}; Jonas Dominik Homburg {Jonas Dominik Homburg Dblpcecxbjde}; Christian Klarhorst {Christian Klarhorst Dblpbffxhddd}; Michael Thies {Michael Thies Dblpgexcaff}; Ulrich Rückert {Ulrich Rückert Dblpdgxdijdyb}
+Unsupervised Learning of Spatio-Temporal Receptive Fields from an Event-Based Vision Sensor | Thomas Barbier {Thomas Barbier Dblpchgxgdhh}; Céline Teulière {Céline Teulière Dblpgbxhhjc}; Jochen Triesch {Jochen Triesch Dblpcexcjbi}
+Spike-Train Level Unsupervised Learning Algorithm for Deep Spiking Belief Networks | Xianghong Lin {Xianghong Lin Dblpbbgxigcj}; Pangao Du {Pangao Du Dblpcgaxifac}
+@session Spiking Neural Networks II |
+Modelling Neuromodulated Information Flow and Energetic Consumption at Thalamic Relay Synapses | Mireille Conrad {Mireille Conrad Dblpchgxgdgf}; Renaud B. Jolivet {Renaud Jolivet Dblpaixdebc}
+Learning Precise Spike Timings with Eligibility Traces | Manuel Traub {Manuel Traub Dblpbijxbhed}; Martin V. Butz {Martin V. Butz Dblpbxmartinvbutz}; R. Harald Baayen {R. Harald Baayen Dblpgexdbj}; Sebastian Otte {Sebastian Otte Dblpjfxbabfb}
+Meta-STDP Rule Stabilizes Synaptic Weights Under in Vivo-like Ongoing Spontaneous Activity in a Computational Model of CA1 Pyramidal Cell | Matús Tomko {Matús Tomko Dblpchgxgdgj}; Peter Jedlicka {Peter Jedlicka Dblpbjxihfb}; Lubica Benusková {Lubica Benusková Dblpeexfiej}
+Adaptive Chemotaxis for Improved Contour Tracking Using Spiking Neural Networks | Shashwat Shukla {Shashwat Shukla Dblpijxbabjc}; Rohan Pathak {Rohan Pathak Dblpcfexffdc}; Vivek Saraswat {Vivek Saraswat Dblpcdexhjaj}; Udayan Ganguly {Udayan Ganguly Dblpbhjxcgjf}
+@session Text Understanding I |
+Mental Imagery-Driven Neural Network to Enhance Representation for Implicit Discourse Relation Recognition | Jian Wang {Jian Wang Dblpdjxeej}; Ruifang He {Ruifang He Dblpjgxjabi}; Fengyu Guo {Fengyu Guo Dblpbgaxehhe}; Yugui Han {Yugui Han Dblpccdxbgfi}
+Adaptive Convolution Kernel for Text Classification via Multi-channel Representations | Cheng Wang {Cheng Wang Dblpfexcagc}; Xiaoyan Fan {Xiaoyan Fan Dblpchgxgdgb}
+Text Generation in Discrete Space | Ting Hu {Ting Hu Dblphhxdddf}; Christoph Meinel {Christoph Meinel Dblpmxcmeinel}
+Short Text Processing for Analyzing User Portraits: A Dynamic Combination | Zhengping Ding {Zhengping Ding Dblpcdbxfabf}; Chen Yan {Chen Yan Dblpegxbbgc}; Chunli Liu {Chunli Liu Dblpadxfhihyb}; Jianrui Ji {Jianrui Ji Dblpchgxgdhi}; Yezheng Liu {Yezheng Liu Dblphixfjbb}
+A Hierarchical Fine-Tuning Approach Based on Joint Embedding of Words and Parent Categories for Hierarchical Multi-label Text Classification | Yinglong Ma {Yinglong Ma Dblpfixdfjbyb}; Jingpeng Zhao {Jingpeng Zhao Dblpcgcxdihi}; Beihong Jin {Beihong Jin Dblphfxbajj}
+@session Text Understanding II |
+Boosting Tricks for Word Mover's Distance | Konstantinos Skianis {Konstantinos Skianis Dblpbhbxcchj}; Fragkiskos D. Malliaros {Fragkiskos D. Malliaros Dblpccxjefi}; Nikolaos Tziortziotis {Nikolaos Tziortziotis Dblpdexjjcc}; Michalis Vazirgiannis {Michalis Vazirgiannis Dblpvxmvazirgiannis}
+Embedding Compression with Right Triangle Similarity Transformations | Haohao Song {Haohao Song Dblpfaxgiac}; Dongsheng Zou {Dongsheng Zou Dblpfjxhgje}; Lei Hu {Lei Hu Dblpajxgfab}; Jieying Yuan {Jieying Yuan Dblpchgxgdhf}
+Neural Networks for Detecting Irrelevant Questions During Visual Question Answering | Mengdi Li {Mengdi Li Dblpbidxfhbcyg}; Cornelius Weber {Cornelius Weber Dblpfhxgcji}; Stefan Wermter {Stefan Wermter Dblpadxdjbe}
+F-Measure Optimisation and Label Regularisation for Energy-Based Neural Dialogue State Tracking Models | Anh-Duong Trinh {Anh-Duong Trinh Dblpcffxehjh}; Robert J. Ross {Robert J. Ross Dblpdbxbjae}; John D. Kelleher {John D. Kelleher Dblpiexgcfe}
+@session Unsupervised Learning |
+Unsupervised Change Detection Using Joint Autoencoders for Age-Related Macular Degeneration Progression | Guillaume Dupont {Guillaume Dupont Dblpcagxcbja}; Ekaterina Kalinicheva {Ekaterina Kalinicheva Dblpcdexbeei}; Jérémie Sublime {Jérémie Sublime Dblpbedxcgcb}; Florence Rossant {Florence Rossant Dblpadxbdgf}; Michel Pâques {Michel Pâques Dblpiaxhjhj}
+A Fast Algorithm to Find Best Matching Units in Self-Organizing Maps | Yann Bernard {Yann Bernard Dblpbdbxdhij}; Nicolas Hueber {Nicolas Hueber Dblpchxighf}; Bernard Girau {Bernard Girau Dblpbgxcech}
+Tumor Characterization Using Unsupervised Learning of Mathematical Relations Within Breast Cancer Data | Cristian Axenie {Cristian Axenie Dblpbdexaffi}; Daria Kurz {Daria Kurz Dblpcffxiecb}
+Balanced SAM-kNN: Online Learning with Heterogeneous Drift and Imbalanced Data | Valerie Vaquet {Valerie Vaquet Dblpchgxgdgc}; Barbara Hammer {Barbara Hammer Dblphxbarbarahammer}
+A Rigorous Link Between Self-Organizing Maps and Gaussian Mixture Models | Alexander Gepperth {Alexander Gepperth Dblpafxbbbgg}; Benedikt Pfülb {Benedikt Pfülb Dblpccgxjidb}
+Collaborative Clustering Through Optimal Transport | Fatima Ezzahraa Ben Bouazza {Fatima Ezzahraa Ben Bouazza Dblpcgcxacjh}; Younès Bennani {Younès Bennani Dblphbxcegd}; Guénaël Cabanes {Guénaël Cabanes Dblphaxiah}; Abdelfettah Touzani {Abdelfettah Touzani Dblpcgcxadfg}

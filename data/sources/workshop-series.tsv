@@ -1,0 +1,26 @@
+# The workshops, one a line: id, short name, full name, what it is about.
+# id	short	name	about
+neuroinf	Neuroinformatics	Workshop on Neuroinformatics	computer tools and shared data that help to study the brain
+nestcom	NESTCOM	International Workshop on What It Means to Communicate	how brains, people and machines understand each other, with words and with gestures
+newtrends	New Trends in SOM & Optimization	Workshop on New Trends in Self-Organization and Optimization of Artificial Neural Networks	neural networks that find their own shape and settings instead of getting them from a person
+pac	Perception-Action Cycle	Workshop on Adaptive Mechanisms of the Perception-Action Cycle	how the brain, and a robot like it, sees something, acts, sees the result and corrects itself
+cis	Critical Infrastructure Systems	Workshop on Critical Infrastructure Systems (COST Action IntelliCIS)	how learning programs watch over water, power and communication networks and notice a fault early
+cva	CVA	Workshop on Consciousness Versus Attention	whether paying attention to a thing and being aware of it are the same
+iem3	IEM3	Workshop on Intelligent Environmental Monitoring, Modelling and Management Systems for Better Quality of Life	learning programs that measure and forecast the air, the pollen and the traffic around us
+soinn	SOINN	Workshop on Self-Organizing Incremental Neural Networks	a network that adds new cells by itself when it meets something new, so it goes on learning without forgetting
+megmind	MEG Mind Reading	ICANN/PASCAL2 Workshop and Challenge: MEG Mind Reading	a contest: tell from the magnetic field of the brain which kind of film a person is watching
+mtcontext	MT & Multimodal Contexts	META-NET Workshop on Context in Machine Translation (Machine Translation and Multimodal Contexts)	how a translating computer can use what stands around a sentence: the text before it, pictures, the situation
+consc	Conscious & Unconscious Functions	Workshop on Conscious and Unconscious Mental Functions	what the brain does knowingly and what it does without our noticing, and how to describe both with models
+mlinterp	ML & Interpretability	Workshop on Machine Learning and Interpretability	how to see why a neural network gave its answer
+interpml	Interpretable Methods	Workshop on Interpretable Methods for Machine and Deep Learning	learning methods whose decisions a person can follow
+rc	Reservoir Computing	International Workshop on Reservoir Computing	a network whose inner part stays fixed and only the last layer learns, like reading waves on a pond after a stone is thrown
+neurorobot	Neurorobotics	International Workshop on Neurorobotics	robots whose control is built after the brain
+asnn	ASNN	Workshop on Recent Advances in Spiking Neural Networks	networks whose cells send short pulses, as real nerve cells do
+esra	ESRA in DNN	Workshop on Errors, Stability, Robustness and Accuracy in Deep Neural Networks	when a deep network can be trusted, and how small a change can fool it
+aidd	AI in Drug Discovery	Workshop on AI in Drug Discovery	how a computer helps to find a molecule that can become a medicine
+daoxai	DAO-XAI	International Workshop on Data meets Applied Ontologies in Explainable AI	explaining the answers of learning programs with ontologies: dictionaries in which a computer finds how things are related
+xaihri	XAI in HRI	Workshop on Explainable AI in Human-Robot Interaction	robots that can explain to a person what they do and why
+effdl	Efficient Deep Learning	Workshop on Efficient Deep Learning: Methods and Applications	making large neural networks small and fast enough for a car, a phone or a factory
+ai50	AI for Industry 5.0	Workshop on Artificial Intelligence for Industry 5.0	factories where people and learning machines work side by side
+deepfake	Deepfake Detection	Workshop on Deep Learning and Mathematical Methods for Deepfake Detection	how to tell a picture made by a computer from a real photo, and which program made it
+tlcs	TLCS	Workshop on Theory and Learning for Complex Systems	learning about systems of many parts that act on each other, such as weather, markets or molecules

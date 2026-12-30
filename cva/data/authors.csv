@@ -1,0 +1,17 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:john-g-taylor-dblpgcxciah,John G. Taylor,,1,0,0,0,0,1,0,2010,2010,2010,0,3,high,one spelling of the name
+name:stephen-grossberg-dblpcjxedf,Stephen Grossberg,,1,0,0,0,0,1,0,2010,2010,2010,0,4,high,one spelling of the name
+name:alexander-pastukhov-dblpchxieig,Alexander Pastukhov,,1,0,0,0,0,0,0,2010,2010,2010,2,0,high,one spelling of the name
+name:howard-bowman-dblpfexejjb,Howard Bowman,,1,0,0,0,0,0,0,2010,2010,2010,2,1,high,one spelling of the name
+name:jochen-braun-dblpgexefii,Jochen Braun,,1,0,0,0,0,0,0,2010,2010,2010,2,0,high,one spelling of the name
+name:li-su-dblpafxdgfyc,Li Su,,1,0,0,0,0,0,0,2010,2010,2010,2,1,high,one spelling of the name
+name:luis-alfredo-v-de-carvalho-dblpcxlavdecarvalho,Luís Alfredo V. de Carvalho,,1,0,0,0,0,0,0,2010,2010,2010,2,2,high,one spelling of the name
+name:philip-j-barnard-dblpibxcafi,Philip J. Barnard,,1,0,0,0,0,0,0,2010,2010,2010,2,1,high,one spelling of the name
+name:raul-donangelo-dblpcgxgcgd,Raul Donangelo,,1,0,0,0,0,0,0,2010,2010,2010,2,2,high,one spelling of the name
+name:roseli-suzi-wedemann-dblpfbxgdji,Roseli Suzi Wedemann,,1,0,0,0,0,0,0,2010,2010,2010,2,2,high,one spelling of the name
+name:victoria-vonau-dblpaixieif,Victoria Vonau,,1,0,0,0,0,0,0,2010,2010,2010,2,0,high,one spelling of the name
+name:alessandro-e-p-villa-dblpdaxfgjh,Alessandro E. P. Villa,,0,0,0,0,0,1,0,2010,2010,2010,0,-1,medium,"speaker or session chair only, known by name"
+name:amir-hussain-dblpadxghhc,Amir Hussain,,0,0,0,0,0,1,0,2010,2010,2010,0,-1,medium,"speaker or session chair only, known by name"
+name:nikola-k-kasabov-dblpkxnikolakkasabov,Nikola K. Kasabov,,0,0,0,0,0,1,0,2010,2010,2010,0,-1,medium,"speaker or session chair only, known by name"
+name:stefanos-d-kollias-dblpkxstefanosdkollias,Stefanos D. Kollias,,0,0,0,0,0,1,0,2010,2010,2010,0,-1,medium,"speaker or session chair only, known by name"
+name:wlodzislaw-duch-dblpdxwlodzislawduch,Wlodzislaw Duch,,0,0,0,0,0,1,0,2010,2010,2010,0,-1,medium,"speaker or session chair only, known by name"

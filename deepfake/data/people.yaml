@@ -1,0 +1,35 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:andrea-montibeller-dblpdcfxfbgb, dblp: "325/5161"}
+  - {id: name:barbara-toniella-corradini-dblpcjgxcdec, dblp: "296/2342"}
+  - {id: name:benedetta-tondi-dblpbcexidic, dblp: "124/8382"}
+  - {id: name:caterina-gallegati-dblpecaxcjfb, dblp: "420/2951"}
+  - {id: name:daniele-ugo-leonzio-dblpdfcxfadb, dblp: "352/5031"}
+  - {id: name:davide-redaelli-dblpeeixgjab, dblp: "448/6901"}
+  - {id: name:duccio-meconcelli-dblpdehxgbed, dblp: "347/6143"}
+  - {id: name:franco-scarselli-dblphbxcbff, dblp: "71/2155"}
+  - {id: name:lev-kokovkin-dblpeeixafbi, dblp: "448/0518"}
+  - {id: name:mauro-barni-dblpagxeffi, dblp: "06/4558"}
+  - {id: name:mohamed-aziz-cherif-dblpebjxfeaj, dblp: "419/5409"}
+  - {id: name:monica-bianchini-dblpfixejhe, dblp: "58/4974"}
+  - {id: name:nasrin-malekzadeh-goradel-dblpedixggii, dblp: "438/6688"}
+  - {id: name:niccolo-pancino-dblpcgdxaajc, dblp: "263/0092"}
+  - {id: name:paolo-andreini-dblpbghxaihh, dblp: "167/0877"}
+  - {id: name:paolo-bestagini-dblpfdxbbada, dblp: "53/11030"}
+  - {id: name:pietro-bongini-dblpceixdjbb, dblp: "248/3911"}
+  - {id: name:sara-bacconi-dblpdjexihdi, dblp: "394/8738"}
+  - {id: name:sara-mandelli-dblpcbexjcce, dblp: "214/9224"}
+  - {id: name:simone-bonechi-dblpbghxbbbe, dblp: "167/1114"}
+  - {id: name:tsuyoshi-tanaka-dblpfhxdig, dblp: "57/386"}
+  - {id: name:vivek-kumar-sharma-dblpbecxbecg, dblp: "142/1426"}
+  - {id: name:yaser-gholizade-atani-dblpbihxhhie, dblp: "187/7784"}

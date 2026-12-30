@@ -1,0 +1,184 @@
+# year	kind	title	people. From the programmes and calls for participation (listed in tools/import_dblp.py) and the prefaces of the books (read 2026-12-30).
+1995	keynote	Plenary talk by Jerome H. Friedman	Jerome H. Friedman#92/5390
+1995	keynote	Plenary talk by Mitsuo Kawato	Mitsuo Kawato#15/3100
+1995	keynote	Plenary talk by Teuvo Kohonen	Teuvo Kohonen#k/TeuvoKohonen
+1995	keynote	Plenary talk by Lennart Ljung	Lennart Ljung#77/2831
+1995	keynote	Plenary talk by Wolf Singer	Wolf Singer#43/4708
+1995	invited	Invited talk by Christopher M. Bishop	Christopher M. Bishop#b/ChristopherMBishop
+1995	invited	Invited talk by Hervé Bourlard	Hervé Bourlard#12/6705
+1995	invited	Invited talk by Bruce Denby	Bruce Denby#28/6117
+1995	invited	Invited talk by Isabelle Guyon	Isabelle Guyon#31/6176
+1995	invited	Invited talk by Geoffrey E. Hinton	Geoffrey E. Hinton#10/3248
+1995	invited	Invited talk by Andreas König	Andreas König#
+1995	invited	Invited talk by Yann LeCun	Yann LeCun#l/YannLeCun
+1995	invited	Invited talk by David J. C. MacKay	David J. C. MacKay#96/3790
+1995	invited	Invited talk by Christoph von der Malsburg	Christoph von der Malsburg#v/vdMalsburg
+1995	invited	Invited talk by Erkki Oja	Erkki Oja#81/2178
+1995	invited	Invited talk by Carsten Peterson	Carsten Peterson#61/6492
+1995	invited	Invited talk by Tomaso A. Poggio	Tomaso A. Poggio#12/5544
+1995	invited	Invited talk by Sarunas Raudys	Sarunas Raudys#r/SRaudys
+1995	invited	Invited talk by John G. Taylor	John G. Taylor#62/2807
+1995	invited	Invited talk by Carme Torras	Carme Torras#t/CarmeTorras
+1995	invited	Invited talk by Vladimir Vapnik	Vladimir Vapnik#31/6484
+1995	tutorial	Tutorial by Christopher M. Bishop	Christopher M. Bishop#b/ChristopherMBishop
+1995	tutorial	Tutorial by Léon Bottou	Léon Bottou#30/1046
+1995	tutorial	Tutorial by Jerome H. Friedman	Jerome H. Friedman#92/5390
+1995	tutorial	Tutorial by Andrew Gee	Andrew Gee#71/932
+1995	tutorial	Tutorial by John Hertz	John Hertz#14/5256
+1995	tutorial	Tutorial by Lawrence D. Jackel	Lawrence D. Jackel#07/444
+1995	tutorial	Tutorial by Lennart Ljung	Lennart Ljung#77/2831
+1995	tutorial	Tutorial by Erkki Oja	Erkki Oja#81/2178
+1995	tutorial	Tutorial by Léon Personnaz	Léon Personnaz#59/4271
+1995	tutorial	Tutorial by Tomaso A. Poggio	Tomaso A. Poggio#12/5544
+1995	tutorial	Tutorial by Isabelle Rivals	Isabelle Rivals#55/1690
+1995	tutorial	Tutorial by Vladimir Vapnik	Vladimir Vapnik#31/6484
+1997	keynote	Speech Recognition	Hervé Bourlard#12/6705
+1997	keynote	Visual Perception	Stephen Grossberg#29/435
+1997	keynote	Fast Synaptic Changes	Henry Markram#51/644
+1997	keynote	Independent Component Analysis	Erkki Oja#81/2178
+1997	keynote	Self-Organizing Maps for Robotics	Helge J. Ritter#r/HRitter
+1997	keynote	Cellular Neural Networks	Tamás Roska#92/2532
+1997	keynote	Markov Decision Processes	Richard S. Sutton#48/6070
+1997	keynote	Support Vector Machines	Vladimir Vapnik#31/6484
+1997	keynote	Bioinspired Circuits	Eric A. Vittoz#89/3298
+1997	tutorial	Finance Applications	Yaser S. Abu-Mostafa#69/3008;Apostolos-Paul Nicholas Refenes#55/5619
+1997	tutorial	VLSI Implementations of Vision Systems	Xavier Arreguit#126/3289
+1997	tutorial	Cortical Oscillations	J. Leo van Hemmen#01/2050;Andreas K. Kreiter#98/571
+1997	tutorial	Statistical Theories of Learning	Manfred Opper#04/4273
+1998	invited	Learning To Be Social	Rodney A. Brooks#b/RodneyABrooks
+1998	invited	Gaussian Processes - a Replacement for Supervised Neural Networks?	David J. C. MacKay#96/3790
+1998	invited	Invited talk by David Hansel	David Hansel#23/205
+1998	invited	Invited talk by Barak A. Pearlmutter	Barak A. Pearlmutter#36/3031
+1998	invited	Invited talk by David E. Rumelhart	David E. Rumelhart#63/2480
+1998	tutorial	Spiking Neurons	Wulfram Gerstner#g/WGerstner
+1998	tutorial	Realistic Modeling of Neurons and Networks Using GENESIS	Erik De Schutter#30/2795
+1998	tutorial	The Self-Organizing Map	Teuvo Kohonen#k/TeuvoKohonen
+1998	tutorial	Combining Artificial Neural Networks	Amanda J. C. Sharkey#80/1384
+1998	tutorial	The Working Brain: Brain Imaging and its Implications	John G. Taylor#62/2807
+1998	tutorial	Analogic Cellular Computing Based on Cellular Neural Networks	Tamás Roska#92/2532
+1998	tutorial	Evolutionary Robotics	Stefano Nolfi#33/3695;Dario Floreano#29/4544
+1999	panel	Future and Prospects of Neural Networks	Mark D. Plumbley [moderator]#84/1168;Georg Dorffner#81/6229;Geoffrey E. Hinton#10/3248;Erkki Oja#81/2178;Nicol N. Schraudolph#50/1938;John G. Taylor#62/2807;David J. Willshaw#48/2025
+2001	invited	Invited talk by Eric B. Baum	Eric B. Baum#85/6640
+2001	invited	Invited talk by Vladimir Cherkassky	Vladimir Cherkassky#60/449
+2001	invited	Invited talk by Wolfgang Maass	Wolfgang Maass#m/WolfgangMaass
+2001	invited	Invited talk by Kim Plunkett	Kim Plunkett#43/6750
+2001	invited	Invited talk by Stephen J. Roberts	Stephen J. Roberts#64/1485
+2001	tutorial	Bioinformatics Using a Machine Learning Approach	Pierre Baldi#54/1564
+2001	tutorial	Predictive Learning and Modeling of Financial Markets	Vladimir Cherkassky#60/449
+2001	tutorial	Extracting Knowledge from Data with Computational Intelligence Methods	Wlodzislaw Duch#d/WlodzislawDuch
+2001	tutorial	Support Vector Machines	Alexander J. Smola#s/AlexanderJSmola
+2001	tutorial	Sequential Learning of Nonlinear Models	Mahesan Niranjan#15/6640
+2001	tutorial	Identifying and Forecasting Dynamical Systems	Hans-Georg Zimmermann#03/4605
+2001	tutorial	Neuroscience for Engineers and Computer Scientists	Péter Érdi#04/1676
+2001	tutorial	Independent Component Analysis	Aapo Hyvärinen#56/3623
+2005	keynote	Plenary talk by Christopher M. Bishop	Christopher M. Bishop#b/ChristopherMBishop
+2005	keynote	Plenary talk by Hojjat Adeli	Hojjat Adeli#68/4272
+2005	keynote	Plenary talk by John G. Taylor	John G. Taylor#62/2807
+2005	keynote	Plenary talk by John Shawe-Taylor	John Shawe-Taylor#59/41
+2005	keynote	Plenary talk by Jürgen Schmidhuber	Jürgen Schmidhuber#s/JurgenSchmidhuber
+2005	keynote	Plenary talk by Misha Tsodyks	Misha Tsodyks#t/MishaTsodyks
+2005	keynote	Plenary talk by Rolf Kötter	Rolf Kötter#27/4320
+2005	keynote	Plenary talk by Stephen H. Koslow	Stephen H. Koslow#43/4574
+2005	tutorial	An Introduction to Bayesian Methods	Christopher M. Bishop#b/ChristopherMBishop
+2005	tutorial	Spiking Neural Networks	Hans-Heinrich Bothe#07/6784
+2005	tutorial	Evolving Connectionist Systems: Biological Principles, Models and Applications	Nikola K. Kasabov#k/NikolaKKasabov
+2005	tutorial	Networks of Evolutionary Processors: A Survey	Carlos Martín-Vide#45/476
+2005	tutorial	Recurrent Neural Networks: State of the Art	Jürgen Schmidhuber#s/JurgenSchmidhuber
+2005	tutorial	Through Attention to Creating Conscious Machines	John G. Taylor#62/2807
+2010	keynote	Spatiotemporal Firing Patterns and Dynamical Systems in Neural Networks	Alessandro E. P. Villa#30/5697
+2010	keynote	The Predictive Brain: Autonomous Search, Learning, Recognition, and Navigation in a Changing World	Stephen Grossberg#29/435
+2010	keynote	Adaptive Learning in a World of Projections	Sergios Theodoridis#06/3006
+2010	keynote	Evolving Integrative Spiking Neural Networks: A Computational Intelligence Approach	Nikola K. Kasabov#k/NikolaKKasabov
+2010	tutorial	Attention versus Consciousness: Independent or Conjoined?	John G. Taylor#62/2807
+2010	tutorial	User Modelling and Machine Learning for Affective and Assistive Computing	Kostas Karpouzis#44/3291
+2011	keynote	Plenary talk by Thomas L. Griffiths	Thomas L. Griffiths#34/4472
+2011	keynote	Plenary talk by Riitta Hari	Riitta Hari#13/5082
+2011	keynote	Plenary talk by Geoffrey E. Hinton	Geoffrey E. Hinton#10/3248
+2011	keynote	Plenary talk by Aapo Hyvärinen	Aapo Hyvärinen#56/3623
+2011	keynote	Plenary talk by John Shawe-Taylor	John Shawe-Taylor#59/41
+2011	keynote	Plenary talk by Joshua B. Tenenbaum	Joshua B. Tenenbaum#t/JoshuaBTenenbaum
+2011	keynote	Contextually Self-Organized Maps of Chinese Words	Teuvo Kohonen#k/TeuvoKohonen
+2012	keynote	Keynote by Hava T. Siegelmann	Hava T. Siegelmann#s/HavaTSiegelmann
+2012	keynote	Keynote by Moshe Abeles	Moshe Abeles#83/6713
+2012	keynote	Keynote by Pierre J. Magistretti	Pierre J. Magistretti#41/6928
+2012	keynote	Keynote by Ichiro Tsuda	Ichiro Tsuda#54/2652
+2012	keynote	Keynote by Ernst Fehr	Ernst Fehr#16/11275
+2012	keynote	John G. Taylor Memorial Lecture	Bruno Apolloni#31/3451
+2013	keynote	The Human Brain Project	Karlheinz Meier#81/5772
+2013	keynote	Plenary talk by Stephen Grossberg	Stephen Grossberg#29/435
+2013	keynote	Plenary talk by Nikola K. Kasabov	Nikola K. Kasabov#k/NikolaKKasabov
+2013	keynote	Plenary talk by Erkki Oja	Erkki Oja#81/2178
+2013	keynote	Plenary talk by Alessandro E. P. Villa	Alessandro E. P. Villa#30/5697
+2013	keynote	Plenary talk by Günther Palm	Günther Palm#p/GuntherPalm
+2013	tutorial	Tutorial by Bruno Apolloni	Bruno Apolloni#31/3451
+2013	tutorial	Tutorial by Alexander Gegov	Alexander Gegov#66/1601
+2014	keynote	Keynote by Christopher M. Bishop	Christopher M. Bishop#b/ChristopherMBishop
+2014	keynote	Keynote by Jun Tani	Jun Tani#59/5598
+2014	keynote	Keynote by Paul F. M. J. Verschure	Paul F. M. J. Verschure#05/3968
+2014	keynote	Keynote by Yann LeCun	Yann LeCun#l/YannLeCun
+2014	keynote	Keynote by Barbara Hammer	Barbara Hammer#h/BarbaraHammer
+2014	keynote	Keynote by Kevin N. Gurney	Kevin N. Gurney#63/3120
+2016	keynote	Unsupervised Learning for Matrix Decompositions (John G. Taylor Memorial Lecture)	Erkki Oja#81/2178
+2016	keynote	Modelling Brain Waves	Stephen Coombes#65/2356
+2016	keynote	Neurodynamics, Neuroimaging and Brains	Wlodzislaw Duch#d/WlodzislawDuch
+2016	keynote	The Prefrontal Cortex Is a Predictive and Preadaptive Organ	Joaquín M. Fuster#70/8255
+2016	keynote	Adaptive Behavior and Human Reasoning	Etienne Koechlin#31/7848
+2016	keynote	Limitations of Shallow Neural Networks	Vera Kurková#79/2621
+2016	keynote	What Are the Units of Neural Representations?	Günther Palm#p/GuntherPalm
+2016	keynote	Metastability in Neural Dynamics	Murray Shanahan#11/5268
+2017	keynote	The Principle of Least Cognitive Action for Learning and Inference (John G. Taylor Memorial Lecture)	Marco Gori#g/MarcoGori
+2017	keynote	Emotional and Social Signals: A New Challenge for ANN?	Elisabeth André#a/EAndre
+2017	keynote	Coding by Precise Action-Potential Timing	Moshe Abeles#83/6713
+2017	keynote	Adversarial Machine Learning: An Adversarial Risk Analysis Approach	David Ríos Insua#39/2011
+2017	keynote	Beyond “Frequency-Current” Curves: Probing the Dynamical Response Properties of Neocortical Neurons	Michele Giugliano#76/2595
+2017	tutorial	Capabilities of Shallow and Deep Networks	Vera Kurková#79/2621
+2018	keynote	Cognitive Phase Transitions in the Cerebral Cortex (John G. Taylor Memorial Lecture)	Robert Kozma#38/5037-1
+2018	keynote	From Machine Learning to Machine Diagnostics	Marios M. Polycarpou#56/3707
+2018	keynote	Multimodal Deep Learning in Biomedical Image Analysis	Sotirios A. Tsaftaris#14/613
+2018	keynote	On the Deep Learning Revolution in Computer Vision	Nathan S. Netanyahu#50/344
+2019	keynote	Recurrent Patterns of Brain Activity Associated with Cognitive Tasks and Attractor Dynamics (John G. Taylor Memorial Lecture)	Alessandro E. P. Villa#30/5697
+2019	keynote	Unsupervised Learning: Passive and Active	Jürgen Schmidhuber#s/JurgenSchmidhuber
+2019	keynote	Machine Learning and AI for the Sciences - Towards Understanding	Klaus-Robert Müller#m/KRMuller
+2019	keynote	Large-Scale Lineage and Latent-Space Learning in Single-Cell Genomic	Fabian J. Theis#t/FabianJTheis
+2019	keynote	The Gentle Robot	Sami Haddadin#01/3198
+2021	keynote	Keynote by Peter Tiño	Peter Tiño#t/PeterTino
+2021	keynote	Keynote by Alessandro Sperduti	Alessandro Sperduti#s/ASperduti
+2021	keynote	Keynote by Jochen J. Steil	Jochen J. Steil#70/1032
+2021	keynote	Keynote by Marc-Oliver Gewaltig	Marc-Oliver Gewaltig#67/3510
+2022	keynote	Some Implications of High-Dimensional Geometry for Neurocomputing	Vera Kurková#79/2621
+2022	keynote	Using Robots to Understand Human Cognition	Agnieszka Wykowska#57/8255
+2022	keynote	Our Part in the Intelligent Machine Vision Revolution	Lyndon N. Smith#28/2967
+2022	keynote	Emergent Behaviours in Multi-Agent Systems with Evolutionary Game Theory	The Anh Han#78/684
+2023	keynote	Developmental Robotics for Language Learning, Trust and Theory of Mind	Angelo Cangelosi#79/4440
+2023	keynote	Challenges of Incremental Learning	Barbara Hammer#h/BarbaraHammer
+2023	keynote	Reliable AI: From Mathematical Foundations to Quantum Computing	Gitta Kutyniok#13/2736
+2023	keynote	Intelligent Pervasive Applications for Holistic Health Management	Ilias Maglogiannis#64/836
+2024	keynote	Past, Present, Future, and Far Future of Machine Learning	Jürgen Schmidhuber#s/JurgenSchmidhuber
+2024	keynote	Biosignal-Adaptive Cognitive Systems	Tanja Schultz#s/TanjaSchultz
+2024	keynote	Dendritic Computations and Deep Learning in the Brain	Walter Senn#68/304
+2024	keynote	A Model of Neocortical Micro- and Mesocircuitry and its Applications	Michael W. Reimann#180/0313
+2024	invited	The Challenge of Building Stable, Accurate and Robust Data-Driven AI	Ivan Yu. Tyukin#87/1262
+2024	tutorial	FEDn - A Scalable Federated Machine Learning Framework for Cross-Device and Cross-Silo Environments	Salman Toor#13/8188;Andreas Hellander#19/1432
+2024	tutorial	A Hands-on Introduction to Time Series Feature Extraction with the TSFEL Library	Duarte Folgado#221/2430;Hui Liu#
+2025	keynote	Causal Representations, World Models and Digital Twins	Bernhard Schölkopf#97/119
+2025	keynote	Virtual Brain Twins for Health and Disease	Viktor K. Jirsa#36/5573
+2025	keynote	Neuroscience and AI for a Flourishing Life	Christiane Woopen#315/4770
+2025	keynote	AI and Generative Models	Emmanuel Bengio#137/8040
+2025	keynote	On Memorization and Unlearning	Gintare Karolina Dziugaite#163/1774
+2025	keynote	A Journey through Efficient Deep Learning on Graphs	Alessio Micheli#34/4759
+2025	invited	Teacher Propagation Through Space, Time and the Brain	Mihai A. Petrovici#85/9749
+2025	invited	Engineering Brain Activity Patterns for Therapeutics	Mehmet Fatih Yanik#217/1612
+2025	invited	Building Mechanistic Models of Neural Computations with Simulation-Based Machine Learning	Michael Deistler#243/5747
+2025	invited	Scalable Strategies for AI Oversight of AI - Progress, Pitfalls and Path Forward	Ameya Prabhu#181/4512
+2025	invited	Embodied Reasoning in the Physical World	Ignas Budvytis#08/8939
+2025	panel	Where Does AI Lead to? Opportunities and Risks	Mihai A. Petrovici [moderator]#85/9749;Bernhard Schölkopf#97/119;Christiane Woopen#315/4770;Viktor K. Jirsa#36/5573;Gintare Karolina Dziugaite#163/1774;Yoshua Bengio#56/953
+2025	tutorial	The Virtual Brain	Spase Petkoski#224/6423;Marmaduke Woodman#
+2025	tutorial	Dynamic Field Theory	Gregor Schöner#s/GregorSchoner
+2025	tutorial	GFlowNets	Emmanuel Bengio#137/8040
+2025	tutorial	Simulation-Based Bayesian Inference	Michael Deistler#243/5747
+2026	keynote	The Theory of Synaptic Neural Balance	Pierre Baldi#54/1564
+2026	keynote	Topology Shapes Dynamics of Higher-Order Networks	Ginestra Bianconi#61/6096
+2026	keynote	Functional States Corresponding to Different Types of Associative and Social Learning Tasks	José María Delgado García#17/6388
+2026	keynote	Learning Linear Evolution Operators: Theory and Applications	Massimiliano Pontil#67/557
+2026	keynote	Toward Digital Brain Twins of Neurodegenerative Disorders	Ausra Saudargiene#41/3561
+2026	keynote	Generative System Dynamics in Recurrent Neural Networks	Marco Gori#g/MarcoGori

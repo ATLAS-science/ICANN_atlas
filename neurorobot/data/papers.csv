@@ -1,0 +1,33 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,A System-Level Brain Model for Enactive Haptic Perception in a Humanoid Robot,Kristín Ósk Ingvarsdóttir; Birger Johansson; Trond A. Tjøstheim; Christian Balkenius,,,neurorobot2023.txt
+1,2023,paper,Clarifying the Half Full or Half Empty Question: Multimodal Container Classification,Josua Spisak; Matthias Kerzel; Stefan Wermter,,,neurorobot2023.txt
+1,2023,paper,CycleIK: Neuro-inspired Inverse Kinematics,Jan-Gerrit Habekost; Erik Strahl; Philipp Allgeuer; Matthias Kerzel; Stefan Wermter,,,neurorobot2023.txt
+1,2023,paper,Robot at the Mirror: Learning to Imitate via Associating Self-supervised Models,Andrej Lúcny; Kristína Malinovská; Igor Farkas,,,neurorobot2023.txt
+1,2023,paper,Safe Reinforcement Learning in a Simulated Robotic Arm,Luka Kovac; Igor Farkas,,,neurorobot2023.txt
+1,2023,session,Organizers,,,,neurorobot2023.txt
+1,2023,talk,Organizing committee,Matthias Kerzel (organizer); Stefan Wermter (organizer); Igor Farkas (organizer); Angelo Cangelosi (organizer),Organizers,,neurorobot2023.txt
+2,2024,paper,Action Recognition System Integrating Motion and Object Detection,Anastasia Ostapenko; Michal Vavrecka,,,neurorobot2024.txt
+2,2024,paper,Active Vision for Physical Robots Using the Free Energy Principle,Gabriel W. Haddon-Hill; Shingo Murata,,,neurorobot2024.txt
+2,2024,paper,Learning Low-Level Causal Relations Using a Simulated Robotic Arm,Miroslav Cibula; Matthias Kerzel; Igor Farkas,,,neurorobot2024.txt
+2,2024,paper,Modular Reinforcement Learning In Long-Horizon Manipulation Tasks,Michal Vavrecka; Jonás Kríz; Nikita Sokovnin; Gabriela Sejnova,,,neurorobot2024.txt
+2,2024,paper,Robotic Model of the Mirror Neuron System: A Revival,Kristína Malinovská; Jakub Misovský,,,neurorobot2024.txt
+2,2024,paper,Self-organized Attractoring in Locomoting Animals and Robots: An Emerging Field,Bulcsú Sándor; Claudius Gros,,,neurorobot2024.txt
+2,2024,session,Organizers,,,,neurorobot2024.txt
+2,2024,talk,Organizing committee,Igor Farkas (organizer); Kristína Malinovská (organizer); Andrej Lúcny (organizer); Pavel Petrovic (organizer); Michal Vavrecka (organizer); Matthias Kerzel (organizer); Hassan Ali (organizer); Carlo Mazzola (organizer),Organizers,,neurorobot2024.txt
+3,2025,paper,Pointing-Guided Target Estimation via Transformer-Based Attention,Luca Müller; Hassan Ali; Philipp Allgeuer; Lukás Gajdosech; Stefan Wermter,,,neurorobot2025.txt
+3,2025,paper,Keypoint-Based Diffusion for Robotic Motion Planning on the NICOL Robot,Lennart Clasmeier; Jan-Gerrit Habekost; Connor Gäde; Philipp Allgeuer; Stefan Wermter,,,neurorobot2025.txt
+3,2025,paper,Real-Time Syllable Recognition in LIBRAS Using Deep Learning for Human-Robot Interaction,Joelmir Ramos; Nadia Nedjah; Paulo Victor Rodrigues de Carvalho,,,neurorobot2025.txt
+3,2025,paper,Generating and Customizing Robotic Arm Trajectories Using Neural Networks,Andrej Lúcny; Matilde Antonj; Carlo Mazzola; Hana Hornácková; Igor Farkas,,,neurorobot2025.txt
+3,2025,paper,Robotic Calibration Based on Haptic Feedback Improves Sim-to-Real Transfer,Juraj Gavura; Michal Vavrecka; Igor Farkas; Connor Gäde,,,neurorobot2025.txt
+3,2025,paper,Towards Bio-inspired Robotic Trajectory Planning via Self-supervised RNN,Miroslav Cibula; Kristína Malinovská; Matthias Kerzel,,,neurorobot2025.txt
+3,2025,session,Organizers,,,,neurorobot2025.txt
+3,2025,talk,Organizing committee,Kristína Malinovská (organizer); Matthias Kerzel (organizer); Stefan Wermter (organizer); Igor Farkas (organizer); Andrej Lúcny (organizer); Miroslav Cibula (organizer); Hassan Ali (organizer); Jan-Gerrit Habekost (organizer); Omar Eldardeer (organizer),Organizers,,neurorobot2025.txt
+4,2026,session,Talks and panels,,,,neurorobot2026.txt
+4,2026,talk,Talk on fine-tuning monocular depth foundation models for robotics,Matthias Kerzel,Talks and panels,,neurorobot2026.txt
+4,2026,talk,Talk on task-sufficient active perception for mobile manipulators,Mariana da Silva Barros,Talks and panels,,neurorobot2026.txt
+4,2026,talk,Talk on refining VLA behavior with world models,Parsa Mastouri Kashani,Talks and panels,,neurorobot2026.txt
+4,2026,talk,Talk on bio-inspired trajectory planning with obstacle avoidance,Kristína Malinovská,Talks and panels,,neurorobot2026.txt
+4,2026,talk,Talk on sim-to-real transfer in the NICO humanoid,Juraj Gavura,Talks and panels,,neurorobot2026.txt
+4,2026,talk,Talk on motion primitive discovery via self-organising maps,Radovan Gregor,Talks and panels,,neurorobot2026.txt
+4,2026,session,Organizers,,,,neurorobot2026.txt
+4,2026,talk,Organizing committee,Stefan Wermter (organizer); Igor Farkas (organizer); Kristína Malinovská (organizer); Matthias Kerzel (organizer); Jan-Gerrit Habekost (organizer); Miroslav Cibula (organizer); Hassan Ali (organizer),Organizers,,neurorobot2026.txt

@@ -1,0 +1,5 @@
+# MT & Multimodal Contexts 2011, held with ICANN 2011
+# source: https://research.ics.aalto.fi/cog/MTMC2012/ (read 2026-12-30)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@talk The META-NET Challenge on Context in Machine Translation | Jaakko J. Väyrynen {Jaakko J. Väyrynen Dblpeaxdabe}; Timo Honkela {Timo Honkela Dblpdcxedej}; Marcus Dobrinkat {Marcus Dobrinkat Dblpchxjabd}

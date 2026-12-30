@@ -1,0 +1,5 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,A Game-Theoretic Framework for Interpretable Preference and Feature Learning,Mirko Polato; Fabio Aiolli,,,interpml2018.txt
+1,2018,paper,An Overview of Frank-Wolfe Optimization for Stochasticity Constrained Interpretable Matrix and Tensor Factorization,Rafet Sifa,,,interpml2018.txt
+1,2018,session,Organizers,,,,interpml2018.txt
+1,2018,talk,Organizing committee,Carlos Andrés Peña-Reyes (organizer),Organizers,,interpml2018.txt

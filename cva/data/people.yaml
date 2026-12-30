@@ -1,0 +1,28 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alessandro-e-p-villa-dblpdaxfgjh, dblp: "30/5697"}
+  - {id: name:alexander-pastukhov-dblpchxieig, dblp: "27/8486"}
+  - {id: name:amir-hussain-dblpadxghhc, dblp: "03/6772"}
+  - {id: name:howard-bowman-dblpfexejjb, dblp: "54/4991"}
+  - {id: name:jochen-braun-dblpgexefii, dblp: "64/4588"}
+  - {id: name:john-g-taylor-dblpgcxciah, dblp: "62/2807"}
+  - {id: name:li-su-dblpafxdgfyc, dblp: "05/365-2"}
+  - {id: name:luis-alfredo-v-de-carvalho-dblpcxlavdecarvalho, dblp: "c/LAVdeCarvalho"}
+  - {id: name:nikola-k-kasabov-dblpkxnikolakkasabov, dblp: "k/NikolaKKasabov"}
+  - {id: name:philip-j-barnard-dblpibxcafi, dblp: "81/2058"}
+  - {id: name:raul-donangelo-dblpcgxgcgd, dblp: "26/6263"}
+  - {id: name:roseli-suzi-wedemann-dblpfbxgdji, dblp: "51/6398"}
+  - {id: name:stefanos-d-kollias-dblpkxstefanosdkollias, dblp: "k/StefanosDKollias"}
+  - {id: name:stephen-grossberg-dblpcjxedf, dblp: "29/435"}
+  - {id: name:victoria-vonau-dblpaixieif, dblp: "08/8485"}
+  - {id: name:wlodzislaw-duch-dblpdxwlodzislawduch, dblp: "d/WlodzislawDuch"}

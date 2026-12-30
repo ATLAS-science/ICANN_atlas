@@ -1,0 +1,11 @@
+# Neurorobotics 2024, held with ICANN 2024
+# source: https://e-nns.org/icann2024/workshops-and-special-sessions/ (read 2026-12-30)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-30)
+Action Recognition System Integrating Motion and Object Detection | Anastasia Ostapenko {Anastasia Ostapenko Dblpdigxdidb}; Michal Vavrecka {Michal Vavrecka Dblpbaxbaega}
+Active Vision for Physical Robots Using the Free Energy Principle | Gabriel W. Haddon-Hill {Gabriel W. Haddon-Hill Dblpdigxdibd}; Shingo Murata {Shingo Murata Dblpbchxaiag}
+Learning Low-Level Causal Relations Using a Simulated Robotic Arm | Miroslav Cibula {Miroslav Cibula Dblpdigxdiea}; Matthias Kerzel {Matthias Kerzel Dblphaxbbaed}; Igor Farkas {Igor Farkas Dblpafxgche}
+Modular Reinforcement Learning In Long-Horizon Manipulation Tasks | Michal Vavrecka {Michal Vavrecka Dblpbaxbaega}; Jonás Kríz {Jonás Kríz Dblpdigxdghd}; Nikita Sokovnin {Nikita Sokovnin Dblpcibxifaj}; Gabriela Sejnova {Gabriela Sejnova Dblpcdexiejh}
+Robotic Model of the Mirror Neuron System: A Revival | Kristína Malinovská {Kristína Malinovská Dblpcchxbffe}; Jakub Misovský {Jakub Misovský Dblpdigxdijf}
+Self-organized Attractoring in Locomoting Animals and Robots: An Emerging Field | Bulcsú Sándor {Bulcsú Sándor Dblpbiaxadic}; Claudius Gros {Claudius Gros Dblpggxgbdc}
+@session Organizers |
+@talk Organizing committee | Igor Farkas {Igor Farkas Dblpafxgche} [organizer]; Kristína Malinovská {Kristína Malinovská Dblpcchxbffe} [organizer]; Andrej Lúcny {Andrej Lúcny Dblpfcxiiej} [organizer]; Pavel Petrovic {Pavel Petrovic Dblpbcxfafe} [organizer]; Michal Vavrecka {Michal Vavrecka Dblpbaxbaega} [organizer]; Matthias Kerzel {Matthias Kerzel Dblphaxbbaed} [organizer]; Hassan Ali {Hassan Ali Dblpgaxeejiyf} [organizer]; Carlo Mazzola {Carlo Mazzola Dblpcgaxbdie} [organizer]

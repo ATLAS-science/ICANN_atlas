@@ -1,0 +1,13 @@
+# New Trends in SOM & Optimization 2008, held with ICANN 2008
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-30)
+A Classification Method of Children with Developmental Dysphasia Based on Disorder Speech Analysis | Marek Bártu {Marek Bártu Dblpaexbgcc}; Jana Tucková {Jana Tucková Dblpbcxddii}
+Nature Inspired Methods in the Radial Basis Function Network Learning Process | Miroslav Bursa {Miroslav Bursa Dblpdgxgcgc}; Lenka Lhotská {Lenka Lhotská Dblpcaxfeig}
+Tree-Based Indirect Encodings for Evolutionary Development of Neural Networks | Jan Drchal {Jan Drchal Dblpifxbche}; Miroslav Snorek {Miroslav Snorek Dblpgaxdbfb}
+Generating Complex Connectivity Structures for Large-Scale Neural Models | Martin Hülse {Martin Hülse Dblpjhxgbg}
+The GAME Algorithm Applied to Complex Fractionated Atrial Electrograms Data Set | Pavel Kordík {Pavel Kordík Dblpaaxdjbh}; Václav Kremen {Václav Kremen Dblpegxgidh}; Lenka Lhotská {Lenka Lhotská Dblpcaxfeig}
+Geometrical Perspective on Hairy Memory | Cheng-Yuan Liou {Cheng-Yuan Liou Dblpgexfeia}
+Neural Network Based BCI by Using Orthogonal Components of Multi-channel Brain Waves and Generalization | Kenji Nakayama {Kenji Nakayama Dblpgixffdi}; Hiroki Horita {Hiroki Horita Dblpddxecff}; Akihiro Hirano {Akihiro Hirano Dblpcjxgbgd}
+Feature Ranking Derived from Data Mining Process | Ales Pilný {Ales Pilný Dblpchxbed}; Pavel Kordík {Pavel Kordík Dblpaaxdjbh}; Miroslav Snorek {Miroslav Snorek Dblpgaxdbfb}
+A Neural Network Approach for Learning Object Ranking | Leonardo Rigutini {Leonardo Rigutini Dblpafxdef}; Tiziano Papini {Tiziano Papini Dblpghxfgcc}; Marco Maggini {Marco Maggini Dblpfjxbcdd}; Monica Bianchini {Monica Bianchini Dblpfixejhe}
+Evolving Efficient Connection for the Design of Artificial Neural Networks | Min Shi {Min Shi Dblpadxbaig}; Haifeng Wu {Haifeng Wu Dblpccxdfgg}
+The Extreme Energy Ratio Criterion for EEG Feature Extraction | Shiliang Sun {Shiliang Sun Dblpfhxcdb}
